@@ -1,67 +1,962 @@
 {
-  "last_updated_utc": "2026-12-20T12:00:00Z",
+  "last_updated_utc": "2026-12-20T12:39:35.940525+00:00",
   "schedule_date": "2026-12-21",
   "cookie_health": "setup_needed_for_cloud",
-  "channel": {"name":"ArthPixel Learn","handle":"@arthpixellearn","channel_id":"UCKZrHV4usZpwt4RNFSgBLBw","region":"IN"},
-  "drive": {"source_folder_name":"Books on stock market","shorts_folder_name":"YouTube Shorts","shorts_folder_url":"https://drive.google.com/drive/folders/1bsaCY1orIR88exSDEhB63Az0ZyLval6h"},
+  "channel": {
+    "name": "ArthPixel Learn",
+    "handle": "@arthpixellearn",
+    "channel_id": "UCKZrHV4usZpwt4RNFSgBLBw",
+    "region": "IN"
+  },
+  "drive": {
+    "source_folder_name": "Books on stock market",
+    "shorts_folder_name": "YouTube Shorts",
+    "shorts_folder_url": "https://drive.google.com/drive/folders/1bsaCY1orIR88exSDEhB63Az0ZyLval6h"
+  },
   "drive_shorts_count": 4,
-  "rules": {"daily_upload_limit":5,"upload_times_ist":["06:00","08:00","10:00","12:00","14:00"],"upload_times_utc":["00:30:00Z","02:30:00Z","04:30:00Z","06:30:00Z","08:30:00Z"],"notebooklm_plan":"pro","generation_daily_target":17,"generation_max_concurrent":3,"drive_cleanup_threshold":150,"language":"hi","aspect_ratio":"9:16","video_format":"short","visual_style":"3D animated + varied eye-catching mobile styles","max_duration_seconds":60,"scheduling_mode":"youtube_native_publishAt"},
-  "active_book": {"book_num":1,"filename":"25 Trading Rules English - Hindi_.pdf"},
+  "rules": {
+    "daily_upload_limit": 5,
+    "upload_times_ist": [
+      "06:00",
+      "08:00",
+      "10:00",
+      "12:00",
+      "14:00"
+    ],
+    "upload_times_utc": [
+      "00:30:00Z",
+      "02:30:00Z",
+      "04:30:00Z",
+      "06:30:00Z",
+      "08:30:00Z"
+    ],
+    "notebooklm_plan": "pro",
+    "generation_daily_target": 17,
+    "generation_max_concurrent": 3,
+    "drive_cleanup_threshold": 150,
+    "language": "hi",
+    "aspect_ratio": "9:16",
+    "video_format": "short",
+    "visual_style": "3D animated + varied eye-catching mobile styles",
+    "max_duration_seconds": 60,
+    "scheduling_mode": "youtube_native_publishAt"
+  },
+  "active_book": {
+    "book_num": 1,
+    "filename": "25 Trading Rules English - Hindi_.pdf"
+  },
   "uploaded_videos": [
-    {"youtube_video_id":"2Kf9nyn1L1M","youtube_url":"https://youtube.com/shorts/2Kf9nyn1L1M","filename":"17-asymmetric-5to1-risk-reward.mp4","source_name":"Books on stock market / YouTube Shorts","title":"5:1 Risk-Reward Ratio: Lose More Trades, Still Profit! #Shorts","privacy_actual":"public","publish_at":null,"uploaded_at_utc":"2026-12-20T10:30:04.917821+00:00"},
-    {"youtube_video_id":"5GUVZC6qw2U","youtube_url":"https://youtube.com/shorts/5GUVZC6qw2U","filename":"18-abcd-fibonacci-options.mp4","source_name":"Books on stock market / YouTube Shorts","title":"ABCD Pattern + Fibonacci Setup for Options Trading #Shorts","privacy_actual":"public","publish_at":null,"uploaded_at_utc":"2026-12-20T10:31:14.941233+00:00"},
-    {"youtube_video_id":"nc6-s9MGt10","youtube_url":"https://youtube.com/shorts/nc6-s9MGt10","filename":"19-45-degree-pivot-steps.mp4","source_name":"Books on stock market / YouTube Shorts","title":"45-Degree Pivot Steps: Spot Clean Trend Momentum! #Shorts","privacy_actual":"public","publish_at":null,"uploaded_at_utc":"2026-12-20T10:31:45.462441+00:00"},
-    {"youtube_video_id":"5tjNRJYhWS4","youtube_url":"https://youtube.com/shorts/5tjNRJYhWS4","filename":"20-fixed-tick-targets-breakeven.mp4","source_name":"Books on stock market / YouTube Shorts","title":"Fixed Tick Targets & Breakeven Stop Rule Explained #Shorts","privacy_actual":"public","publish_at":null,"uploaded_at_utc":"2026-12-20T10:32:05.140112+00:00"},
-    {"youtube_video_id":"gsxoG7ZGkWg","youtube_url":"https://youtube.com/shorts/gsxoG7ZGkWg","filename":"book01-01-trading-discipline-and-plan.mp4","source_name":"Book 01: 25 Trading Rules (English-Hindi)","title":"90% Traders Ye 1 Discipline Rule Todkar Loss Karte Hain! #Shorts","privacy_actual":"private","publish_at":"2026-12-21T00:30:00Z","uploaded_at_utc":"2026-12-20T11:02:57.791428+00:00"},
-    {"youtube_video_id":"HhbcfeUcxRw","youtube_url":"https://youtube.com/shorts/HhbcfeUcxRw","filename":"book01-02-patience-wait-for-setup.mp4","source_name":"Book 01: 25 Trading Rules (English-Hindi)","title":"Trading Mein Patience Hi Asli Profit Hai! #Shorts","privacy_actual":"private","publish_at":"2026-12-21T02:30:00Z","uploaded_at_utc":"2026-12-20T11:03:10.817068+00:00"},
-    {"youtube_video_id":"nx-kGa7xWPU","youtube_url":"https://youtube.com/shorts/nx-kGa7xWPU","filename":"book01-03-capital-preservation-risk-management.mp4","source_name":"Book 01: 25 Trading Rules (English-Hindi)","title":"Capital Bachao, Profit Apne Aap Aayega! Risk Management #Shorts","privacy_actual":"private","publish_at":"2026-12-21T04:30:00Z","uploaded_at_utc":"2026-12-20T11:03:26.677259+00:00"},
-    {"youtube_video_id":"dibxtd1e85c","youtube_url":"https://youtube.com/shorts/dibxtd1e85c","filename":"book01-04-market-adaptability.mp4","source_name":"Book 01: 25 Trading Rules (English-Hindi)","title":"Market Badalta Hai, Kya Aapki Strategy Badalti Hai? #Shorts","privacy_actual":"private","publish_at":"2026-12-21T06:30:00Z","uploaded_at_utc":"2026-12-20T11:27:29.772162+00:00"},
-    {"youtube_video_id":"A2Plw2cOCDU","youtube_url":"https://youtube.com/shorts/A2Plw2cOCDU","filename":"book01-05-continuous-learning-trade-analysis.mp4","source_name":"Book 01: 25 Trading Rules (English-Hindi)","title":"Pro Traders Ki Secret Aadat: Post-Market Analysis! #Shorts","privacy_actual":"private","publish_at":"2026-12-21T08:30:00Z","uploaded_at_utc":"2026-12-20T11:27:42.642311+00:00"},
-    {"youtube_video_id":"RZ-gHIdevD8","youtube_url":"https://youtube.com/shorts/RZ-gHIdevD8","filename":"book01-06-emotional-control-trading.mp4","source_name":"Book 01: 25 Trading Rules (English-Hindi)","title":"Chart Nahi, Emotions Aapka Account Udaate Hain! #Shorts","privacy_actual":"private","publish_at":"2026-12-22T00:30:00Z","uploaded_at_utc":"2026-12-20T11:27:59.461852+00:00"}
+    {
+      "youtube_video_id": "2Kf9nyn1L1M",
+      "youtube_url": "https://youtube.com/shorts/2Kf9nyn1L1M",
+      "filename": "17-asymmetric-5to1-risk-reward.mp4",
+      "source_name": "Books on stock market / YouTube Shorts",
+      "title": "5:1 Risk-Reward Ratio: Lose More Trades, Still Profit! #Shorts",
+      "privacy_actual": "public",
+      "publish_at": null,
+      "uploaded_at_utc": "2026-12-20T10:30:04.917821+00:00"
+    },
+    {
+      "youtube_video_id": "5GUVZC6qw2U",
+      "youtube_url": "https://youtube.com/shorts/5GUVZC6qw2U",
+      "filename": "18-abcd-fibonacci-options.mp4",
+      "source_name": "Books on stock market / YouTube Shorts",
+      "title": "ABCD Pattern + Fibonacci Setup for Options Trading #Shorts",
+      "privacy_actual": "public",
+      "publish_at": null,
+      "uploaded_at_utc": "2026-12-20T10:31:14.941233+00:00"
+    },
+    {
+      "youtube_video_id": "nc6-s9MGt10",
+      "youtube_url": "https://youtube.com/shorts/nc6-s9MGt10",
+      "filename": "19-45-degree-pivot-steps.mp4",
+      "source_name": "Books on stock market / YouTube Shorts",
+      "title": "45-Degree Pivot Steps: Spot Clean Trend Momentum! #Shorts",
+      "privacy_actual": "public",
+      "publish_at": null,
+      "uploaded_at_utc": "2026-12-20T10:31:45.462441+00:00"
+    },
+    {
+      "youtube_video_id": "5tjNRJYhWS4",
+      "youtube_url": "https://youtube.com/shorts/5tjNRJYhWS4",
+      "filename": "20-fixed-tick-targets-breakeven.mp4",
+      "source_name": "Books on stock market / YouTube Shorts",
+      "title": "Fixed Tick Targets & Breakeven Stop Rule Explained #Shorts",
+      "privacy_actual": "public",
+      "publish_at": null,
+      "uploaded_at_utc": "2026-12-20T10:32:05.140112+00:00"
+    },
+    {
+      "youtube_video_id": "gsxoG7ZGkWg",
+      "youtube_url": "https://youtube.com/shorts/gsxoG7ZGkWg",
+      "filename": "book01-01-trading-discipline-and-plan.mp4",
+      "source_name": "Book 01: 25 Trading Rules (English-Hindi)",
+      "title": "90% Traders Ye 1 Discipline Rule Todkar Loss Karte Hain! #Shorts",
+      "privacy_actual": "private",
+      "publish_at": "2026-12-21T00:30:00Z",
+      "uploaded_at_utc": "2026-12-20T11:02:57.791428+00:00"
+    },
+    {
+      "youtube_video_id": "HhbcfeUcxRw",
+      "youtube_url": "https://youtube.com/shorts/HhbcfeUcxRw",
+      "filename": "book01-02-patience-wait-for-setup.mp4",
+      "source_name": "Book 01: 25 Trading Rules (English-Hindi)",
+      "title": "Trading Mein Patience Hi Asli Profit Hai! #Shorts",
+      "privacy_actual": "private",
+      "publish_at": "2026-12-21T02:30:00Z",
+      "uploaded_at_utc": "2026-12-20T11:03:10.817068+00:00"
+    },
+    {
+      "youtube_video_id": "nx-kGa7xWPU",
+      "youtube_url": "https://youtube.com/shorts/nx-kGa7xWPU",
+      "filename": "book01-03-capital-preservation-risk-management.mp4",
+      "source_name": "Book 01: 25 Trading Rules (English-Hindi)",
+      "title": "Capital Bachao, Profit Apne Aap Aayega! Risk Management #Shorts",
+      "privacy_actual": "private",
+      "publish_at": "2026-12-21T04:30:00Z",
+      "uploaded_at_utc": "2026-12-20T11:03:26.677259+00:00"
+    },
+    {
+      "youtube_video_id": "dibxtd1e85c",
+      "youtube_url": "https://youtube.com/shorts/dibxtd1e85c",
+      "filename": "book01-04-market-adaptability.mp4",
+      "source_name": "Book 01: 25 Trading Rules (English-Hindi)",
+      "title": "Market Badalta Hai, Kya Aapki Strategy Badalti Hai? #Shorts",
+      "privacy_actual": "private",
+      "publish_at": "2026-12-21T06:30:00Z",
+      "uploaded_at_utc": "2026-12-20T11:27:29.772162+00:00"
+    },
+    {
+      "youtube_video_id": "A2Plw2cOCDU",
+      "youtube_url": "https://youtube.com/shorts/A2Plw2cOCDU",
+      "filename": "book01-05-continuous-learning-trade-analysis.mp4",
+      "source_name": "Book 01: 25 Trading Rules (English-Hindi)",
+      "title": "Pro Traders Ki Secret Aadat: Post-Market Analysis! #Shorts",
+      "privacy_actual": "private",
+      "publish_at": "2026-12-21T08:30:00Z",
+      "uploaded_at_utc": "2026-12-20T11:27:42.642311+00:00"
+    },
+    {
+      "youtube_video_id": "RZ-gHIdevD8",
+      "youtube_url": "https://youtube.com/shorts/RZ-gHIdevD8",
+      "filename": "book01-06-emotional-control-trading.mp4",
+      "source_name": "Book 01: 25 Trading Rules (English-Hindi)",
+      "title": "Chart Nahi, Emotions Aapka Account Udaate Hain! #Shorts",
+      "privacy_actual": "private",
+      "publish_at": "2026-12-22T00:30:00Z",
+      "uploaded_at_utc": "2026-12-20T11:27:59.461852+00:00"
+    }
   ],
   "generated_queue": [
-    {"num":1,"book_num":1,"topic_slug":"trading-discipline-and-plan","title_hi":"90% Traders ये 1 Discipline Rule तोड़कर Loss करते हैं!","keywords":"trading discipline, trading plan, stock market hindi","status":"scheduled"},
-    {"num":2,"book_num":1,"topic_slug":"patience-wait-for-setup","title_hi":"जल्दबाज़ी में Trade लेना बंद करो! Patience का असली Rule","keywords":"trading patience, trading setup, entry point","status":"scheduled"},
-    {"num":3,"book_num":1,"topic_slug":"capital-preservation-risk-management","title_hi":"Capital बचाओ, Profit अपने आप आएगा! Risk Management Rule","keywords":"risk management, capital preservation, stop loss","status":"scheduled"},
-    {"num":4,"book_num":1,"topic_slug":"market-adaptability","title_hi":"Market बदलता है, क्या आपकी Strategy बदलती है? #Trading","keywords":"market adaptability, trading strategy, stock market news","status":"scheduled"},
-    {"num":5,"book_num":1,"topic_slug":"continuous-learning-trade-analysis","title_hi":"Pro Traders रोज़ ये 1 काम करते हैं | Continuous Learning","keywords":"continuous learning, trade analysis, trading habits","status":"scheduled"},
-    {"num":6,"book_num":1,"topic_slug":"emotional-control-trading","title_hi":"Emotions हैं Trader के सबसे बड़े दुश्मन! ऐसे Control करें","keywords":"emotional control, trading psychology, fear and greed","status":"scheduled"},
-    {"num":7,"book_num":1,"topic_slug":"overcoming-fear-of-loss","title_hi":"Loss के डर से सही Trade छूट जाता है? Fear Management Rule","keywords":"fear in trading, stop loss order, realistic expectations","status":"completed"},
-    {"num":8,"book_num":1,"topic_slug":"controlling-greed-profit-booking","title_hi":"लालच में Profit भी Loss में बदल जाता है! Greed Control","keywords":"greed in trading, trailing stop loss, profit target","status":"completed"},
-    {"num":9,"book_num":1,"topic_slug":"consistency-during-drawdowns","title_hi":"लगातार Loss हो रहा है? ये Consistency Rule बचाएगा!","keywords":"trading consistency, losing streak, trading methodology","status":"completed"},
-    {"num":10,"book_num":1,"topic_slug":"celebrate-small-trading-wins","title_hi":"छोटे Profit को Ignore मत करो! Confidence बढ़ाने का Rule","keywords":"trading confidence, small wins, trader motivation","status":"pending"},
-    {"num":11,"book_num":1,"topic_slug":"never-trade-without-plan","title_hi":"बिना Trading Plan के Trade करना = बर्बादी का रास्ता!","keywords":"trading plan, trading mistakes, day trading","status":"pending"},
-    {"num":12,"book_num":1,"topic_slug":"avoid-overtrading-quality-first","title_hi":"Overtrading से Broker अमीर होता है, आप नहीं! #Shorts","keywords":"overtrading, FOMO trading, brokerage charges","status":"pending"},
-    {"num":13,"book_num":1,"topic_slug":"position-sizing-small-risk","title_hi":"1 Trade में कितना पैसा लगाएं? Position Sizing का सही Rule","keywords":"position sizing, risk per trade, money management","status":"pending"},
-    {"num":14,"book_num":1,"topic_slug":"follow-market-trend","title_hi":"Market Reverse होगा ये सोचना बंद करो! Trend Rule समझो","keywords":"trend following, market reversal, technical analysis","status":"pending"},
-    {"num":15,"book_num":1,"topic_slug":"analyze-losses-root-cause","title_hi":"Loss के बाद रोना बंद करो, ये 3 चीज़ें Check करो! #Trading","keywords":"trading loss recovery, trade review, trading journal","status":"pending"},
-    {"num":16,"book_num":1,"topic_slug":"avoid-revenge-trading","title_hi":"Loss Recover करने की जल्दबाज़ी? Revenge Trading से बचो!","keywords":"revenge trading, drawdown recovery, emotional trading","status":"pending"},
-    {"num":17,"book_num":1,"topic_slug":"stop-loss-and-risk-reward","title_hi":"Entry से पहले Stop-Loss और Risk-Reward ऐसे Set करें!","keywords":"risk reward ratio, stop loss placement, risk management","status":"pending"},
-    {"num":18,"book_num":1,"topic_slug":"fixed-trading-schedule","title_hi":"हर वक़्त Chart मत देखो! Pro Trader का Trading Schedule","keywords":"trading schedule, market hours, market liquidity","status":"pending"},
-    {"num":19,"book_num":1,"topic_slug":"trading-work-life-balance","title_hi":"Market बंद होने के बाद भी Tension? Work-Life Balance Rule","keywords":"trading work life balance, trader self care, trading stress","status":"pending"},
-    {"num":20,"book_num":1,"topic_slug":"trading-marathon-and-community","title_hi":"Trading से रातों-रात अमीर नहीं बनते! Marathon Rule जानो","keywords":"trading marathon, trading community, long term success","status":"pending"}
+    {
+      "num": 1,
+      "book_num": 1,
+      "topic_slug": "trading-discipline-and-plan",
+      "title_hi": "90% Traders ये 1 Discipline Rule तोड़कर Loss करते हैं!",
+      "keywords": "trading discipline, trading plan, stock market hindi",
+      "status": "scheduled"
+    },
+    {
+      "num": 2,
+      "book_num": 1,
+      "topic_slug": "patience-wait-for-setup",
+      "title_hi": "जल्दबाज़ी में Trade लेना बंद करो! Patience का असली Rule",
+      "keywords": "trading patience, trading setup, entry point",
+      "status": "scheduled"
+    },
+    {
+      "num": 3,
+      "book_num": 1,
+      "topic_slug": "capital-preservation-risk-management",
+      "title_hi": "Capital बचाओ, Profit अपने आप आएगा! Risk Management Rule",
+      "keywords": "risk management, capital preservation, stop loss",
+      "status": "scheduled"
+    },
+    {
+      "num": 4,
+      "book_num": 1,
+      "topic_slug": "market-adaptability",
+      "title_hi": "Market बदलता है, क्या आपकी Strategy बदलती है? #Trading",
+      "keywords": "market adaptability, trading strategy, stock market news",
+      "status": "scheduled"
+    },
+    {
+      "num": 5,
+      "book_num": 1,
+      "topic_slug": "continuous-learning-trade-analysis",
+      "title_hi": "Pro Traders रोज़ ये 1 काम करते हैं | Continuous Learning",
+      "keywords": "continuous learning, trade analysis, trading habits",
+      "status": "scheduled"
+    },
+    {
+      "num": 6,
+      "book_num": 1,
+      "topic_slug": "emotional-control-trading",
+      "title_hi": "Emotions हैं Trader के सबसे बड़े दुश्मन! ऐसे Control करें",
+      "keywords": "emotional control, trading psychology, fear and greed",
+      "status": "scheduled"
+    },
+    {
+      "num": 7,
+      "book_num": 1,
+      "topic_slug": "overcoming-fear-of-loss",
+      "title_hi": "Loss के डर से सही Trade छूट जाता है? Fear Management Rule",
+      "keywords": "fear in trading, stop loss order, realistic expectations",
+      "status": "completed"
+    },
+    {
+      "num": 8,
+      "book_num": 1,
+      "topic_slug": "controlling-greed-profit-booking",
+      "title_hi": "लालच में Profit भी Loss में बदल जाता है! Greed Control",
+      "keywords": "greed in trading, trailing stop loss, profit target",
+      "status": "completed"
+    },
+    {
+      "num": 9,
+      "book_num": 1,
+      "topic_slug": "consistency-during-drawdowns",
+      "title_hi": "लगातार Loss हो रहा है? ये Consistency Rule बचाएगा!",
+      "keywords": "trading consistency, losing streak, trading methodology",
+      "status": "completed"
+    },
+    {
+      "num": 10,
+      "book_num": 1,
+      "topic_slug": "celebrate-small-trading-wins",
+      "title_hi": "छोटे Profit को Ignore मत करो! Confidence बढ़ाने का Rule",
+      "keywords": "trading confidence, small wins, trader motivation",
+      "status": "pending"
+    },
+    {
+      "num": 11,
+      "book_num": 1,
+      "topic_slug": "never-trade-without-plan",
+      "title_hi": "बिना Trading Plan के Trade करना = बर्बादी का रास्ता!",
+      "keywords": "trading plan, trading mistakes, day trading",
+      "status": "pending"
+    },
+    {
+      "num": 12,
+      "book_num": 1,
+      "topic_slug": "avoid-overtrading-quality-first",
+      "title_hi": "Overtrading से Broker अमीर होता है, आप नहीं! #Shorts",
+      "keywords": "overtrading, FOMO trading, brokerage charges",
+      "status": "pending"
+    },
+    {
+      "num": 13,
+      "book_num": 1,
+      "topic_slug": "position-sizing-small-risk",
+      "title_hi": "1 Trade में कितना पैसा लगाएं? Position Sizing का सही Rule",
+      "keywords": "position sizing, risk per trade, money management",
+      "status": "pending"
+    },
+    {
+      "num": 14,
+      "book_num": 1,
+      "topic_slug": "follow-market-trend",
+      "title_hi": "Market Reverse होगा ये सोचना बंद करो! Trend Rule समझो",
+      "keywords": "trend following, market reversal, technical analysis",
+      "status": "pending"
+    },
+    {
+      "num": 15,
+      "book_num": 1,
+      "topic_slug": "analyze-losses-root-cause",
+      "title_hi": "Loss के बाद रोना बंद करो, ये 3 चीज़ें Check करो! #Trading",
+      "keywords": "trading loss recovery, trade review, trading journal",
+      "status": "pending"
+    },
+    {
+      "num": 16,
+      "book_num": 1,
+      "topic_slug": "avoid-revenge-trading",
+      "title_hi": "Loss Recover करने की जल्दबाज़ी? Revenge Trading से बचो!",
+      "keywords": "revenge trading, drawdown recovery, emotional trading",
+      "status": "pending"
+    },
+    {
+      "num": 17,
+      "book_num": 1,
+      "topic_slug": "stop-loss-and-risk-reward",
+      "title_hi": "Entry से पहले Stop-Loss और Risk-Reward ऐसे Set करें!",
+      "keywords": "risk reward ratio, stop loss placement, risk management",
+      "status": "pending"
+    },
+    {
+      "num": 18,
+      "book_num": 1,
+      "topic_slug": "fixed-trading-schedule",
+      "title_hi": "हर वक़्त Chart मत देखो! Pro Trader का Trading Schedule",
+      "keywords": "trading schedule, market hours, market liquidity",
+      "status": "pending"
+    },
+    {
+      "num": 19,
+      "book_num": 1,
+      "topic_slug": "trading-work-life-balance",
+      "title_hi": "Market बंद होने के बाद भी Tension? Work-Life Balance Rule",
+      "keywords": "trading work life balance, trader self care, trading stress",
+      "status": "pending"
+    },
+    {
+      "num": 20,
+      "book_num": 1,
+      "topic_slug": "trading-marathon-and-community",
+      "title_hi": "Trading से रातों-रात अमीर नहीं बनते! Marathon Rule जानो",
+      "keywords": "trading marathon, trading community, long term success",
+      "status": "pending"
+    }
   ],
   "books": [
-    {"book_num":1,"filename":"25 Trading Rules English - Hindi_.pdf","size":4093308,"status":"in_progress"},
-    {"book_num":2,"filename":"nifty_bank_nifty_option_trading_strategies_candlesticks_patterns.pdf","size":178795,"status":"pending"},
-    {"book_num":3,"filename":"Option 1 the bhagvat gita.pdf","size":8687143,"status":"pending"},
-    {"book_num":4,"filename":"Option 2.pdf","size":773519,"status":"pending"},
-    {"book_num":5,"filename":"option 3.pdf","size":752571,"status":"pending"},
-    {"book_num":6,"filename":"option 4.pdf","size":2829660,"status":"pending"},
-    {"book_num":7,"filename":"option 5.pdf","size":4616124,"status":"pending"},
-    {"book_num":8,"filename":"option selling 2.pdf","size":3749699,"status":"pending"},
-    {"book_num":9,"filename":"Option_Selling 3.pdf","size":4919632,"status":"pending"},
-    {"book_num":10,"filename":"predict_the_next_bull_or_bear_market_and_win_how_to_use_key_indicators.pdf","size":827020,"status":"pending"},
-    {"book_num":11,"filename":"Price Action Setup Ebook.pdf","size":8754662,"status":"pending"},
-    {"book_num":12,"filename":"scalping_is_fun_part_1_fast_trading_with_the_heikin_ashi_chart_1.pdf","size":536590,"status":"pending"},
-    {"book_num":13,"filename":"scalping_trading_strategies_free_pdf.pdf","size":484562,"status":"pending"},
-    {"book_num":14,"filename":"scalping_trading_top_5_strategies_making.pdf","size":458072,"status":"pending"},
-    {"book_num":15,"filename":"scalping-is-fun-2-part-2-practical-examples.pdf","size":1342165,"status":"pending"},
-    {"book_num":16,"filename":"scalping-is-fun-3-part-3-how-do-i-rate-my-trading-results.pdf","size":1507733,"status":"pending"},
-    {"book_num":17,"filename":"scalping-is-fun-4-part-4-trading-is-flow-business (1).pdf","size":425923,"status":"pending"},
-    {"book_num":18,"filename":"Selling_Option 1.pdf","size":6005190,"status":"pending"},
-    {"book_num":19,"filename":"Short_Term_Trading_Strategies_That_Work_Larry_Connors,_Cesar_Alvarez.pdf","size":2997625,"status":"pending"},
-    {"book_num":20,"filename":"the_indicator_scalping_playbook_marcello.pdf","size":2048044,"status":"pending"},
-    {"book_num":21,"filename":"Trading Psychology Hindi-.pdf","size":947665,"status":"pending"}
+    {
+      "book_num": 1,
+      "filename": "25 Trading Rules English - Hindi_.pdf",
+      "size": 4093308,
+      "status": "in_progress"
+    },
+    {
+      "book_num": 2,
+      "filename": "nifty_bank_nifty_option_trading_strategies_candlesticks_patterns.pdf",
+      "size": 178795,
+      "status": "pending"
+    },
+    {
+      "book_num": 3,
+      "filename": "Option 1 the bhagvat gita.pdf",
+      "size": 8687143,
+      "status": "pending"
+    },
+    {
+      "book_num": 4,
+      "filename": "Option 2.pdf",
+      "size": 773519,
+      "status": "pending"
+    },
+    {
+      "book_num": 5,
+      "filename": "option 3.pdf",
+      "size": 752571,
+      "status": "pending"
+    },
+    {
+      "book_num": 6,
+      "filename": "option 4.pdf",
+      "size": 2829660,
+      "status": "pending"
+    },
+    {
+      "book_num": 7,
+      "filename": "option 5.pdf",
+      "size": 4616124,
+      "status": "pending"
+    },
+    {
+      "book_num": 8,
+      "filename": "option selling 2.pdf",
+      "size": 3749699,
+      "status": "pending"
+    },
+    {
+      "book_num": 9,
+      "filename": "Option_Selling 3.pdf",
+      "size": 4919632,
+      "status": "pending"
+    },
+    {
+      "book_num": 10,
+      "filename": "predict_the_next_bull_or_bear_market_and_win_how_to_use_key_indicators.pdf",
+      "size": 827020,
+      "status": "pending"
+    },
+    {
+      "book_num": 11,
+      "filename": "Price Action Setup Ebook.pdf",
+      "size": 8754662,
+      "status": "pending"
+    },
+    {
+      "book_num": 12,
+      "filename": "scalping_is_fun_part_1_fast_trading_with_the_heikin_ashi_chart_1.pdf",
+      "size": 536590,
+      "status": "pending"
+    },
+    {
+      "book_num": 13,
+      "filename": "scalping_trading_strategies_free_pdf.pdf",
+      "size": 484562,
+      "status": "pending"
+    },
+    {
+      "book_num": 14,
+      "filename": "scalping_trading_top_5_strategies_making.pdf",
+      "size": 458072,
+      "status": "pending"
+    },
+    {
+      "book_num": 15,
+      "filename": "scalping-is-fun-2-part-2-practical-examples.pdf",
+      "size": 1342165,
+      "status": "pending"
+    },
+    {
+      "book_num": 16,
+      "filename": "scalping-is-fun-3-part-3-how-do-i-rate-my-trading-results.pdf",
+      "size": 1507733,
+      "status": "pending"
+    },
+    {
+      "book_num": 17,
+      "filename": "scalping-is-fun-4-part-4-trading-is-flow-business (1).pdf",
+      "size": 425923,
+      "status": "pending"
+    },
+    {
+      "book_num": 18,
+      "filename": "Selling_Option 1.pdf",
+      "size": 6005190,
+      "status": "pending"
+    },
+    {
+      "book_num": 19,
+      "filename": "Short_Term_Trading_Strategies_That_Work_Larry_Connors,_Cesar_Alvarez.pdf",
+      "size": 2997625,
+      "status": "pending"
+    },
+    {
+      "book_num": 20,
+      "filename": "the_indicator_scalping_playbook_marcello.pdf",
+      "size": 2048044,
+      "status": "pending"
+    },
+    {
+      "book_num": 21,
+      "filename": "Trading Psychology Hindi-.pdf",
+      "size": 947665,
+      "status": "pending"
+    }
+  ],
+  "analytics": {
+    "subscribers": 5,
+    "channel_total_views": 901,
+    "public_video_count": 32,
+    "total_tracked_videos": 39,
+    "sum_live_views": 1205,
+    "sum_live_likes": 40,
+    "sum_live_comments": 0,
+    "today_live_count": 4,
+    "today_views": 288,
+    "today_likes": 8,
+    "today_comments": 0
+  },
+  "all_videos": [
+    {
+      "id": "5GUVZC6qw2U",
+      "title": "ABCD Pattern + Fibonacci Setup for Options Trading #Shorts",
+      "views": 206,
+      "likes": 5,
+      "comments": 0,
+      "published_at": "2026-12-20T10:31:36Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/5GUVZC6qw2U",
+      "is_today": true,
+      "thumb": "https://i.ytimg.com/vi/5GUVZC6qw2U/mqdefault.jpg"
+    },
+    {
+      "id": "0Z-Q2SBA1Sk",
+      "title": "Consolidation Breakout 50SMA/15EMA",
+      "views": 197,
+      "likes": 6,
+      "comments": 0,
+      "published_at": "2026-12-19T10:58:28Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/0Z-Q2SBA1Sk",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/0Z-Q2SBA1Sk/mqdefault.jpg"
+    },
+    {
+      "id": "7rZI90QoSHw",
+      "title": "Simple Trend & Mean Reversion Setup | Kevin Davey Trading Strategy Hindi #Shorts",
+      "views": 68,
+      "likes": 4,
+      "comments": 0,
+      "published_at": "2026-12-18T08:32:30Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/7rZI90QoSHw",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/7rZI90QoSHw/mqdefault.jpg"
+    },
+    {
+      "id": "IXjv8xwPa9A",
+      "title": "Broken Support ke Neeche W-Bottom | Greg Capra Hindi #Shorts",
+      "views": 62,
+      "likes": 3,
+      "comments": 0,
+      "published_at": "2026-12-18T08:35:43Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/IXjv8xwPa9A",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/IXjv8xwPa9A/mqdefault.jpg"
+    },
+    {
+      "id": "igjk_VDnxCs",
+      "title": "Correlated Markets Confirmation",
+      "views": 59,
+      "likes": 2,
+      "comments": 0,
+      "published_at": "2026-12-19T10:58:30Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/igjk_VDnxCs",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/igjk_VDnxCs/mqdefault.jpg"
+    },
+    {
+      "id": "BlupfKngbSM",
+      "title": "EMA + MACD Crossover Strategy | फॉल्स ब्रेकआउट्स से ऐसे बचें! #TradingStrategy",
+      "views": 59,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-10-22T14:06:09Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/BlupfKngbSM",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/BlupfKngbSM/mqdefault.jpg"
+    },
+    {
+      "id": "5tjNRJYhWS4",
+      "title": "Fixed Tick Targets & Breakeven Stop Rule Explained #Shorts",
+      "views": 52,
+      "likes": 2,
+      "comments": 0,
+      "published_at": "2026-12-20T10:32:23Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/5tjNRJYhWS4",
+      "is_today": true,
+      "thumb": "https://i.ytimg.com/vi/5tjNRJYhWS4/mqdefault.jpg"
+    },
+    {
+      "id": "bZOYUXNlmq8",
+      "title": "Climactic W-Bottom Multi-Timeframe Setup | Greg Capra Hindi #Shorts",
+      "views": 47,
+      "likes": 2,
+      "comments": 0,
+      "published_at": "2026-12-18T08:35:02Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/bZOYUXNlmq8",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/bZOYUXNlmq8/mqdefault.jpg"
+    },
+    {
+      "id": "npSFKgJkS5s",
+      "title": "10-Year Note Ebbs Trading Setup | Jack Broz Hindi #Shorts",
+      "views": 46,
+      "likes": 1,
+      "comments": 0,
+      "published_at": "2026-12-18T08:36:10Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/npSFKgJkS5s",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/npSFKgJkS5s/mqdefault.jpg"
+    },
+    {
+      "id": "TY03r8vvxN4",
+      "title": "Candlestick se Trader Emotion Padho | Greg Capra Hindi #Shorts",
+      "views": 43,
+      "likes": 2,
+      "comments": 0,
+      "published_at": "2026-12-18T08:35:52Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/TY03r8vvxN4",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/TY03r8vvxN4/mqdefault.jpg"
+    },
+    {
+      "id": "_3l181tWBFo",
+      "title": "Resting Orders Scaling",
+      "views": 37,
+      "likes": 2,
+      "comments": 0,
+      "published_at": "2026-12-19T10:58:12Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/_3l181tWBFo",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/_3l181tWBFo/mqdefault.jpg"
+    },
+    {
+      "id": "yVsKYMcf7E4",
+      "title": "Scientific Strategy Testing",
+      "views": 32,
+      "likes": 4,
+      "comments": 0,
+      "published_at": "2026-12-19T10:45:43Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/yVsKYMcf7E4",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/yVsKYMcf7E4/mqdefault.jpg"
+    },
+    {
+      "id": "2Kf9nyn1L1M",
+      "title": "5:1 Risk-Reward Ratio: Lose More Trades, Still Profit! #Shorts",
+      "views": 30,
+      "likes": 1,
+      "comments": 0,
+      "published_at": "2026-12-20T10:30:29Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/2Kf9nyn1L1M",
+      "is_today": true,
+      "thumb": "https://i.ytimg.com/vi/2Kf9nyn1L1M/mqdefault.jpg"
+    },
+    {
+      "id": "Ovf7_-Qtaz8",
+      "title": "Candlestick Tail का राज़! 📉 मार्केट रिजेक्शन कैसे समझें? | Price Action",
+      "views": 25,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-10-23T08:50:28Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/Ovf7_-Qtaz8",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/Ovf7_-Qtaz8/mqdefault.jpg"
+    },
+    {
+      "id": "Ko8fLmezeh4",
+      "title": "Bull Flag Pattern & Volume Breakout | शेयर भागने से पहले ऐसे पहचानें! #TechnicalAnalysis",
+      "views": 25,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-10-22T14:10:45Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/Ko8fLmezeh4",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/Ko8fLmezeh4/mqdefault.jpg"
+    },
+    {
+      "id": "vpXmxBKPlQo",
+      "title": "System se zyada Trader Important",
+      "views": 23,
+      "likes": 2,
+      "comments": 0,
+      "published_at": "2026-12-19T10:48:38Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/vpXmxBKPlQo",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/vpXmxBKPlQo/mqdefault.jpg"
+    },
+    {
+      "id": "gml9EFCVakw",
+      "title": "Price Void ke baad W-Bottom Setup | Greg Capra Trading #Shorts",
+      "views": 21,
+      "likes": 1,
+      "comments": 0,
+      "published_at": "2026-12-18T08:35:22Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/gml9EFCVakw",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/gml9EFCVakw/mqdefault.jpg"
+    },
+    {
+      "id": "QlxMuRlwIIc",
+      "title": "Hammer Pattern से बॉटम पर यू-टर्न पकड़ें! 🔨 | Bullish Reversal Trading",
+      "views": 20,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-10-23T08:52:10Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/QlxMuRlwIIc",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/QlxMuRlwIIc/mqdefault.jpg"
+    },
+    {
+      "id": "YwURzwcE4Jk",
+      "title": "False Breakout में फंसने से कैसे बचें? 🚫 | Trap Trading Exposed",
+      "views": 19,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-10-24T10:10:44Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/YwURzwcE4Jk",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/YwURzwcE4Jk/mqdefault.jpg"
+    },
+    {
+      "id": "d7891BpISRE",
+      "title": "IPO Investment Rules | महंगे IPO के हाइप से कैसे बचें? #IPOTips",
+      "views": 19,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-10-22T14:16:15Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/d7891BpISRE",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/d7891BpISRE/mqdefault.jpg"
+    },
+    {
+      "id": "fV6H7FedsZw",
+      "title": "Candlestick Body vs Shadow का असली सच! 📈 | Stock Market Basics Hindi",
+      "views": 17,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-10-23T08:48:35Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/fV6H7FedsZw",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/fV6H7FedsZw/mqdefault.jpg"
+    },
+    {
+      "id": "8gXQYqxYqnA",
+      "title": "W-Bottom Without Prior Support = Weak Reversal | Greg Capra #Shorts",
+      "views": 15,
+      "likes": 1,
+      "comments": 0,
+      "published_at": "2026-12-18T08:34:25Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/8gXQYqxYqnA",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/8gXQYqxYqnA/mqdefault.jpg"
+    },
+    {
+      "id": "j6eMcrpjCjc",
+      "title": "Candlestick + Support Line: पावरफुल ट्रेडिंग सेटअप! 📊 | Confluence Strategy",
+      "views": 15,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-10-23T08:56:15Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/j6eMcrpjCjc",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/j6eMcrpjCjc/mqdefault.jpg"
+    },
+    {
+      "id": "7GQkpW0S9Jc",
+      "title": "Right Sector at Right Time | शेयर बाज़ार में सही सेक्टर कैसे चुनें? #StockMarket",
+      "views": 15,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-10-22T10:46:20Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/7GQkpW0S9Jc",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/7GQkpW0S9Jc/mqdefault.jpg"
+    },
+    {
+      "id": "057jkDob11M",
+      "title": "Confirmed Support & Defined Trend in Eminis | Matt Brown #Shorts",
+      "views": 13,
+      "likes": 1,
+      "comments": 0,
+      "published_at": "2026-12-18T08:33:43Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/057jkDob11M",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/057jkDob11M/mqdefault.jpg"
+    },
+    {
+      "id": "7JNDLuoqiDs",
+      "title": "Backtest Over-Optimization se Bachho | Trading Mistake Hindi #Shorts",
+      "views": 12,
+      "likes": 1,
+      "comments": 0,
+      "published_at": "2026-12-18T08:33:15Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/7JNDLuoqiDs",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/7JNDLuoqiDs/mqdefault.jpg"
+    },
+    {
+      "id": "YsRPFHwF0ew",
+      "title": "Catching Air' क्या है? ओवर-एक्सटेंडेड शेयर में एंट्री न लें 📈 | Mean Reversion",
+      "views": 12,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-10-24T10:12:56Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/YsRPFHwF0ew",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/YsRPFHwF0ew/mqdefault.jpg"
+    },
+    {
+      "id": "Fz-N3o23PKA",
+      "title": "Track Smart Money with FII/DII Data & Open Interest | बाज़ार की असली दिशा पहचानें #SmartMoney",
+      "views": 10,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-10-22T14:12:57Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/Fz-N3o23PKA",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/Fz-N3o23PKA/mqdefault.jpg"
+    },
+    {
+      "id": "y3nyMH9C_60",
+      "title": "System se zyada Trader Important",
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T10:57:58Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/y3nyMH9C_60",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/y3nyMH9C_60/mqdefault.jpg"
+    },
+    {
+      "id": "ipn9303IW3Q",
+      "title": "Big Range Bar ke baad Momentum Trading | Kevin Davey Hindi #Shorts",
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-12-18T08:32:53Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/ipn9303IW3Q",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/ipn9303IW3Q/mqdefault.jpg"
+    },
+    {
+      "id": "ta4MjLlDmo0",
+      "title": "Shooting Star Pattern: टॉप पर एग्जिट करने की स्ट्रेटेजी! 🌠 | Bearish Pattern",
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-10-23T08:54:24Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/ta4MjLlDmo0",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/ta4MjLlDmo0/mqdefault.jpg"
+    },
+    {
+      "id": "RZ-gHIdevD8",
+      "title": "Chart Nahi, Emotions Aapka Account Udaate Hain! #Shorts",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T11:27:45Z",
+      "privacy": "private",
+      "publish_at": "2026-12-22T00:30:00Z",
+      "url": "https://youtube.com/shorts/RZ-gHIdevD8",
+      "is_today": false,
+      "thumb": "https://i9.ytimg.com/vi/RZ-gHIdevD8/mqdefault.jpg?sqp=CJySn9kG&rs=AOn4CLBgj_85H9eQ7liV1jFreCmUYMBnhA"
+    },
+    {
+      "id": "A2Plw2cOCDU",
+      "title": "Pro Traders Ki Secret Aadat: Post-Market Analysis! #Shorts",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T11:27:32Z",
+      "privacy": "private",
+      "publish_at": "2026-12-21T08:30:00Z",
+      "url": "https://youtube.com/shorts/A2Plw2cOCDU",
+      "is_today": false,
+      "thumb": "https://i9.ytimg.com/vi/A2Plw2cOCDU/mqdefault.jpg?sqp=CJySn9kG&rs=AOn4CLBk861CNdyOYYWSqXctqu2BmgRbgw"
+    },
+    {
+      "id": "dibxtd1e85c",
+      "title": "Market Badalta Hai, Kya Aapki Strategy Badalti Hai? #Shorts",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T11:27:15Z",
+      "privacy": "private",
+      "publish_at": "2026-12-21T06:30:00Z",
+      "url": "https://youtube.com/shorts/dibxtd1e85c",
+      "is_today": false,
+      "thumb": "https://i9.ytimg.com/vi/dibxtd1e85c/mqdefault.jpg?sqp=CJySn9kG&rs=AOn4CLDPIQQGYuS3_9e-GFhRnJzn5c2dZw"
+    },
+    {
+      "id": "nx-kGa7xWPU",
+      "title": "Capital Bachao, Profit Apne Aap Aayega! Risk Management #Shorts",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T11:03:13Z",
+      "privacy": "private",
+      "publish_at": "2026-12-21T04:30:00Z",
+      "url": "https://youtube.com/shorts/nx-kGa7xWPU",
+      "is_today": false,
+      "thumb": "https://i9.ytimg.com/vi/nx-kGa7xWPU/mqdefault.jpg?sqp=CJySn9kG&rs=AOn4CLDxU3tW6r2rn3ZaQ2NvIuyua2L7Hw"
+    },
+    {
+      "id": "HhbcfeUcxRw",
+      "title": "Trading Mein Patience Hi Asli Profit Hai! #Shorts",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T11:03:00Z",
+      "privacy": "private",
+      "publish_at": "2026-12-21T02:30:00Z",
+      "url": "https://youtube.com/shorts/HhbcfeUcxRw",
+      "is_today": false,
+      "thumb": "https://i9.ytimg.com/vi/HhbcfeUcxRw/mqdefault.jpg?sqp=CJySn9kG&rs=AOn4CLCNw1_asWq0oI_GVmBkitmsp5tJ1w"
+    },
+    {
+      "id": "gsxoG7ZGkWg",
+      "title": "90% Traders Ye 1 Discipline Rule Todkar Loss Karte Hain! #Shorts",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T11:02:46Z",
+      "privacy": "private",
+      "publish_at": "2026-12-21T00:30:00Z",
+      "url": "https://youtube.com/shorts/gsxoG7ZGkWg",
+      "is_today": false,
+      "thumb": "https://i9.ytimg.com/vi/gsxoG7ZGkWg/mqdefault.jpg?sqp=CJySn9kG&rs=AOn4CLDzCMxtvhceoRxFx6o6hP-8MIr_cw"
+    },
+    {
+      "id": "nc6-s9MGt10",
+      "title": "45-Degree Pivot Steps: Spot Clean Trend Momentum! #Shorts",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-12-20T10:32:07Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/nc6-s9MGt10",
+      "is_today": true,
+      "thumb": "https://i.ytimg.com/vi/nc6-s9MGt10/mqdefault.jpg"
+    },
+    {
+      "id": "nyRf3rc6Pvo",
+      "title": "Resting Orders Scaling",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "published_at": "2026-12-19T10:48:23Z",
+      "privacy": "public",
+      "publish_at": null,
+      "url": "https://youtube.com/shorts/nyRf3rc6Pvo",
+      "is_today": false,
+      "thumb": "https://i.ytimg.com/vi/nyRf3rc6Pvo/mqdefault.jpg"
+    }
   ]
 }
