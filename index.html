@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ArthPixel Learn — YouTube Shorts Automation Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #080d1a; --card: #10182b; --border: #1f2d4a;
+      --text: #e8eefc; --muted: #8b9dc3;
+      --emerald: #10b981; --amber: #f59e0b; --blue: #3b82f6;
+      --violet: #8b5cf6; --cyan: #06b6d4;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top right, #122042 0%, var(--bg) 52%);
+      color: var(--text); min-height: 100vh; padding: 24px 18px 60px; line-height: 1.5;
+    }
+    .container { max-width: 1240px; margin: 0 auto; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 24px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .logo { width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, var(--emerald), var(--blue)); display: grid; place-items: center; font-weight: 800; font-size: 18px; color: #fff; box-shadow: 0 8px 24px rgba(16,185,129,.25); }
+    .brand h1 { font-size: 21px; font-weight: 800; letter-spacing: -.02em; }
+    .brand p { font-size: 13px; color: var(--muted); }
+    .header-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .sync-pill { font-size: 12px; color: var(--muted); background: var(--card); border: 1px solid var(--border); padding: 7px 12px; border-radius: 999px; display: inline-flex; align-items: center; gap: 7px; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--emerald); box-shadow: 0 0 10px var(--emerald); }
+    button.btn { background: linear-gradient(135deg, #2563eb, #1d4ed8); color: #fff; border: none; border-radius: 10px; padding: 8px 14px; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .btn-ghost { background: var(--card); color: var(--text); border: 1px solid var(--border); text-decoration: none; padding: 7px 12px; border-radius: 10px; font-size: 12px; font-weight: 600; }
+    .btn-ghost:hover { border-color: var(--blue); }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-bottom: 22px; }
+    .kpi { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; transition: transform .15s, border-color .15s; }
+    .kpi:hover { transform: translateY(-2px); border-color: #2f4570; }
+    .kpi .label { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 600; }
+    .kpi .value { font-size: 32px; font-weight: 800; margin: 6px 0 4px; letter-spacing: -.03em; }
+    .kpi .sub { font-size: 12px; color: var(--muted); }
+    .progress { width: 100%; height: 7px; border-radius: 999px; background: #1a2540; overflow: hidden; margin-top: 10px; }
+    .progress > span { display: block; height: 100%; border-radius: 999px; transition: width .4s; }
+    .section { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px; margin-bottom: 20px; }
+    .section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 16px; }
+    .section-head h2 { font-size: 16px; font-weight: 700; }
+    .section-head span { font-size: 12px; color: var(--muted); }
+    .slots-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+    .slot { background: #0c1324; border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; }
+    .slot .time { font-size: 14px; font-weight: 700; color: var(--cyan); }
+    .slot .stitle { font-size: 12px; color: var(--text); margin-top: 4px; min-height: 34px; }
+    .slot.filled { border-color: rgba(16,185,129,.45); }
+    .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+    .tab { background: #0c1324; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 5px 12px; font-size: 12px; font-weight: 600; cursor: pointer; }
+    .tab.active { background: var(--blue); border-color: var(--blue); color: #fff; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); padding: 10px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+    td { padding: 11px 10px; border-bottom: 1px solid rgba(31,45,74,.6); vertical-align: middle; }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: rgba(255,255,255,.02); }
+    a.link { color: #60a5fa; text-decoration: none; font-weight: 600; white-space: nowrap; }
+    a.link:hover { text-decoration: underline; }
+    .badge { display: inline-flex; align-items: center; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; white-space: nowrap; }
+    .b-live { background: rgba(16,185,129,.15); color: #34d399; border: 1px solid rgba(16,185,129,.35); }
+    .b-scheduled { background: rgba(59,130,246,.15); color: #60a5fa; border: 1px solid rgba(59,130,246,.35); }
+    .b-completed { background: rgba(6,182,212,.15); color: #22d3ee; border: 1px solid rgba(6,182,212,.35); }
+    .b-generating { background: rgba(245,158,11,.15); color: #fbbf24; border: 1px solid rgba(245,158,11,.35); }
+    .b-pending { background: rgba(139,157,195,.12); color: #94a3b8; border: 1px solid rgba(139,157,195,.25); }
+    .b-progress { background: rgba(139,92,246,.18); color: #c4b5fd; border: 1px solid rgba(139,92,246,.4); }
+    .rules-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
+    .rule-item { background: #0c1324; border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; font-size: 12px; }
+    .rule-item strong { display: block; color: var(--text); margin-bottom: 2px; font-size: 13px; }
+    .rule-item span { color: var(--muted); }
+    footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 28px; }
+    .empty { text-align: center; color: var(--muted); padding: 20px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">AP</div>
+        <div>
+          <h1>ArthPixel Learn — Shorts Automation</h1>
+          <p id="channelSubtitle">@arthpixellearn · Stock Market Hindi 3D Shorts Control Tower</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <div class="sync-pill"><span class="dot"></span><span id="lastSync">Loading...</span></div>
+        <a class="btn-ghost" href="https://youtube.com/@arthpixellearn/shorts" target="_blank" rel="noopener">YouTube Shorts ↗</a>
+        <a class="btn-ghost" id="driveLink" href="#" target="_blank" rel="noopener">G-Drive Shorts ↗</a>
+        <button class="btn" onclick="loadData()">Refresh</button>
+      </div>
+    </header>
+    <div class="kpi-grid">
+      <div class="kpi"><div class="label">Uploaded Live</div><div class="value" id="kpiLive" style="color:var(--emerald);">—</div><div class="sub">Public on @arthpixellearn</div></div>
+      <div class="kpi"><div class="label">Scheduled on YouTube</div><div class="value" id="kpiScheduled" style="color:var(--blue);">—</div><div class="sub">Auto-publishes every 2 hrs (IST)</div></div>
+      <div class="kpi"><div class="label">Ready Buffer</div><div class="value" id="kpiReady" style="color:var(--cyan);">—</div><div class="sub">Rendered MP4s awaiting upload</div></div>
+      <div class="kpi"><div class="label">Generating Now</div><div class="value" id="kpiGenerating" style="color:var(--amber);">—</div><div class="sub">NotebookLM Pro (max 3 concurrent)</div></div>
+      <div class="kpi"><div class="label">G-Drive Shorts Folder</div><div class="value" id="kpiDrive" style="color:var(--violet);">—</div><div class="sub" id="kpiDriveSub">Cleanup triggers at 150 videos</div><div class="progress"><span id="driveBar" style="width:0%;background:linear-gradient(90deg,var(--violet),var(--cyan));"></span></div></div>
+    </div>
+    <div class="section"><div class="section-head"><h2>Daily Publish Slots (5 Shorts/Day · 2-Hour Gap · IST)</h2><span id="nextScheduleDate">—</span></div><div class="slots-grid" id="slotsGrid"></div></div>
+    <div class="section">
+      <div class="section-head"><h2>Uploaded &amp; Scheduled Videos</h2><div class="tabs"><button class="tab active" data-filter="all" onclick="setFilter('all', this)">All</button><button class="tab" data-filter="live" onclick="setFilter('live', this)">Live</button><button class="tab" data-filter="scheduled" onclick="setFilter('scheduled', this)">Scheduled</button></div></div>
+      <div class="table-wrap"><table><thead><tr><th>#</th><th>Title</th><th>Source</th><th>Status</th><th>Publish Time (IST)</th><th>Link</th></tr></thead><tbody id="videosBody"></tbody></table></div>
+    </div>
+    <div class="section">
+      <div class="section-head"><h2 id="activeBookTitle">Active Book Queue</h2><span id="activeBookProgress">—</span></div>
+      <div class="progress" style="margin-bottom:14px;"><span id="bookBar" style="width:0%;background:linear-gradient(90deg,var(--emerald),var(--cyan));"></span></div>
+      <div class="table-wrap"><table><thead><tr><th>#</th><th>Hindi Short Title</th><th>Keywords</th><th>Status</th></tr></thead><tbody id="queueBody"></tbody></table></div>
+    </div>
+    <div class="section">
+      <div class="section-head"><h2>Sequential Book Library (Books on stock market)</h2><span id="booksSummary">—</span></div>
+      <div class="table-wrap"><table><thead><tr><th>Book #</th><th>PDF Filename</th><th>Size</th><th>Status</th></tr></thead><tbody id="booksBody"></tbody></table></div>
+    </div>
+    <div class="section"><div class="section-head"><h2>Active Automation Rules</h2><span>Zero secrets stored on this dashboard</span></div><div class="rules-row" id="rulesRow"></div></div>
+    <footer>ArthPixel Learn Automation Control Tower · Hosted on GitHub Pages · Public Read-Only Status View</footer>
+  </div>
+  <script>
+    let currentData = null, activeFilter = 'all';
+    function fmtIST(iso) { if (!iso) return '—'; try { return new Date(iso).toLocaleString('en-IN', { timeZone: 'Asia/Kolkata', day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: true }) + ' IST'; } catch { return iso; } }
+    function fmtMB(bytes) { return bytes ? (bytes / (1024 * 1024)).toFixed(2) + ' MB' : '—'; }
+    function badge(status) {
+      const s = (status || 'pending').toLowerCase();
+      const map = { live:['b-live','Live'], public:['b-live','Live'], scheduled:['b-scheduled','Scheduled'], completed:['b-completed','Ready'], uploaded:['b-live','Uploaded'], generating:['b-generating','Generating'], in_progress:['b-progress','In Progress'], pending:['b-pending','Pending'] };
+      const [cls, label] = map[s] || ['b-pending', status];
+      return `<span class="badge ${cls}">${label}</span>`;
+    }
+    function setFilter(f, el) { activeFilter = f; document.querySelectorAll('.tab').forEach(t => t.classList.remove('active')); el.classList.add('active'); renderVideos(); }
+    function renderVideos() {
+      const body = document.getElementById('videosBody');
+      const items = (currentData?.uploaded_videos || []).slice().reverse();
+      const filtered = items.filter(v => { const isSched = Boolean(v.publish_at) && new Date(v.publish_at) > new Date(); if (activeFilter === 'live') return !isSched; if (activeFilter === 'scheduled') return isSched; return true; });
+      if (!filtered.length) { body.innerHTML = '<tr><td colspan="6" class="empty">No videos in this view yet.</td></tr>'; return; }
+      body.innerHTML = filtered.map((v, i) => {
+        const isSched = Boolean(v.publish_at) && new Date(v.publish_at) > new Date();
+        return `<tr><td>${filtered.length - i}</td><td style="font-weight:600;max-width:340px;">${v.title}</td><td style="color:var(--muted);">${v.source_name || '—'}</td><td>${badge(isSched ? 'scheduled' : 'live')}</td><td style="color:var(--muted);white-space:nowrap;">${v.publish_at ? fmtIST(v.publish_at) : fmtIST(v.uploaded_at_utc)}</td><td><a class="link" href="${v.youtube_url}" target="_blank" rel="noopener">Watch ↗</a></td></tr>`;
+      }).join('');
+    }
+    function renderSlots() {
+      const grid = document.getElementById('slotsGrid');
+      const slots = currentData?.rules?.upload_times_ist || ['06:00','08:00','10:00','12:00','14:00'];
+      const dateLabel = currentData?.schedule_date || 'Next Day';
+      document.getElementById('nextScheduleDate').textContent = `Schedule Date: ${dateLabel}`;
+      const scheduled = (currentData?.uploaded_videos || []).filter(v => v.publish_at && v.publish_at.startsWith(dateLabel));
+      const utcMap = { '06:00': '00:30', '08:00': '02:30', '10:00': '04:30', '12:00': '06:30', '14:00': '08:30' };
+      grid.innerHTML = slots.map(t => {
+        const hit = scheduled.find(v => (v.publish_at || '').includes(`T${utcMap[t]}:`));
+        return `<div class="slot ${hit ? 'filled' : ''}"><div style="display:flex;justify-content:space-between;align-items:center;"><span class="time">${t} IST</span>${hit ? badge('scheduled') : badge('pending')}</div><div class="stitle">${hit ? hit.title : 'Open slot — awaiting next rendered Short'}</div></div>`;
+      }).join('');
+    }
+    function render() {
+      const d = currentData, now = new Date(), vids = d.uploaded_videos || [];
+      const liveCount = vids.filter(v => !v.publish_at || new Date(v.publish_at) <= now).length;
+      const schedCount = vids.filter(v => v.publish_at && new Date(v.publish_at) > now).length;
+      const queue = d.generated_queue || [];
+      const genCount = queue.filter(q => q.status === 'generating').length;
+      const readyCount = queue.filter(q => q.status === 'completed').length;
+      const driveCount = d.drive_shorts_count ?? 0, threshold = d.rules?.drive_cleanup_threshold || 150;
+      document.getElementById('lastSync').textContent = 'Synced: ' + fmtIST(d.last_updated_utc);
+      document.getElementById('driveLink').href = d.drive?.shorts_folder_url || '#';
+      document.getElementById('kpiLive').textContent = liveCount;
+      document.getElementById('kpiScheduled').textContent = schedCount;
+      document.getElementById('kpiReady').textContent = readyCount;
+      document.getElementById('kpiGenerating').textContent = genCount;
+      document.getElementById('kpiDrive').textContent = `${driveCount} / ${threshold}`;
+      document.getElementById('kpiDriveSub').textContent = `${Math.max(0, threshold - driveCount)} left before auto-cleanup`;
+      document.getElementById('driveBar').style.width = Math.min(100, (driveCount / threshold) * 100) + '%';
+      renderSlots(); renderVideos();
+      const ab = d.active_book;
+      if (ab) { const done = queue.filter(q => ['completed','scheduled','uploaded','live'].includes(q.status)).length; document.getElementById('activeBookTitle').textContent = `Book #${ab.book_num} Queue — ${ab.filename}`; document.getElementById('activeBookProgress').textContent = `${done} / ${queue.length} completed or scheduled`; document.getElementById('bookBar').style.width = queue.length ? ((done / queue.length) * 100) + '%' : '0%'; }
+      document.getElementById('queueBody').innerHTML = queue.map(q => `<tr><td>${q.num}</td><td style="font-weight:600;">${q.title_hi || q.topic_slug}</td><td style="color:var(--muted);font-size:12px;">${q.keywords || '—'}</td><td>${badge(q.status)}</td></tr>`).join('');
+      const books = d.books || [];
+      document.getElementById('booksSummary').textContent = `${books.filter(b => b.status === 'completed').length} / ${books.length} books completed`;
+      document.getElementById('booksBody').innerHTML = books.map(b => `<tr><td>#${b.book_num}</td><td style="font-weight:500;">${b.filename}</td><td style="color:var(--muted);white-space:nowrap;">${fmtMB(b.size)}</td><td>${badge(b.status)}</td></tr>`).join('');
+      const r = d.rules || {};
+      document.getElementById('rulesRow').innerHTML = [['Daily Upload Limit',`${r.daily_upload_limit||5} Shorts / day`],['Publish Timing (IST)',(r.upload_times_ist||[]).join(', ')],['Language & Ratio',`${(r.language||'hi').toUpperCase()} · ${r.aspect_ratio||'9:16'} · Short`],['Visual Style',r.visual_style||'3D animated'],['NotebookLM Pro Target',`~${r.generation_daily_target||17}/day · ${r.generation_max_concurrent||3} concurrent`],['Drive Cleanup Rule',`Delete uploaded at ≥ ${r.drive_cleanup_threshold||150} files`]].map(([k,v])=>`<div class="rule-item"><strong>${k}</strong><span>${v}</span></div>`).join('');
+    }
+    async function loadData() { try { const res = await fetch('./data/status.json?t=' + Date.now()); currentData = await res.json(); render(); } catch { document.getElementById('lastSync').textContent = 'Failed to load status.json'; } }
+    loadData(); setInterval(loadData, 60000);
+  </script>
+</body>
+</html>
