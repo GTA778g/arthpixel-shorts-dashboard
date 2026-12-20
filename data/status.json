@@ -383,10 +383,57 @@
       "status": "pending"
     },
     {
-      "num": 13,
       "book_num": 13,
       "filename": "scalping_trading_strategies_free_pdf.pdf",
       "size": 484562,
+      "status": "pending"
+    },
+    {
+      "book_num": 14,
+      "filename": "scalping_trading_top_5_strategies_making.pdf",
+      "size": 458072,
+      "status": "pending"
+    },
+    {
+      "book_num": 15,
+      "filename": "scalping-is-fun-2-part-2-practical-examples.pdf",
+      "size": 1342165,
+      "status": "pending"
+    },
+    {
+      "book_num": 16,
+      "filename": "scalping-is-fun-3-part-3-how-do-i-rate-my-trading-results.pdf",
+      "size": 1507733,
+      "status": "pending"
+    },
+    {
+      "book_num": 17,
+      "filename": "scalping-is-fun-4-part-4-trading-is-flow-business (1).pdf",
+      "size": 425923,
+      "status": "pending"
+    },
+    {
+      "book_num": 18,
+      "filename": "Selling_Option 1.pdf",
+      "size": 6005190,
+      "status": "pending"
+    },
+    {
+      "book_num": 19,
+      "filename": "Short_Term_Trading_Strategies_That_Work_Larry_Connors,_Cesar_Alvarez.pdf",
+      "size": 2997625,
+      "status": "pending"
+    },
+    {
+      "book_num": 20,
+      "filename": "the_indicator_scalping_playbook_marcello.pdf",
+      "size": 2048044,
+      "status": "pending"
+    },
+    {
+      "book_num": 21,
+      "filename": "Trading Psychology Hindi-.pdf",
+      "size": 947665,
       "status": "pending"
     }
   ]
