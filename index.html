@@ -1,251 +1,253 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ArthPixel Learn — YouTube Shorts Cloud Control Tower</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>ArthPixel Learn — 3D Shorts Analytics &amp; Control Tower</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js" defer></script>
   <style>
-    :root { --bg:#080d1a; --card:#10182b; --border:#1f2d4a; --text:#e8eefc; --muted:#8b9dc3; --emerald:#10b981; --amber:#f59e0b; --blue:#3b82f6; --violet:#8b5cf6; --cyan:#06b6d4; --rose:#f43f5e; }
+    :root { --bg:#05070e; --surface:rgba(13,18,32,0.78); --border:rgba(255,255,255,0.085); --border-strong:rgba(255,255,255,0.16); --text:#f1f5f9; --muted:#94a3b8; --dim:#64748b; --emerald:#10b981; --cyan:#22d3ee; --blue:#3b82f6; --violet:#a78bfa; --amber:#f59e0b; --rose:#fb7185; --radius:16px; }
     * { box-sizing:border-box; margin:0; padding:0; }
-    body { font-family:'Inter',system-ui,sans-serif; background:radial-gradient(circle at top right,#122042 0%,var(--bg) 52%); color:var(--text); min-height:100vh; padding:22px 16px 60px; line-height:1.5; }
-    .container { max-width:1240px; margin:0 auto; }
-    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px; margin-bottom:20px; padding-bottom:16px; border-bottom:1px solid var(--border); }
+    html { scroll-behavior:smooth; }
+    body { font-family:'Inter',system-ui,-apple-system,sans-serif; background:radial-gradient(ellipse 80% 50% at 50% -15%,rgba(16,185,129,.16),transparent 60%),radial-gradient(ellipse 60% 45% at 90% 10%,rgba(59,130,246,.14),transparent 55%),var(--bg); color:var(--text); min-height:100vh; overflow-x:hidden; line-height:1.5; font-variant-numeric:tabular-nums; -webkit-font-smoothing:antialiased; }
+    #bg3d { position:fixed; inset:0; width:100vw; height:100vh; pointer-events:none; z-index:0; opacity:.72; }
+    .shell { position:relative; z-index:1; max-width:1280px; margin:0 auto; padding:18px 14px 64px; }
+    @media (min-width:768px) { .shell { padding:26px 22px 72px; } }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); box-shadow:0 10px 30px -12px rgba(0,0,0,.55); transition:border-color .2s ease,transform .2s ease; }
+    .card:hover { border-color:var(--border-strong); }
+    .topbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px; padding:14px 18px; margin-bottom:18px; }
     .brand { display:flex; align-items:center; gap:12px; }
-    .logo { width:44px; height:44px; border-radius:12px; background:linear-gradient(135deg,var(--emerald),var(--blue)); display:grid; place-items:center; font-weight:800; font-size:18px; color:#fff; box-shadow:0 8px 24px rgba(16,185,129,.25); }
-    .brand h1 { font-size:20px; font-weight:800; letter-spacing:-.02em; }
-    .brand p { font-size:12.5px; color:var(--muted); }
-    .actions { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
-    .pill { font-size:12px; color:var(--muted); background:var(--card); border:1px solid var(--border); padding:7px 12px; border-radius:999px; display:inline-flex; align-items:center; gap:7px; }
-    .dot { width:8px; height:8px; border-radius:50%; background:var(--emerald); box-shadow:0 0 10px var(--emerald); }
-    .dot.warn { background:var(--amber); box-shadow:0 0 10px var(--amber); }
-    .dot.bad { background:var(--rose); box-shadow:0 0 10px var(--rose); }
-    .btn { border:none; border-radius:10px; padding:9px 14px; font-size:13px; font-weight:700; cursor:pointer; color:#fff; transition:transform .12s,opacity .12s; }
-    .btn:active { transform:scale(.97); }
-    .btn-run { background:linear-gradient(135deg,#10b981,#059669); box-shadow:0 6px 18px rgba(16,185,129,.3); }
-    .btn-ref { background:linear-gradient(135deg,#2563eb,#1d4ed8); }
-    .btn-ghost { background:var(--card); color:var(--text); border:1px solid var(--border); text-decoration:none; padding:8px 12px; border-radius:10px; font-size:12px; font-weight:600; }
-    .alert { display:none; padding:12px 14px; border-radius:12px; margin-bottom:16px; font-size:13px; font-weight:500; border:1px solid var(--border); }
+    .logo { width:44px; height:44px; border-radius:13px; background:linear-gradient(135deg,#10b981 0%,#06b6d4 50%,#3b82f6 100%); display:grid; place-items:center; font-weight:800; font-size:16px; color:#04111a; box-shadow:0 0 28px rgba(16,185,129,.35); flex-shrink:0; }
+    .brand h1 { font-size:17.5px; font-weight:800; letter-spacing:-.025em; }
+    .brand p { font-size:12px; color:var(--muted); }
+    .top-actions { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+    .pill { display:inline-flex; align-items:center; gap:7px; padding:6px 11px; border-radius:999px; font-size:11.5px; font-weight:600; color:var(--muted); background:rgba(255,255,255,.04); border:1px solid var(--border); }
+    .dot { width:7px; height:7px; border-radius:50%; background:var(--emerald); box-shadow:0 0 8px var(--emerald); }
+    .dot.warn { background:var(--amber); box-shadow:0 0 8px var(--amber); }
+    .dot.bad { background:var(--rose); box-shadow:0 0 8px var(--rose); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:6px; border:none; border-radius:10px; padding:8.5px 14px; font-size:12.5px; font-weight:700; cursor:pointer; transition:transform .12s ease,opacity .15s ease,box-shadow .18s ease; }
+    .btn:active { transform:scale(.96); }
+    .btn-primary { background:linear-gradient(135deg,#10b981,#059669); color:#03150e; box-shadow:0 6px 22px rgba(16,185,129,.35); }
+    .btn-secondary { background:rgba(255,255,255,.06); color:var(--text); border:1px solid var(--border); text-decoration:none; }
+    .hero { display:grid; grid-template-columns:1fr; gap:14px; margin-bottom:18px; }
+    @media (min-width:960px) { .hero { grid-template-columns:1.45fr 1fr; } }
+    .hero-main { padding:22px; display:flex; flex-direction:column; justify-content:space-between; min-height:196px; }
+    .hero-kicker { display:inline-flex; align-items:center; gap:6px; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--emerald); margin-bottom:8px; }
+    .hero-title { font-size:clamp(22px,4vw,31px); font-weight:800; letter-spacing:-.03em; line-height:1.15; margin-bottom:8px; }
+    .hero-desc { font-size:13px; color:var(--muted); max-width:560px; }
+    .hero-stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:18px; }
+    .mini-stat { background:rgba(255,255,255,.035); border:1px solid var(--border); border-radius:12px; padding:10px 12px; }
+    .mini-stat span { display:block; font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; }
+    .mini-stat strong { font-size:20px; font-weight:800; letter-spacing:-.02em; }
+    .spotlight { padding:18px; display:flex; flex-direction:column; justify-content:space-between; gap:12px; }
+    .spot-head { display:flex; justify-content:space-between; align-items:center; }
+    .spot-body { display:flex; gap:12px; align-items:center; }
+    .spot-thumb { width:116px; aspect-ratio:16/9; border-radius:10px; object-fit:cover; border:1px solid var(--border); flex-shrink:0; background:#0b1220; }
+    .spot-title { font-size:13.5px; font-weight:700; line-height:1.35; margin-bottom:5px; }
+    .spot-metrics { display:flex; gap:12px; font-size:12px; color:var(--muted); flex-wrap:wrap; }
+    .spot-metrics b { color:var(--text); }
+    .kpi-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin-bottom:18px; }
+    @media (min-width:900px) { .kpi-grid { grid-template-columns:repeat(6,1fr); } }
+    .kpi { padding:16px; }
+    .kpi .lbl { font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+    .kpi .val { font-size:26px; font-weight:800; margin:5px 0 2px; letter-spacing:-.03em; }
+    .kpi .sub { font-size:11px; color:var(--dim); }
+    .kpi-bar { height:5px; border-radius:999px; background:rgba(255,255,255,.07); overflow:hidden; margin-top:9px; }
+    .kpi-bar > span { display:block; height:100%; border-radius:999px; width:0%; transition:width .7s cubic-bezier(.22,1,.36,1); }
+    .alert { display:none; padding:12px 15px; border-radius:12px; margin-bottom:16px; font-size:13px; font-weight:500; border:1px solid var(--border); }
     .alert.show { display:block; }
     .alert.ok { background:rgba(16,185,129,.12); border-color:rgba(16,185,129,.4); color:#6ee7b7; }
     .alert.err { background:rgba(244,63,94,.12); border-color:rgba(244,63,94,.4); color:#fda4af; }
-    .alert.info { background:rgba(245,158,11,.12); border-color:rgba(245,158,11,.4); color:#fcd34d; }
-    .kpi-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:13px; margin-bottom:20px; }
-    .kpi { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:17px; }
-    .kpi .label { font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); font-weight:700; }
-    .kpi .value { font-size:31px; font-weight:800; margin:5px 0 3px; letter-spacing:-.03em; }
-    .kpi .sub { font-size:12px; color:var(--muted); }
-    .progress { width:100%; height:7px; border-radius:999px; background:#1a2540; overflow:hidden; margin-top:10px; }
-    .progress > span { display:block; height:100%; border-radius:999px; transition:width .4s; }
-    .section { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:18px; margin-bottom:18px; }
-    .section-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px; }
-    .section-head h2 { font-size:15.5px; font-weight:700; }
-    .section-head span { font-size:12px; color:var(--muted); }
-    .slots-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(175px,1fr)); gap:10px; }
-    .slot { background:#0c1324; border:1px solid var(--border); border-radius:12px; padding:12px; }
-    .slot .time { font-size:14px; font-weight:700; color:var(--cyan); }
-    .slot .stitle { font-size:12px; color:var(--text); margin-top:4px; min-height:34px; }
-    .slot.filled { border-color:rgba(16,185,129,.45); }
-    .tabs { display:flex; gap:6px; flex-wrap:wrap; }
-    .tab { background:#0c1324; color:var(--muted); border:1px solid var(--border); border-radius:999px; padding:5px 12px; font-size:12px; font-weight:600; cursor:pointer; }
-    .tab.active { background:var(--blue); border-color:var(--blue); color:#fff; }
+    .section { padding:18px; margin-bottom:18px; }
+    .sec-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px; }
+    .sec-head h2 { font-size:15px; font-weight:700; letter-spacing:-.01em; }
+    .sec-head small { font-size:12px; color:var(--muted); }
+    .today-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:12px; }
+    .vid-card { background:rgba(255,255,255,.03); border:1px solid var(--border); border-radius:13px; overflow:hidden; display:flex; flex-direction:column; transition:transform .18s ease,border-color .18s ease; }
+    .vid-card:hover { transform:translateY(-3px); border-color:rgba(34,211,238,.45); }
+    .vid-card img { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; background:#0a1020; }
+    .vc-body { padding:11px 12px; flex:1; display:flex; flex-direction:column; justify-content:space-between; gap:8px; }
+    .vc-title { font-size:12.5px; font-weight:700; line-height:1.35; }
+    .vc-stats { display:flex; justify-content:space-between; align-items:center; font-size:11.5px; color:var(--muted); }
+    .vc-stats b { color:var(--text); }
+    .chart-rows { display:flex; flex-direction:column; gap:9px; }
+    .chart-row { display:grid; grid-template-columns:minmax(110px,230px) 1fr 56px; gap:10px; align-items:center; font-size:12px; }
+    .chart-label { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; color:var(--text); font-weight:500; }
+    .chart-track { height:10px; border-radius:999px; background:rgba(255,255,255,.06); overflow:hidden; }
+    .chart-fill { height:100%; border-radius:999px; width:0%; }
+    .chart-num { text-align:right; font-weight:700; color:var(--cyan); }
+    .slots-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; }
+    .slot { background:rgba(255,255,255,.028); border:1px solid var(--border); border-radius:12px; padding:12px; }
+    .slot.filled { border-color:rgba(16,185,129,.45); background:rgba(16,185,129,.05); }
+    .slot .time { font-size:13px; font-weight:700; color:var(--cyan); }
+    .slot .stitle { font-size:11.5px; color:var(--text); margin-top:5px; min-height:32px; line-height:1.35; }
+    .controls { display:flex; gap:7px; flex-wrap:wrap; align-items:center; }
+    .tab { background:rgba(255,255,255,.04); color:var(--muted); border:1px solid var(--border); border-radius:999px; padding:5px 11px; font-size:11.5px; font-weight:600; cursor:pointer; }
+    .tab.active { background:var(--emerald); border-color:var(--emerald); color:#041911; }
+    .search-box { background:rgba(255,255,255,.04); color:var(--text); border:1px solid var(--border); border-radius:9px; padding:5.5px 10px; font-size:12px; width:170px; outline:none; }
+    .search-box:focus { border-color:var(--cyan); }
     .table-wrap { overflow-x:auto; }
-    table { width:100%; border-collapse:collapse; font-size:13px; }
-    th { text-align:left; font-size:11px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); padding:9px 10px; border-bottom:1px solid var(--border); white-space:nowrap; }
-    td { padding:10px; border-bottom:1px solid rgba(31,45,74,.6); vertical-align:middle; }
+    table { width:100%; border-collapse:collapse; font-size:12.5px; }
+    th { text-align:left; font-size:10.5px; text-transform:uppercase; letter-spacing:.06em; color:var(--dim); padding:9px 10px; border-bottom:1px solid var(--border); white-space:nowrap; }
+    td { padding:10px; border-bottom:1px solid rgba(255,255,255,.045); vertical-align:middle; }
     tr:last-child td { border-bottom:none; }
-    a.link { color:#60a5fa; text-decoration:none; font-weight:600; white-space:nowrap; }
-    .badge { display:inline-flex; align-items:center; padding:3px 9px; border-radius:999px; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.04em; white-space:nowrap; }
+    tbody tr:hover td { background:rgba(255,255,255,.025); }
+    a.link { color:var(--cyan); text-decoration:none; font-weight:600; white-space:nowrap; }
+    .badge { display:inline-flex; align-items:center; padding:2.5px 8.5px; border-radius:999px; font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:.04em; white-space:nowrap; }
     .b-live { background:rgba(16,185,129,.15); color:#34d399; border:1px solid rgba(16,185,129,.35); }
     .b-scheduled { background:rgba(59,130,246,.15); color:#60a5fa; border:1px solid rgba(59,130,246,.35); }
-    .b-completed { background:rgba(6,182,212,.15); color:#22d3ee; border:1px solid rgba(6,182,212,.35); }
+    .b-completed { background:rgba(34,211,238,.15); color:#22d3ee; border:1px solid rgba(34,211,238,.35); }
     .b-generating { background:rgba(245,158,11,.15); color:#fbbf24; border:1px solid rgba(245,158,11,.35); }
-    .b-pending { background:rgba(139,157,195,.12); color:#94a3b8; border:1px solid rgba(139,157,195,.25); }
-    .b-progress { background:rgba(139,92,246,.18); color:#c4b5fd; border:1px solid rgba(139,92,246,.4); }
-    .b-bad { background:rgba(244,63,94,.16); color:#fda4af; border:1px solid rgba(244,63,94,.4); }
-    .modal-bg { display:none; position:fixed; inset:0; background:rgba(0,0,0,.68); backdrop-filter:blur(4px); place-items:center; z-index:99; padding:16px; }
+    .b-pending { background:rgba(148,163,184,.1); color:#94a3b8; border:1px solid rgba(148,163,184,.22); }
+    .b-progress { background:rgba(167,139,250,.15); color:#c4b5fd; border:1px solid rgba(167,139,250,.35); }
+    .b-bad { background:rgba(244,63,94,.15); color:#fda4af; border:1px solid rgba(244,63,94,.38); }
+    .modal-bg { display:none; position:fixed; inset:0; background:rgba(2,6,16,.74); backdrop-filter:blur(6px); place-items:center; z-index:100; padding:16px; }
     .modal-bg.open { display:grid; }
-    .modal { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px; width:100%; max-width:380px; }
+    .modal { width:100%; max-width:390px; padding:22px; background:#0c1222; }
     .modal h3 { font-size:17px; margin-bottom:6px; }
     .modal p { font-size:12.5px; color:var(--muted); margin-bottom:14px; }
-    .modal input { width:100%; padding:11px 12px; border-radius:10px; border:1px solid var(--border); background:#0c1324; color:var(--text); font-size:15px; margin-bottom:12px; }
+    .modal input[type=password] { width:100%; padding:11px 13px; border-radius:10px; border:1px solid var(--border-strong); background:rgba(255,255,255,.04); color:var(--text); font-size:15px; margin-bottom:12px; outline:none; }
     .modal label { display:flex; align-items:center; gap:8px; font-size:12px; color:var(--muted); margin-bottom:16px; }
-    .modal label input { width:auto; margin:0; }
     .modal-btns { display:flex; gap:8px; justify-content:flex-end; }
-    footer { text-align:center; font-size:12px; color:var(--muted); margin-top:26px; }
+    details summary { cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; font-size:14.5px; font-weight:700; }
+    details summary::-webkit-details-marker { display:none; }
+    details[open] summary { margin-bottom:12px; }
+    .toggle-3d { font-size:11px; color:var(--muted); cursor:pointer; background:none; border:none; text-decoration:underline; }
+    footer { text-align:center; font-size:12px; color:var(--dim); margin-top:26px; display:flex; flex-wrap:wrap; justify-content:center; gap:12px; }
+    .anim-in { opacity:0; transform:translateY(14px); }
+    @media (prefers-reduced-motion:reduce) { .anim-in { opacity:1!important; transform:none!important; } #bg3d { display:none; } }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
+  <canvas id="bg3d" aria-hidden="true"></canvas>
+  <div class="shell">
+    <header class="card topbar anim-in">
       <div class="brand">
         <div class="logo">AP</div>
         <div>
-          <h1>ArthPixel Learn — Cloud Control Tower</h1>
-          <p>@arthpixellearn · PC-Off Hindi 3D Shorts Automation</p>
+          <h1>ArthPixel Learn</h1>
+          <p>@arthpixellearn · 3D Shorts Analytics &amp; PC-Off Control Tower</p>
         </div>
       </div>
-      <div class="actions">
-        <div class="pill"><span class="dot" id="cookieDot"></span><span id="cookieText">Cloud: Checking...</span></div>
-        <div class="pill"><span class="dot"></span><span id="lastSync">Loading...</span></div>
-        <button class="btn btn-run" onclick="openTriggerModal()">&#9654; Run Automation Now</button>
-        <button class="btn btn-ref" onclick="loadData()">Refresh</button>
+      <div class="top-actions">
+        <span class="pill"><span class="dot warn" id="cookieDot"></span><span id="cookieText">Cloud: Checking...</span></span>
+        <span class="pill"><span class="dot"></span><span id="lastSync">Syncing...</span></span>
+        <button class="btn btn-primary" onclick="openTriggerModal()">&#9654; Run Now</button>
+        <button class="btn btn-secondary" onclick="loadData()">Refresh</button>
       </div>
     </header>
-
     <div class="alert" id="toast"></div>
-
-    <div class="kpi-grid">
-      <div class="kpi"><div class="label">Uploaded Live</div><div class="value" id="kpiLive" style="color:var(--emerald);">—</div><div class="sub">Public on YouTube</div></div>
-      <div class="kpi"><div class="label">Scheduled on YouTube</div><div class="value" id="kpiScheduled" style="color:var(--blue);">—</div><div class="sub">Auto-publishes PC-off (IST)</div></div>
-      <div class="kpi"><div class="label">Ready Buffer</div><div class="value" id="kpiReady" style="color:var(--cyan);">—</div><div class="sub">MP4s ready to upload</div></div>
-      <div class="kpi"><div class="label">Generating Now</div><div class="value" id="kpiGenerating" style="color:var(--amber);">—</div><div class="sub">NotebookLM Pro (max 3)</div></div>
-      <div class="kpi"><div class="label">G-Drive Shorts</div><div class="value" id="kpiDrive" style="color:var(--violet);">—</div><div class="sub" id="kpiDriveSub">Cleanup at 150 files</div><div class="progress"><span id="driveBar" style="width:0%;background:linear-gradient(90deg,var(--violet),var(--cyan));"></span></div></div>
-    </div>
-
-    <div class="section">
-      <div class="section-head"><h2>Tomorrow's Publish Slots (21 Dec 2026 · 5/Day IST)</h2><span id="nextScheduleDate">—</span></div>
+    <section class="hero">
+      <div class="card hero-main anim-in">
+        <div>
+          <div class="hero-kicker">&#9679; LIVE YOUTUBE ANALYTICS · 3D ENGINE</div>
+          <h2 class="hero-title">Stock Market Hindi 3D Shorts Autopilot</h2>
+          <p class="hero-desc">Real-time views, likes, today's upload performance, NotebookLM Pro generation queue, and one-tap PC-off Cloudflare trigger.</p>
+        </div>
+        <div class="hero-stats">
+          <div class="mini-stat"><span>All-Time Views</span><strong id="heroViews" style="color:var(--emerald);">0</strong></div>
+          <div class="mini-stat"><span>Today's Views</span><strong id="heroTodayViews" style="color:var(--cyan);">0</strong></div>
+          <div class="mini-stat"><span>Total Likes</span><strong id="heroLikes" style="color:var(--amber);">0</strong></div>
+        </div>
+      </div>
+      <div class="card spotlight anim-in">
+        <div class="spot-head"><span class="badge b-live">&#9733; Top Performer</span><span style="font-size:11.5px;color:var(--muted);" id="spotEng">—</span></div>
+        <div class="spot-body">
+          <img id="spotThumb" class="spot-thumb" src="" alt="Top video thumbnail" />
+          <div>
+            <div class="spot-title" id="spotTitle">Loading top video...</div>
+            <div class="spot-metrics"><span>Views: <b id="spotViews">0</b></span><span>Likes: <b id="spotLikes">0</b></span><span>Comments: <b id="spotComments">0</b></span></div>
+          </div>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;"><a class="link" id="spotLink" href="#" target="_blank" rel="noopener">Watch Top Short ↗</a><span style="font-size:11px;color:var(--dim);" id="spotDate">—</span></div>
+      </div>
+    </section>
+    <section class="kpi-grid">
+      <div class="card kpi anim-in"><div class="lbl">Subscribers</div><div class="val" id="kpiSubs">0</div><div class="sub">@arthpixellearn</div></div>
+      <div class="card kpi anim-in"><div class="lbl">Live Videos</div><div class="val" id="kpiLive" style="color:var(--emerald);">0</div><div class="sub" id="kpiTodaySub">Today: 0</div></div>
+      <div class="card kpi anim-in"><div class="lbl">Scheduled</div><div class="val" id="kpiSched" style="color:var(--blue);">0</div><div class="sub">Auto PC-off (IST)</div></div>
+      <div class="card kpi anim-in"><div class="lbl">Ready Buffer</div><div class="val" id="kpiReady" style="color:var(--cyan);">0</div><div class="sub">Downloaded MP4s</div></div>
+      <div class="card kpi anim-in"><div class="lbl">Today's Likes</div><div class="val" id="kpiTodayLikes" style="color:var(--amber);">0</div><div class="sub" id="kpiCommentsSub">Comments: 0</div></div>
+      <div class="card kpi anim-in"><div class="lbl">G-Drive / 150</div><div class="val" id="kpiDrive" style="color:var(--violet);">0</div><div class="sub" id="kpiDriveSub">Cleanup at 150</div><div class="kpi-bar"><span id="driveBar" style="background:linear-gradient(90deg,var(--violet),var(--cyan));"></span></div></div>
+    </section>
+    <section class="card section anim-in">
+      <div class="sec-head"><h2>Today's Uploaded Shorts (Live Performance)</h2><small id="todaySummary">—</small></div>
+      <div class="today-grid" id="todayGrid"></div>
+    </section>
+    <section class="card section anim-in">
+      <div class="sec-head"><h2>Top 10 Videos Comparison</h2><div class="controls"><button class="tab active" onclick="setChartMetric('views',this)">Views</button><button class="tab" onclick="setChartMetric('likes',this)">Likes</button></div></div>
+      <div class="chart-rows" id="chartRows"></div>
+    </section>
+    <section class="card section anim-in">
+      <div class="sec-head"><h2>Daily Publish Slots (5 Shorts/Day · 2-Hr Gap · IST)</h2><small id="nextScheduleDate">—</small></div>
       <div class="slots-grid" id="slotsGrid"></div>
-    </div>
-
-    <div class="section">
-      <div class="section-head"><h2>Uploaded &amp; Scheduled Videos</h2><div class="tabs"><button class="tab active" data-filter="all" onclick="setFilter('all',this)">All</button><button class="tab" data-filter="live" onclick="setFilter('live',this)">Live</button><button class="tab" data-filter="scheduled" onclick="setFilter('scheduled',this)">Scheduled</button></div></div>
-      <div class="table-wrap"><table><thead><tr><th>#</th><th>Title</th><th>Source</th><th>Status</th><th>Publish (IST)</th><th>Link</th></tr></thead><tbody id="videosBody"></tbody></table></div>
-    </div>
-
-    <div class="section">
-      <div class="section-head"><h2 id="activeBookTitle">Active Book Queue</h2><span id="activeBookProgress">—</span></div>
-      <div class="progress" style="margin-bottom:14px;"><span id="bookBar" style="width:0%;background:linear-gradient(90deg,var(--emerald),var(--cyan));"></span></div>
-      <div class="table-wrap"><table><thead><tr><th>#</th><th>Hindi Short Title</th><th>Keywords</th><th>Status</th></tr></thead><tbody id="queueBody"></tbody></table></div>
-    </div>
-
-    <div class="section">
-      <div class="section-head"><h2>Sequential Book Library (21 PDFs)</h2><span id="booksSummary">—</span></div>
-      <div class="table-wrap"><table><thead><tr><th>Book #</th><th>PDF Filename</th><th>Size</th><th>Status</th></tr></thead><tbody id="booksBody"></tbody></table></div>
-    </div>
-
+    </section>
+    <section class="card section anim-in">
+      <div class="sec-head">
+        <h2>Complete Video Analytics (<span id="totalTracked">0</span> Videos)</h2>
+        <div class="controls">
+          <input class="search-box" id="vidSearch" placeholder="Search title..." oninput="renderAllVideos()" />
+          <button class="tab active" onclick="setVidFilter('all',this)">All</button>
+          <button class="tab" onclick="setVidFilter('today',this)">Today</button>
+          <button class="tab" onclick="setVidFilter('live',this)">Live</button>
+          <button class="tab" onclick="setVidFilter('scheduled',this)">Scheduled</button>
+        </div>
+      </div>
+      <div class="table-wrap"><table><thead><tr><th>#</th><th>Title</th><th>Status</th><th>Views</th><th>Likes</th><th>Eng. %</th><th>Date (IST)</th><th>Link</th></tr></thead><tbody id="allVideosBody"></tbody></table></div>
+    </section>
+    <section class="card section anim-in">
+      <details open><summary><span id="activeBookTitle">Book #1 Queue</span><small id="activeBookProgress" style="color:var(--muted);font-weight:500;">—</small></summary>
+        <div class="kpi-bar" style="margin-bottom:14px;"><span id="bookBar" style="background:linear-gradient(90deg,var(--emerald),var(--cyan));"></span></div>
+        <div class="table-wrap"><table><thead><tr><th>#</th><th>Hindi Short Title</th><th>Keywords</th><th>Status</th></tr></thead><tbody id="queueBody"></tbody></table></div>
+      </details>
+    </section>
+    <section class="card section anim-in">
+      <details><summary><span>Sequential Book Library (21 PDFs)</span><small id="booksSummary" style="color:var(--muted);font-weight:500;">—</small></summary>
+        <div class="table-wrap"><table><thead><tr><th>Book #</th><th>PDF Filename</th><th>Size</th><th>Status</th></tr></thead><tbody id="booksBody"></tbody></table></div>
+      </details>
+    </section>
     <footer>
-      <a class="link" href="https://youtube.com/@arthpixellearn/shorts" target="_blank">YouTube Shorts ↗</a> ·
-      <a class="link" id="driveLink" href="#" target="_blank">G-Drive Shorts ↗</a> ·
-      Relay: Cloudflare Worker + GitHub Actions (Zero secrets in browser)
+      <a class="link" href="https://youtube.com/@arthpixellearn/shorts" target="_blank" rel="noopener">YouTube Channel ↗</a>
+      <a class="link" id="driveLink" href="#" target="_blank" rel="noopener">G-Drive Shorts ↗</a>
+      <button class="toggle-3d" id="toggle3dBtn" onclick="toggle3D()">Pause 3D Background</button>
+      <span>Three.js + Anime.js · Zero Secrets in Browser</span>
     </footer>
   </div>
-
   <div class="modal-bg" id="pinModal">
-    <div class="modal">
+    <div class="card modal">
       <h3>Trigger Cloud Automation</h3>
-      <p>Enter your secret Trigger PIN to run NotebookLM generation, YouTube scheduling &amp; dashboard sync in the cloud (no PC required).</p>
-      <input type="password" id="pinInput" placeholder="Enter your Trigger PIN" autocomplete="off" />
+      <p>Enter your secret Trigger PIN to run NotebookLM generation, YouTube scheduling &amp; analytics sync via Cloudflare Worker (PC-off).</p>
+      <input type="password" id="pinInput" placeholder="Enter 6-digit PIN" autocomplete="off" />
       <label><input type="checkbox" id="rememberPin" checked /> Remember PIN on this phone</label>
-      <div class="modal-btns">
-        <button class="btn-ghost" onclick="closeModal()">Cancel</button>
-        <button class="btn btn-run" id="sendTriggerBtn" onclick="sendTrigger()">Run Now</button>
-      </div>
+      <div class="modal-btns"><button class="btn btn-secondary" onclick="closeModal()">Cancel</button><button class="btn btn-primary" id="sendTriggerBtn" onclick="sendTrigger()">Run Now</button></div>
     </div>
   </div>
-
   <script>
-    const TRIGGER_URL = "https://arthpixel-trigger.global-balika.workers.dev/trigger";
-    let currentData = null, activeFilter = 'all';
-
-    function showToast(msg, type='info') {
-      const t = document.getElementById('toast');
-      t.className = `alert show ${type}`;
-      t.textContent = msg;
-    }
-    function openTriggerModal() {
-      const saved = localStorage.getItem('ap_trigger_pin') || '';
-      document.getElementById('pinInput').value = saved;
-      document.getElementById('pinModal').classList.add('open');
-    }
-    function closeModal() { document.getElementById('pinModal').classList.remove('open'); }
-    async function sendTrigger() {
-      const pin = document.getElementById('pinInput').value.trim();
-      if (!pin) return showToast('Please enter your Trigger PIN.', 'err');
-      if (document.getElementById('rememberPin').checked) localStorage.setItem('ap_trigger_pin', pin);
-      else localStorage.removeItem('ap_trigger_pin');
-      const btn = document.getElementById('sendTriggerBtn');
-      btn.disabled = true; btn.textContent = 'Triggering...';
-      try {
-        const res = await fetch(TRIGGER_URL, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'x-trigger-pin': pin },
-          body: JSON.stringify({ pin })
-        });
-        const data = await res.json();
-        closeModal();
-        if (res.ok && data.ok) showToast('Triggered! Cloud runner started — refresh dashboard in 2-5 minutes.', 'ok');
-        else showToast(data.error || ('Failed: HTTP ' + res.status), 'err');
-      } catch (e) {
-        closeModal();
-        showToast('Could not reach Cloudflare Worker trigger: ' + e.message, 'err');
-      } finally { btn.disabled = false; btn.textContent = 'Run Now'; }
-    }
-
-    function fmtIST(iso) { if (!iso) return '—'; try { return new Date(iso).toLocaleString('en-IN',{timeZone:'Asia/Kolkata',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',hour12:true})+' IST'; } catch { return iso; } }
-    function fmtMB(bytes) { return bytes ? (bytes/(1024*1024)).toFixed(2)+' MB' : '—'; }
-    function badge(s) {
-      s = (s||'pending').toLowerCase();
-      const map = { live:['b-live','Live'], public:['b-live','Live'], scheduled:['b-scheduled','Scheduled'], completed:['b-completed','Ready'], generating:['b-generating','Generating'], in_progress:['b-progress','In Progress'], pending:['b-pending','Pending'], expired:['b-bad','Expired'] };
-      const [c,l] = map[s] || ['b-pending', s];
-      return `<span class="badge ${c}">${l}</span>`;
-    }
-    function setFilter(f, el) { activeFilter=f; document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active')); el.classList.add('active'); renderVideos(); }
-    function renderVideos() {
-      const body = document.getElementById('videosBody');
-      const items = (currentData?.uploaded_videos||[]).slice().reverse();
-      const filtered = items.filter(v => { const sc = Boolean(v.publish_at) && new Date(v.publish_at)>new Date(); return activeFilter==='live' ? !sc : activeFilter==='scheduled' ? sc : true; });
-      body.innerHTML = filtered.map((v,i) => {
-        const sc = Boolean(v.publish_at) && new Date(v.publish_at)>new Date();
-        return `<tr><td>${filtered.length-i}</td><td style="font-weight:600;max-width:340px;">${v.title}</td><td style="color:var(--muted);">${v.source_name||'—'}</td><td>${badge(sc?'scheduled':'live')}</td><td style="color:var(--muted);white-space:nowrap;">${v.publish_at?fmtIST(v.publish_at):fmtIST(v.uploaded_at_utc)}</td><td><a class="link" href="${v.youtube_url}" target="_blank">Watch ↗</a></td></tr>`;
-      }).join('');
-    }
-    function renderSlots() {
-      const grid = document.getElementById('slotsGrid');
-      const slots = ['06:00','08:00','10:00','12:00','14:00'];
-      const dateLabel = currentData?.schedule_date || '2026-12-21';
-      document.getElementById('nextScheduleDate').textContent = `Schedule Date: ${dateLabel}`;
-      const utcMap = {'06:00':'00:30','08:00':'02:30','10:00':'04:30','12:00':'06:30','14:00':'08:30'};
-      const scheduled = (currentData?.uploaded_videos||[]).filter(v => v.publish_at && v.publish_at.startsWith(dateLabel));
-      grid.innerHTML = slots.map(t => {
-        const hit = scheduled.find(v => (v.publish_at||'').includes(`T${utcMap[t]}:`));
-        return `<div class="slot ${hit?'filled':''}"><div style="display:flex;justify-content:space-between;align-items:center;"><span class="time">${t} IST</span>${hit?badge('scheduled'):badge('pending')}</div><div class="stitle">${hit?hit.title:'Open slot'}</div></div>`;
-      }).join('');
-    }
-    function render() {
-      const d = currentData, now = new Date(), vids = d.uploaded_videos||[];
-      const liveCount = vids.filter(v => !v.publish_at || new Date(v.publish_at)<=now).length;
-      const schedCount = vids.filter(v => v.publish_at && new Date(v.publish_at)>now).length;
-      const q = d.generated_queue||[], gen = q.filter(x=>x.status==='generating').length, ready = q.filter(x=>x.status==='completed').length;
-      const dc = d.drive_shorts_count??0, th = d.rules?.drive_cleanup_threshold||150;
-      const ch = d.cookie_health || 'unknown';
-      const cd = document.getElementById('cookieDot'), ct = document.getElementById('cookieText');
-      if (ch === 'healthy') { cd.className='dot'; ct.textContent='Cookies: Healthy'; }
-      else if (ch === 'expired') { cd.className='dot bad'; ct.textContent='Cookies: Expired (Refresh Sunday)'; showToast('NotebookLM cookies expired — scheduled YouTube Shorts keep posting! Refresh NOTEBOOKLM_COOKIES in GitHub Secrets on Sunday.', 'err'); }
-      else { cd.className='dot warn'; ct.textContent='Cloud: Setup Secrets Pending'; }
-      document.getElementById('lastSync').textContent = 'Synced: '+fmtIST(d.last_updated_utc);
-      document.getElementById('driveLink').href = d.drive?.shorts_folder_url||'#';
-      document.getElementById('kpiLive').textContent = liveCount;
-      document.getElementById('kpiScheduled').textContent = schedCount;
-      document.getElementById('kpiReady').textContent = ready;
-      document.getElementById('kpiGenerating').textContent = gen;
-      document.getElementById('kpiDrive').textContent = `${dc} / ${th}`;
-      document.getElementById('kpiDriveSub').textContent = `${Math.max(0,th-dc)} left before auto-cleanup`;
-      document.getElementById('driveBar').style.width = Math.min(100,(dc/th)*100)+'%';
-      renderSlots(); renderVideos();
-      const done = q.filter(x=>['completed','scheduled','uploaded','live'].includes(x.status)).length;
-      document.getElementById('activeBookTitle').textContent = `Book #${d.active_book?.book_num||1} Queue — ${d.active_book?.filename||''}`;
-      document.getElementById('activeBookProgress').textContent = `${done} / ${q.length} done/scheduled`;
-      document.getElementById('bookBar').style.width = q.length?(done/q.length*100)+'%':'0%';
-      document.getElementById('queueBody').innerHTML = q.map(x=>`<tr><td>${x.num}</td><td style="font-weight:600;">${x.title_hi||x.topic_slug}</td><td style="color:var(--muted);font-size:12px;">${x.keywords||'—'}</td><td>${badge(x.status)}</td></tr>`).join('');
-      const b = d.books||[];
-      document.getElementById('booksSummary').textContent = `${b.filter(x=>x.status==='completed').length} / ${b.length} completed`;
-      document.getElementById('booksBody').innerHTML = b.map(x=>`<tr><td>#${x.book_num}</td><td style="font-weight:500;">${x.filename}</td><td style="color:var(--muted);white-space:nowrap;">${fmtMB(x.size)}</td><td>${badge(x.status)}</td></tr>`).join('');
-    }
-    async function loadData() { try { const r = await fetch('./data/status.json?t='+Date.now()); currentData = await r.json(); render(); } catch { document.getElementById('lastSync').textContent='Load failed'; } }
-    loadData(); setInterval(loadData, 60000);
+    const TRIGGER_URL="https://arthpixel-trigger.global-balika.workers.dev/trigger";
+    let D=null,vidFilter='all',chartMetric='views',animatedOnce=false;
+    function fmtIST(iso){if(!iso)return'—';try{return new Date(iso).toLocaleString('en-IN',{timeZone:'Asia/Kolkata',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',hour12:true})}catch{return iso}}
+    function fmtMB(b){return b?(b/1048576).toFixed(2)+' MB':'—'}
+    function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+    function badge(s){const k=(s||'pending').toLowerCase(),m={live:['b-live','Live'],public:['b-live','Live'],scheduled:['b-scheduled','Scheduled'],private:['b-scheduled','Scheduled'],completed:['b-completed','Ready'],generating:['b-generating','Generating'],in_progress:['b-progress','In Progress'],pending:['b-pending','Pending'],expired:['b-bad','Expired']},[c,l]=m[k]||['b-pending',s];return`<span class="badge ${c}">${esc(l)}</span>`}
+    function showToast(msg,type='info'){const t=document.getElementById('toast');t.className=`alert show ${type}`;t.textContent=msg}
+    function animateCount(id,target){const el=document.getElementById(id);if(!el)return;if(window.anime&&!window.matchMedia('(prefers-reduced-motion:reduce)').matches){const o={v:0};anime({targets:o,v:target,round:1,duration:880,easing:'easeOutExpo',update:()=>{el.textContent=Number(o.v).toLocaleString('en-IN')}})}else{el.textContent=Number(target).toLocaleString('en-IN')}}
+    function openTriggerModal(){document.getElementById('pinInput').value=localStorage.getItem('ap_trigger_pin')||'';document.getElementById('pinModal').classList.add('open')}
+    function closeModal(){document.getElementById('pinModal').classList.remove('open')}
+    async function sendTrigger(){const pin=document.getElementById('pinInput').value.trim();if(!pin)return showToast('Please enter your Trigger PIN.','err');if(document.getElementById('rememberPin').checked)localStorage.setItem('ap_trigger_pin',pin);else localStorage.removeItem('ap_trigger_pin');const btn=document.getElementById('sendTriggerBtn');btn.disabled=true;btn.textContent='Triggering...';try{const res=await fetch(TRIGGER_URL,{method:'POST',headers:{'Content-Type':'application/json','x-trigger-pin':pin},body:JSON.stringify({pin})});const data=await res.json();closeModal();if(res.ok&&data.ok)showToast('Triggered! Cloud runner started — refresh in 2-5 min.','ok');else showToast(data.error||('HTTP '+res.status),'err')}catch(e){closeModal();showToast('Worker unreachable: '+e.message,'err')}finally{btn.disabled=false;btn.textContent='Run Now'}}
+    function setChartMetric(m,el){chartMetric=m;el.parentElement.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));el.classList.add('active');renderChart()}
+    function renderChart(){const vids=(D?.all_videos||[]).filter(v=>v.privacy==='public').slice().sort((a,b)=>(b[chartMetric]||0)-(a[chartMetric]||0)).slice(0,10);const max=Math.max(1,...vids.map(v=>v[chartMetric]||0));document.getElementById('chartRows').innerHTML=vids.map(v=>{const val=v[chartMetric]||0,pct=Math.max(2,(val/max)*100),bg=chartMetric==='views'?'linear-gradient(90deg,#10b981,#22d3ee)':'linear-gradient(90deg,#f59e0b,#fb7185)';return`<div class="chart-row"><div class="chart-label" title="${esc(v.title)}">${esc(v.title)}</div><div class="chart-track"><div class="chart-fill" data-pct="${pct}" style="background:${bg};"></div></div><div class="chart-num">${val.toLocaleString('en-IN')}</div></div>`}).join('');if(window.anime)anime({targets:'#chartRows .chart-fill',width:el=>el.getAttribute('data-pct')+'%',duration:650,delay:anime.stagger(30),easing:'easeOutExpo'});else document.querySelectorAll('#chartRows .chart-fill').forEach(el=>el.style.width=el.getAttribute('data-pct')+'%')}
+    function setVidFilter(f,el){vidFilter=f;el.parentElement.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));el.classList.add('active');renderAllVideos()}
+    function renderAllVideos(){const q=(document.getElementById('vidSearch').value||'').toLowerCase().trim();const vids=(D?.all_videos||[]).filter(v=>{if(q&&!(v.title||'').toLowerCase().includes(q))return false;if(vidFilter==='today')return v.is_today;if(vidFilter==='live')return v.privacy==='public';if(vidFilter==='scheduled')return v.privacy!=='public';return true});document.getElementById('allVideosBody').innerHTML=vids.length?vids.map((v,i)=>{const eng=v.views>0?(((v.likes+v.comments)/v.views)*100).toFixed(1)+'%':'—';return`<tr><td>${i+1}</td><td style="font-weight:600;max-width:320px;">${esc(v.title)}</td><td>${badge(v.privacy==='public'?'live':'scheduled')}</td><td><b>${v.views.toLocaleString('en-IN')}</b></td><td>${v.likes}</td><td style="color:var(--emerald);">${eng}</td><td style="color:var(--muted);white-space:nowrap;">${v.publish_at?fmtIST(v.publish_at):fmtIST(v.published_at)}</td><td><a class="link" href="${v.url}" target="_blank" rel="noopener">Watch ↗</a></td></tr>`}).join(''):'<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:18px;">No matching videos.</td></tr>'}
+    function render(){const a=D.analytics||{},vids=D.all_videos||[],queue=D.generated_queue||[],books=D.books||[],todayVids=vids.filter(v=>v.is_today),top=vids.find(v=>v.privacy==='public')||vids[0],schedCount=vids.filter(v=>v.privacy!=='public').length,readyCount=queue.filter(q=>q.status==='completed').length,dc=D.drive_shorts_count??0,th=D.rules?.drive_cleanup_threshold||150,ch=D.cookie_health||'unknown',cd=document.getElementById('cookieDot'),ct=document.getElementById('cookieText');if(ch==='healthy'){cd.className='dot';ct.textContent='Cookies: Healthy'}else if(ch==='expired'){cd.className='dot bad';ct.textContent='Cookies: Expired';showToast('NotebookLM cookies expired — refresh NOTEBOOKLM_COOKIES on Sunday.','err')}else{cd.className='dot warn';ct.textContent='Cloud: Add Cookie Secret'}document.getElementById('lastSync').textContent=fmtIST(D.last_updated_utc);document.getElementById('driveLink').href=D.drive?.shorts_folder_url||'#';document.getElementById('totalTracked').textContent=vids.length;animateCount('heroViews',a.sum_live_views??a.channel_total_views??0);animateCount('heroTodayViews',a.today_views??0);animateCount('heroLikes',a.sum_live_likes??0);animateCount('kpiSubs',a.subscribers??0);animateCount('kpiLive',a.public_video_count??vids.filter(v=>v.privacy==='public').length);animateCount('kpiSched',schedCount);animateCount('kpiReady',readyCount);animateCount('kpiTodayLikes',a.today_likes??0);document.getElementById('kpiTodaySub').textContent=`Today: ${a.today_live_count??todayVids.length} uploaded`;document.getElementById('kpiCommentsSub').textContent=`Comments: ${a.sum_live_comments??0}`;document.getElementById('kpiDrive').textContent=`${dc}/${th}`;document.getElementById('kpiDriveSub').textContent=`${Math.max(0,th-dc)} left`;document.getElementById('driveBar').style.width=Math.min(100,dc/th*100)+'%';if(top){document.getElementById('spotThumb').src=top.thumb||'';document.getElementById('spotTitle').textContent=top.title;document.getElementById('spotViews').textContent=top.views.toLocaleString('en-IN');document.getElementById('spotLikes').textContent=top.likes;document.getElementById('spotComments').textContent=top.comments;document.getElementById('spotEng').textContent=top.views>0?(((top.likes+top.comments)/top.views)*100).toFixed(1)+'% eng.':'New';document.getElementById('spotLink').href=top.url;document.getElementById('spotDate').textContent=fmtIST(top.published_at)}document.getElementById('todaySummary').textContent=`${todayVids.length} live today · ${a.today_views??0} views · ${a.today_likes??0} likes`;document.getElementById('todayGrid').innerHTML=todayVids.map(v=>`<div class="vid-card"><img src="${v.thumb}" loading="lazy" alt="${esc(v.title)}" /><div class="vc-body"><div class="vc-title">${esc(v.title)}</div><div class="vc-stats"><span><b>${v.views}</b> views · <b>${v.likes}</b> likes</span><a class="link" href="${v.url}" target="_blank" rel="noopener">Watch ↗</a></div></div></div>`).join('');const dateLabel=D.schedule_date||'2026-12-21',utcMap={'06:00':'00:30','08:00':'02:30','10:00':'04:30','12:00':'06:30','14:00':'08:30'},schedList=(D.uploaded_videos||[]).filter(v=>v.publish_at&&v.publish_at.startsWith(dateLabel));document.getElementById('nextScheduleDate').textContent=`Date: ${dateLabel}`;document.getElementById('slotsGrid').innerHTML=['06:00','08:00','10:00','12:00','14:00'].map(t=>{const hit=schedList.find(v=>(v.publish_at||'').includes(`T${utcMap[t]}:`));return`<div class="slot ${hit?'filled':''}"><div style="display:flex;justify-content:space-between;align-items:center;"><span class="time">${t} IST</span>${hit?badge('scheduled'):badge('pending')}</div><div class="stitle">${hit?esc(hit.title):'Open slot'}</div></div>`}).join('');const done=queue.filter(q=>['completed','scheduled','uploaded','live'].includes(q.status)).length;document.getElementById('activeBookTitle').textContent=`Book #${D.active_book?.book_num||1} Queue — ${D.active_book?.filename||''}`;document.getElementById('activeBookProgress').textContent=`${done}/${queue.length} done/scheduled`;document.getElementById('bookBar').style.width=queue.length?(done/queue.length*100)+'%':'0%';document.getElementById('queueBody').innerHTML=queue.map(q=>`<tr><td>${q.num}</td><td style="font-weight:600;">${esc(q.title_hi||q.topic_slug)}</td><td style="color:var(--muted);font-size:11.5px;">${esc(q.keywords||'—')}</td><td>${badge(q.status)}</td></tr>`).join('');document.getElementById('booksSummary').textContent=`${books.filter(b=>b.status==='completed').length}/${books.length} completed`;document.getElementById('booksBody').innerHTML=books.map(b=>`<tr><td>#${b.book_num}</td><td style="font-weight:500;">${esc(b.filename)}</td><td style="color:var(--muted);white-space:nowrap;">${fmtMB(b.size)}</td><td>${badge(b.status)}</td></tr>`).join('');renderChart();renderAllVideos();if(!animatedOnce&&window.anime&&!window.matchMedia('(prefers-reduced-motion:reduce)').matches){animatedOnce=true;anime({targets:'.anim-in',opacity:[0,1],translateY:[16,0],duration:560,delay:anime.stagger(50),easing:'easeOutExpo'})}else{document.querySelectorAll('.anim-in').forEach(el=>{el.style.opacity=1;el.style.transform='none'})}}
+    async function loadData(){try{const r=await fetch('./data/status.json?t='+Date.now());D=await r.json();render()}catch{document.getElementById('lastSync').textContent='Load failed'}}
+    loadData();setInterval(loadData,120000);
+  </script>
+  <script type="module">
+    let animId=null,running=true;const btn=document.getElementById('toggle3dBtn');window.toggle3D=()=>{running=!running;btn.textContent=running?'Pause 3D Background':'Resume 3D Background';if(running&&window.__apLoop)window.__apLoop()};
+    if(!window.matchMedia('(prefers-reduced-motion:reduce)').matches){try{const THREE=await import('https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js');const canvas=document.getElementById('bg3d'),isMobile=window.innerWidth<768;const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:!isMobile,powerPreference:'low-power'});renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));renderer.setSize(window.innerWidth,window.innerHeight,false);const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(48,window.innerWidth/window.innerHeight,0.1,100);camera.position.set(0,0.6,isMobile?12.5:10);scene.add(new THREE.AmbientLight(0xffffff,0.7));const l1=new THREE.PointLight(0x10b981,22,35);l1.position.set(5,6,7);scene.add(l1);const l2=new THREE.PointLight(0x3b82f6,18,35);l2.position.set(-6,-3,5);scene.add(l2);const gg=new THREE.Group();gg.position.set(isMobile?2.2:4.2,1.2,-2.5);gg.add(new THREE.Mesh(new THREE.IcosahedronGeometry(2.1,1),new THREE.MeshBasicMaterial({color:0x22d3ee,wireframe:true,transparent:true,opacity:0.2})));const ring=new THREE.Mesh(new THREE.TorusGeometry(2.65,0.025,8,48),new THREE.MeshBasicMaterial({color:0x10b981,transparent:true,opacity:0.35}));ring.rotation.x=Math.PI/2.6;gg.add(ring);scene.add(gg);const cg=new THREE.Group();cg.position.set(isMobile?-1.8:-4.4,-1.5,-1.8);cg.rotation.y=0.35;const hs=[0.9,1.4,0.8,1.9,1.2,2.3,1.7,2.7,2.1,3.0,2.4,3.3],bm=new THREE.MeshStandardMaterial({color:0x10b981,emissive:0x064e3b,metalness:0.35,roughness:0.35,transparent:true,opacity:0.62}),rm=new THREE.MeshStandardMaterial({color:0xf43f5e,emissive:0x4c0519,metalness:0.35,roughness:0.35,transparent:true,opacity:0.52}),cs=hs.map((h,i)=>{const b=new THREE.Mesh(new THREE.BoxGeometry(0.28,h,0.28),i===0||h>=hs[i-1]?bm:rm);b.position.set((i-5.5)*0.45,h/2-1.2,0);b.userData={baseY:b.position.y,phase:i*0.55};cg.add(b);return b});scene.add(cg);const cnt=isMobile?55:95,pos=new Float32Array(cnt*3);for(let i=0;i<cnt;i++){pos[i*3]=(Math.random()-0.5)*22;pos[i*3+1]=(Math.random()-0.5)*14;pos[i*3+2]=(Math.random()-0.5)*10-2}const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pos,3));const stars=new THREE.Points(pg,new THREE.PointsMaterial({color:0x67e8f9,size:0.075,transparent:true,opacity:0.45}));scene.add(stars);let tx=0,ty=0,cx=0,cy=0;window.addEventListener('pointermove',e=>{tx=(e.clientX/window.innerWidth-0.5)*0.6;ty=(e.clientY/window.innerHeight-0.5)*0.35},{passive:true});window.addEventListener('resize',()=>{camera.aspect=window.innerWidth/window.innerHeight;camera.updateProjectionMatrix();renderer.setSize(window.innerWidth,window.innerHeight,false)},{passive:true});const clock=new THREE.Clock();const loop=()=>{if(!running||document.hidden)return;animId=requestAnimationFrame(loop);const t=clock.getElapsedTime();cx+=(tx-cx)*0.04;cy+=(ty-cy)*0.04;gg.rotation.y=t*0.14+cx*0.6;gg.rotation.x=Math.sin(t*0.2)*0.15+cy*0.4;ring.rotation.z=t*0.22;cg.rotation.y=0.32+cx*0.45;cs.forEach(b=>b.position.y=b.userData.baseY+Math.sin(t*1.15+b.userData.phase)*0.12);stars.rotation.y=t*0.018;renderer.render(scene,camera)};window.__apLoop=loop;document.addEventListener('visibilitychange',()=>{if(!document.hidden&&running)loop();else if(animId)cancelAnimationFrame(animId)});loop()}catch(e){console.warn('3D skipped:',e)}}
   </script>
 </body>
 </html>
