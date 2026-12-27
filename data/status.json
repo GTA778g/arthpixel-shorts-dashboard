@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-27T08:41:59.053541+00:00",
+  "last_updated_utc": "2026-12-27T09:28:44.155736+00:00",
   "schedule_date": "2026-12-28",
   "cookie_health": "healthy",
   "channel": {
@@ -13,7 +13,7 @@
     "shorts_folder_name": "YouTube Shorts",
     "shorts_folder_url": "https://drive.google.com/drive/folders/1bsaCY1orIR88exSDEhB63Az0ZyLval6h"
   },
-  "drive_shorts_count": 4,
+  "drive_shorts_count": 18,
   "rules": {
     "daily_upload_limit": 5,
     "upload_times_ist": [
@@ -924,7 +924,7 @@
       "topic_slug": "analyze-losses-root-cause",
       "title_hi": "Loss के बाद रोना बंद करो, ये 3 चीज़ें Check करो! #Trading",
       "keywords": "trading loss recovery, trade review, trading journal, trading mistakes hindi, drawdown",
-      "status": "generating"
+      "status": "completed"
     },
     {
       "num": 16,
@@ -932,7 +932,7 @@
       "topic_slug": "avoid-revenge-trading",
       "title_hi": "Loss Recover करने की जल्दबाज़ी? Revenge Trading से बचो!",
       "keywords": "revenge trading, drawdown recovery, emotional trading, trading psychology hindi, loss recovery",
-      "status": "generating"
+      "status": "completed"
     },
     {
       "num": 17,
@@ -940,7 +940,7 @@
       "topic_slug": "stop-loss-and-risk-reward",
       "title_hi": "Entry से पहले Stop-Loss और Risk-Reward ऐसे Set करें!",
       "keywords": "risk reward ratio, stop loss placement, risk management, trading setup, stock market tips",
-      "status": "generating"
+      "status": "completed"
     },
     {
       "num": 18,
@@ -948,7 +948,7 @@
       "topic_slug": "fixed-trading-schedule",
       "title_hi": "हर वक़्त Chart मत देखो! Pro Trader का Trading Schedule",
       "keywords": "trading schedule, market hours, market liquidity, trading routine, disciplined trader",
-      "status": "pending"
+      "status": "generating"
     },
     {
       "num": 19,
@@ -956,7 +956,7 @@
       "topic_slug": "trading-work-life-balance",
       "title_hi": "Market बंद होने के बाद भी Tension? Work-Life Balance Rule",
       "keywords": "trading work life balance, trader self care, trading stress, mental energy, trading mindset",
-      "status": "pending"
+      "status": "generating"
     },
     {
       "num": 20,
@@ -964,7 +964,7 @@
       "topic_slug": "trading-marathon-and-community",
       "title_hi": "Trading से रातों-रात अमीर नहीं बनते! Marathon Rule जानो",
       "keywords": "trading marathon, trading community, trading mentor, long term success, stock market reality",
-      "status": "pending"
+      "status": "generating"
     }
   ],
   "books": [
