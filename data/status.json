@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-27T08:13:51.669138+00:00",
+  "last_updated_utc": "2026-12-27T08:26:51.254672+00:00",
   "schedule_date": "2026-12-28",
   "cookie_health": "healthy",
   "channel": {
@@ -566,6 +566,32 @@
       "url": "https://youtube.com/shorts/nyRf3rc6Pvo",
       "is_today": false,
       "thumb": "https://i.ytimg.com/vi/nyRf3rc6Pvo/mqdefault.jpg"
+    },
+    {
+      "youtube_video_id": "9JpY8WWbetc",
+      "title": "Bina Trading Plan Ke Trade = Sabse Badi Galti! #Shorts",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "",
+      "url": "https://youtube.com/shorts/9JpY8WWbetc",
+      "published_at": "2026-12-27T08:24:12.135208+00:00",
+      "publish_at": "2026-12-28T08:30:00Z",
+      "is_today": false
+    },
+    {
+      "youtube_video_id": "DKULK4F7FiE",
+      "title": "Chhote Profits Ko Ignore Mat Karo! Confidence Rule #Shorts",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "",
+      "url": "https://youtube.com/shorts/DKULK4F7FiE",
+      "published_at": "2026-12-27T08:25:56.965209+00:00",
+      "publish_at": "2026-12-28T06:30:00Z",
+      "is_today": false
     }
   ],
   "uploaded_videos": [
@@ -698,6 +724,26 @@
       "privacy_actual": "private",
       "publish_at": "2026-12-28T04:30:00Z",
       "uploaded_at_utc": "2026-12-27T08:00:57Z"
+    },
+    {
+      "youtube_video_id": "9JpY8WWbetc",
+      "youtube_url": "https://youtube.com/shorts/9JpY8WWbetc",
+      "filename": "book01-11-never-trade-without-plan.mp4",
+      "source_name": "Book 01: 25 Trading Rules (English-Hindi)",
+      "title": "Bina Trading Plan Ke Trade = Sabse Badi Galti! #Shorts",
+      "privacy_actual": "private",
+      "publish_at": "2026-12-28T08:30:00Z",
+      "uploaded_at_utc": "2026-12-27T08:24:12.135208+00:00"
+    },
+    {
+      "youtube_video_id": "DKULK4F7FiE",
+      "youtube_url": "https://youtube.com/shorts/DKULK4F7FiE",
+      "filename": "book01-10-celebrate-small-trading-wins.mp4",
+      "source_name": "Book 01: 25 Trading Rules (English-Hindi)",
+      "title": "Chhote Profits Ko Ignore Mat Karo! Confidence Rule #Shorts",
+      "privacy_actual": "private",
+      "publish_at": "2026-12-28T06:30:00Z",
+      "uploaded_at_utc": "2026-12-27T08:25:56.965209+00:00"
     }
   ],
   "generated_queue": [
@@ -779,7 +825,7 @@
       "topic_slug": "celebrate-small-trading-wins",
       "title_hi": "छोटे Profit को Ignore मत करो! Confidence बढ़ाने का Rule",
       "keywords": "trading confidence, small wins, trader motivation, trading mindset hindi, positive reinforcement",
-      "status": "generating"
+      "status": "scheduled"
     },
     {
       "num": 11,
@@ -787,7 +833,7 @@
       "topic_slug": "never-trade-without-plan",
       "title_hi": "बिना Trading Plan के Trade करना = बर्बादी का रास्ता!",
       "keywords": "trading plan, trading mistakes, day trading, swing trading, entry exit rules",
-      "status": "generating"
+      "status": "scheduled"
     },
     {
       "num": 12,
@@ -803,7 +849,7 @@
       "topic_slug": "position-sizing-small-risk",
       "title_hi": "1 Trade में कितना पैसा लगाएं? Position Sizing का सही Rule",
       "keywords": "position sizing, risk per trade, capital protection, money management, stock market hindi",
-      "status": "pending"
+      "status": "generating"
     },
     {
       "num": 14,
@@ -811,7 +857,7 @@
       "topic_slug": "follow-market-trend",
       "title_hi": "Market Reverse होगा ये सोचना बंद करो! Trend Rule समझो",
       "keywords": "trend following, market reversal, technical analysis, trading mistakes, price action hindi",
-      "status": "pending"
+      "status": "generating"
     },
     {
       "num": 15,
