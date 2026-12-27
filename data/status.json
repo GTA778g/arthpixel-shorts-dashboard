@@ -1,7 +1,7 @@
 {
-  "last_updated_utc": "2026-12-26T16:56:28.791336+00:00",
-  "schedule_date": "2026-12-27",
-  "cookie_health": "expired",
+  "last_updated_utc": "2026-12-27T08:02:10.123715+00:00",
+  "schedule_date": "2026-12-28",
+  "cookie_health": "local_relogin_needed",
   "channel": {
     "name": "ArthPixel Learn",
     "handle": "@arthpixellearn",
@@ -668,6 +668,36 @@
       "privacy_actual": "private",
       "publish_at": "2026-12-22T00:30:00Z",
       "uploaded_at_utc": "2026-12-20T11:27:59.461852+00:00"
+    },
+    {
+      "youtube_video_id": "8YkiK1FX4DU",
+      "youtube_url": "https://youtube.com/shorts/8YkiK1FX4DU",
+      "filename": "book01-07-overcoming-fear-of-loss.mp4",
+      "source_name": "Book 01: 25 Trading Rules (English-Hindi)",
+      "title": "Trading Mein Loss Ka Darr Kaise Khatam Karein? #Shorts",
+      "privacy_actual": "private",
+      "publish_at": "2026-12-28T00:30:00Z",
+      "uploaded_at_utc": "2026-12-27T08:00:11Z"
+    },
+    {
+      "youtube_video_id": "QDxRDI_LTZM",
+      "youtube_url": "https://youtube.com/shorts/QDxRDI_LTZM",
+      "filename": "book01-08-controlling-greed-profit-booking.mp4",
+      "source_name": "Book 01: 25 Trading Rules (English-Hindi)",
+      "title": "Trailing Stop-Loss Se Laalach Ko Kaise Control Karein! #Shorts",
+      "privacy_actual": "private",
+      "publish_at": "2026-12-28T02:30:00Z",
+      "uploaded_at_utc": "2026-12-27T08:00:33Z"
+    },
+    {
+      "youtube_video_id": "A01ygsktvCY",
+      "youtube_url": "https://youtube.com/shorts/A01ygsktvCY",
+      "filename": "book01-09-consistency-during-drawdowns.mp4",
+      "source_name": "Book 01: 25 Trading Rules (English-Hindi)",
+      "title": "Drawdown Mein Strategy Badalna: Sabse Badi Galti! #Shorts",
+      "privacy_actual": "private",
+      "publish_at": "2026-12-28T04:30:00Z",
+      "uploaded_at_utc": "2026-12-27T08:00:57Z"
     }
   ],
   "generated_queue": [
@@ -725,7 +755,7 @@
       "topic_slug": "overcoming-fear-of-loss",
       "title_hi": "Loss के डर से सही Trade छूट जाता है? Fear Management Rule",
       "keywords": "fear in trading, stop loss order, realistic expectations, trading psychology hindi, beginner trader",
-      "status": "generating"
+      "status": "scheduled"
     },
     {
       "num": 8,
@@ -733,7 +763,7 @@
       "topic_slug": "controlling-greed-profit-booking",
       "title_hi": "लालच में Profit भी Loss में बदल जाता है! Greed Control",
       "keywords": "greed in trading, trailing stop loss, profit target, systematic trading, stock market hindi",
-      "status": "generating"
+      "status": "scheduled"
     },
     {
       "num": 9,
@@ -741,7 +771,7 @@
       "topic_slug": "consistency-during-drawdowns",
       "title_hi": "लगातार Loss हो रहा है? ये Consistency Rule बचाएगा!",
       "keywords": "trading consistency, losing streak, trading methodology, long term trading, trading psychology",
-      "status": "generating"
+      "status": "scheduled"
     },
     {
       "num": 10,
