@@ -1,7 +1,7 @@
 {
-  "last_updated_utc": "2026-12-27T08:02:10.123715+00:00",
+  "last_updated_utc": "2026-12-27T08:13:51.669138+00:00",
   "schedule_date": "2026-12-28",
-  "cookie_health": "local_relogin_needed",
+  "cookie_health": "healthy",
   "channel": {
     "name": "ArthPixel Learn",
     "handle": "@arthpixellearn",
@@ -779,7 +779,7 @@
       "topic_slug": "celebrate-small-trading-wins",
       "title_hi": "छोटे Profit को Ignore मत करो! Confidence बढ़ाने का Rule",
       "keywords": "trading confidence, small wins, trader motivation, trading mindset hindi, positive reinforcement",
-      "status": "pending"
+      "status": "generating"
     },
     {
       "num": 11,
@@ -787,7 +787,7 @@
       "topic_slug": "never-trade-without-plan",
       "title_hi": "बिना Trading Plan के Trade करना = बर्बादी का रास्ता!",
       "keywords": "trading plan, trading mistakes, day trading, swing trading, entry exit rules",
-      "status": "pending"
+      "status": "generating"
     },
     {
       "num": 12,
@@ -795,7 +795,7 @@
       "topic_slug": "avoid-overtrading-quality-first",
       "title_hi": "Overtrading से Broker अमीर होता है, आप नहीं! #Shorts",
       "keywords": "overtrading, FOMO trading, quality over quantity, brokerage charges, trading mistakes",
-      "status": "pending"
+      "status": "generating"
     },
     {
       "num": 13,
