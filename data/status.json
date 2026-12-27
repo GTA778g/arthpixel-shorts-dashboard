@@ -1,7 +1,9 @@
 {
-  "last_updated_utc": "2026-12-27T09:31:51.363206+00:00",
+  "last_updated_utc": "2026-12-27T19:02:11.389410+00:00",
   "schedule_date": "2026-12-28",
   "cookie_health": "healthy",
+  "hybrid_mode": true,
+  "cloud_engine": "hybrid-queued (YouTube 24h cap reached; Drive backup saved)",
   "channel": {
     "name": "ArthPixel Learn",
     "handle": "@arthpixellearn",
@@ -13,7 +15,7 @@
     "shorts_folder_name": "YouTube Shorts",
     "shorts_folder_url": "https://drive.google.com/drive/folders/1bsaCY1orIR88exSDEhB63Az0ZyLval6h"
   },
-  "drive_shorts_count": 20,
+  "drive_shorts_count": 22,
   "rules": {
     "daily_upload_limit": 5,
     "upload_times_ist": [
@@ -48,17 +50,17 @@
   },
   "analytics": {
     "subscribers": 6,
-    "channel_total_views": 1513,
+    "channel_total_views": 1514,
     "channel_video_count": 38,
     "public_video_count": 39,
-    "sum_live_views": 1513,
+    "sum_live_views": 1515,
     "sum_live_likes": 42,
     "sum_live_comments": 0,
     "today_live_count": 0,
     "today_views": 0,
     "today_likes": 0,
-    "today_date_ist": "2026-12-27",
-    "fetched_at_utc": "2026-12-27T08:40:39.629418+00:00"
+    "today_date_ist": "2026-12-28",
+    "fetched_at_utc": "2026-12-27T19:01:25.880255+00:00"
   },
   "all_videos": [
     {
@@ -335,6 +337,19 @@
       "is_today": false
     },
     {
+      "youtube_video_id": "7GQkpW0S9Jc",
+      "title": "Right Sector at Right Time | शेयर बाज़ार में सही सेक्टर कैसे चुनें? #StockMarket",
+      "privacy": "public",
+      "views": 18,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/7GQkpW0S9Jc/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/7GQkpW0S9Jc",
+      "published_at": "2026-10-22T10:46:20Z",
+      "publish_at": null,
+      "is_today": false
+    },
+    {
       "youtube_video_id": "gsxoG7ZGkWg",
       "title": "90% Traders Ye 1 Discipline Rule Todkar Loss Karte Hain! #Shorts",
       "privacy": "public",
@@ -344,19 +359,6 @@
       "thumb": "https://i.ytimg.com/vi/gsxoG7ZGkWg/mqdefault.jpg",
       "url": "https://youtube.com/shorts/gsxoG7ZGkWg",
       "published_at": "2026-12-21T00:30:18Z",
-      "publish_at": null,
-      "is_today": false
-    },
-    {
-      "youtube_video_id": "7GQkpW0S9Jc",
-      "title": "Right Sector at Right Time | शेयर बाज़ार में सही सेक्टर कैसे चुनें? #StockMarket",
-      "privacy": "public",
-      "views": 17,
-      "likes": 0,
-      "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/7GQkpW0S9Jc/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/7GQkpW0S9Jc",
-      "published_at": "2026-10-22T10:46:20Z",
       "publish_at": null,
       "is_today": false
     },
@@ -442,7 +444,7 @@
       "youtube_video_id": "HhbcfeUcxRw",
       "title": "Trading Mein Patience Hi Asli Profit Hai! #Shorts",
       "privacy": "public",
-      "views": 10,
+      "views": 11,
       "likes": 1,
       "comments": 0,
       "thumb": "https://i.ytimg.com/vi/HhbcfeUcxRw/mqdefault.jpg",
@@ -569,13 +571,39 @@
       "is_today": false
     },
     {
+      "youtube_video_id": "NmYJEgSVObw",
+      "title": "Revenge Trading = Account Khatam! Kaise Bachein #Shorts",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i9.ytimg.com/vi/NmYJEgSVObw/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLBRjY36N8V8Cov53ffFD8gyKNBz8A",
+      "url": "https://youtube.com/shorts/NmYJEgSVObw",
+      "published_at": "2026-12-27T09:30:51Z",
+      "publish_at": "2026-12-29T08:30:00Z",
+      "is_today": false
+    },
+    {
+      "youtube_video_id": "9mkoUPlRmvk",
+      "title": "Loss Ke Baad Ye 3 Cheezein Check Karo! #Shorts",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i9.ytimg.com/vi/9mkoUPlRmvk/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLCYoDPk78SF5zawliDVAuyve1U2lg",
+      "url": "https://youtube.com/shorts/9mkoUPlRmvk",
+      "published_at": "2026-12-27T09:30:15Z",
+      "publish_at": "2026-12-29T06:30:00Z",
+      "is_today": false
+    },
+    {
       "youtube_video_id": "sVrgTuT4hRc",
       "title": "Trend Ke Khilaf Trade Karna Band Karo! #Shorts",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/sVrgTuT4hRc/mqdefault.jpg",
+      "thumb": "https://i9.ytimg.com/vi/sVrgTuT4hRc/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLDIaMI6ER97Jd_zFzJ6Wl5UwiXMMg",
       "url": "https://youtube.com/shorts/sVrgTuT4hRc",
       "published_at": "2026-12-27T08:39:49Z",
       "publish_at": "2026-12-29T04:30:00Z",
@@ -588,7 +616,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/db80ORqOziA/mqdefault.jpg",
+      "thumb": "https://i9.ytimg.com/vi/db80ORqOziA/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLCkrhfcnGjkDnN0H2Q4ld2e5j2iKg",
       "url": "https://youtube.com/shorts/db80ORqOziA",
       "published_at": "2026-12-27T08:39:30Z",
       "publish_at": "2026-12-29T02:30:00Z",
@@ -601,7 +629,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/1dU9sxcaY-M/mqdefault.jpg",
+      "thumb": "https://i9.ytimg.com/vi/1dU9sxcaY-M/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLCFedovLsWuWhiEpEmtjxJ4lkr97g",
       "url": "https://youtube.com/shorts/1dU9sxcaY-M",
       "published_at": "2026-12-27T08:39:00Z",
       "publish_at": "2026-12-29T00:30:00Z",
@@ -614,7 +642,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/DKULK4F7FiE/mqdefault.jpg",
+      "thumb": "https://i9.ytimg.com/vi/DKULK4F7FiE/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLDYTS6rEJVIQSXjFey2dajvT7fEaQ",
       "url": "https://youtube.com/shorts/DKULK4F7FiE",
       "published_at": "2026-12-27T08:25:43Z",
       "publish_at": "2026-12-28T06:30:00Z",
@@ -627,7 +655,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/9JpY8WWbetc/mqdefault.jpg",
+      "thumb": "https://i9.ytimg.com/vi/9JpY8WWbetc/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLACWazg5sWRmajbka4mbz8pUUBSRw",
       "url": "https://youtube.com/shorts/9JpY8WWbetc",
       "published_at": "2026-12-27T08:23:50Z",
       "publish_at": "2026-12-28T08:30:00Z",
@@ -640,7 +668,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/A01ygsktvCY/mqdefault.jpg",
+      "thumb": "https://i9.ytimg.com/vi/A01ygsktvCY/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLAv2q5q3JaBNu58YrtXkK9_FjPmUg",
       "url": "https://youtube.com/shorts/A01ygsktvCY",
       "published_at": "2026-12-27T08:00:39Z",
       "publish_at": "2026-12-28T04:30:00Z",
@@ -653,7 +681,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/QDxRDI_LTZM/mqdefault.jpg",
+      "thumb": "https://i9.ytimg.com/vi/QDxRDI_LTZM/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLAPVl5DzPFyRQ3ew9miZszBDvyMBg",
       "url": "https://youtube.com/shorts/QDxRDI_LTZM",
       "published_at": "2026-12-27T08:00:17Z",
       "publish_at": "2026-12-28T02:30:00Z",
@@ -666,36 +694,10 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/8YkiK1FX4DU/mqdefault.jpg",
+      "thumb": "https://i9.ytimg.com/vi/8YkiK1FX4DU/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLD2OmhhrJU0keJXRsHA4opaxePYeQ",
       "url": "https://youtube.com/shorts/8YkiK1FX4DU",
       "published_at": "2026-12-27T07:59:58Z",
       "publish_at": "2026-12-28T00:30:00Z",
-      "is_today": false
-    },
-    {
-      "youtube_video_id": "9mkoUPlRmvk",
-      "title": "Loss Ke Baad Ye 3 Cheezein Check Karo! #Shorts",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/9mkoUPlRmvk/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/9mkoUPlRmvk",
-      "published_at": "2026-12-27T09:30:28.478384+00:00",
-      "publish_at": "2026-12-29T06:30:00Z",
-      "is_today": false
-    },
-    {
-      "youtube_video_id": "NmYJEgSVObw",
-      "title": "Revenge Trading = Account Khatam! Kaise Bachein #Shorts",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/NmYJEgSVObw/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/NmYJEgSVObw",
-      "published_at": "2026-12-27T09:31:01.024563+00:00",
-      "publish_at": "2026-12-29T08:30:00Z",
       "is_today": false
     }
   ],
@@ -986,7 +988,7 @@
       "topic_slug": "stop-loss-and-risk-reward",
       "title_hi": "Entry से पहले Stop-Loss और Risk-Reward ऐसे Set करें!",
       "keywords": "risk reward ratio, stop loss placement, risk management, trading setup, stock market tips",
-      "status": "completed"
+      "status": "pending"
     },
     {
       "num": 18,
@@ -994,7 +996,7 @@
       "topic_slug": "fixed-trading-schedule",
       "title_hi": "हर वक़्त Chart मत देखो! Pro Trader का Trading Schedule",
       "keywords": "trading schedule, market hours, market liquidity, trading routine, disciplined trader",
-      "status": "generating"
+      "status": "pending"
     },
     {
       "num": 19,
@@ -1002,7 +1004,7 @@
       "topic_slug": "trading-work-life-balance",
       "title_hi": "Market बंद होने के बाद भी Tension? Work-Life Balance Rule",
       "keywords": "trading work life balance, trader self care, trading stress, mental energy, trading mindset",
-      "status": "generating"
+      "status": "pending"
     },
     {
       "num": 20,
@@ -1010,7 +1012,7 @@
       "topic_slug": "trading-marathon-and-community",
       "title_hi": "Trading से रातों-रात अमीर नहीं बनते! Marathon Rule जानो",
       "keywords": "trading marathon, trading community, trading mentor, long term success, stock market reality",
-      "status": "generating"
+      "status": "pending"
     }
   ],
   "books": [
