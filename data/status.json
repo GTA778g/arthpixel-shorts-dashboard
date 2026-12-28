@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-27T19:02:11.389410+00:00",
+  "last_updated_utc": "2026-12-28T02:19:04.889903+00:00",
   "schedule_date": "2026-12-28",
   "cookie_health": "healthy",
   "hybrid_mode": true,
@@ -15,7 +15,7 @@
     "shorts_folder_name": "YouTube Shorts",
     "shorts_folder_url": "https://drive.google.com/drive/folders/1bsaCY1orIR88exSDEhB63Az0ZyLval6h"
   },
-  "drive_shorts_count": 22,
+  "drive_shorts_count": 23,
   "rules": {
     "daily_upload_limit": 5,
     "upload_times_ist": [
@@ -51,16 +51,16 @@
   "analytics": {
     "subscribers": 6,
     "channel_total_views": 1514,
-    "channel_video_count": 38,
-    "public_video_count": 39,
+    "channel_video_count": 39,
+    "public_video_count": 40,
     "sum_live_views": 1515,
     "sum_live_likes": 42,
     "sum_live_comments": 0,
-    "today_live_count": 0,
+    "today_live_count": 1,
     "today_views": 0,
     "today_likes": 0,
     "today_date_ist": "2026-12-28",
-    "fetched_at_utc": "2026-12-27T19:01:25.880255+00:00"
+    "fetched_at_utc": "2026-12-28T02:18:22.061742+00:00"
   },
   "all_videos": [
     {
@@ -558,6 +558,19 @@
       "is_today": false
     },
     {
+      "youtube_video_id": "8YkiK1FX4DU",
+      "title": "Trading Mein Loss Ka Darr Kaise Khatam Karein? #Shorts",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/8YkiK1FX4DU/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/8YkiK1FX4DU",
+      "published_at": "2026-12-28T00:30:39Z",
+      "publish_at": null,
+      "is_today": true
+    },
+    {
       "youtube_video_id": "nyRf3rc6Pvo",
       "title": "Resting Orders Scaling",
       "privacy": "public",
@@ -577,7 +590,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/NmYJEgSVObw/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLBRjY36N8V8Cov53ffFD8gyKNBz8A",
+      "thumb": "https://i9.ytimg.com/vi/NmYJEgSVObw/mqdefault.jpg?sqp=CKSMx9kG&rs=AOn4CLAS9VhpGy429ICRgpnC9S8YQe_9ow",
       "url": "https://youtube.com/shorts/NmYJEgSVObw",
       "published_at": "2026-12-27T09:30:51Z",
       "publish_at": "2026-12-29T08:30:00Z",
@@ -590,7 +603,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/9mkoUPlRmvk/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLCYoDPk78SF5zawliDVAuyve1U2lg",
+      "thumb": "https://i9.ytimg.com/vi/9mkoUPlRmvk/mqdefault.jpg?sqp=CKSMx9kG&rs=AOn4CLACRhq6B7-4wss2rFSh_yMlc-12qQ",
       "url": "https://youtube.com/shorts/9mkoUPlRmvk",
       "published_at": "2026-12-27T09:30:15Z",
       "publish_at": "2026-12-29T06:30:00Z",
@@ -603,7 +616,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/sVrgTuT4hRc/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLDIaMI6ER97Jd_zFzJ6Wl5UwiXMMg",
+      "thumb": "https://i9.ytimg.com/vi/sVrgTuT4hRc/mqdefault.jpg?sqp=CKSMx9kG&rs=AOn4CLDBlIqVtArUjeD4rjKNp6r4hAGP3Q",
       "url": "https://youtube.com/shorts/sVrgTuT4hRc",
       "published_at": "2026-12-27T08:39:49Z",
       "publish_at": "2026-12-29T04:30:00Z",
@@ -616,7 +629,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/db80ORqOziA/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLCkrhfcnGjkDnN0H2Q4ld2e5j2iKg",
+      "thumb": "https://i9.ytimg.com/vi/db80ORqOziA/mqdefault.jpg?sqp=CKSMx9kG&rs=AOn4CLCrVKRPMskhH1PFBgQyfDtt_uU6LQ",
       "url": "https://youtube.com/shorts/db80ORqOziA",
       "published_at": "2026-12-27T08:39:30Z",
       "publish_at": "2026-12-29T02:30:00Z",
@@ -629,7 +642,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/1dU9sxcaY-M/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLCFedovLsWuWhiEpEmtjxJ4lkr97g",
+      "thumb": "https://i9.ytimg.com/vi/1dU9sxcaY-M/mqdefault.jpg?sqp=CKSMx9kG&rs=AOn4CLCcY5KVfm1OVYnNBoBVv5w1nQ0GDw",
       "url": "https://youtube.com/shorts/1dU9sxcaY-M",
       "published_at": "2026-12-27T08:39:00Z",
       "publish_at": "2026-12-29T00:30:00Z",
@@ -642,7 +655,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/DKULK4F7FiE/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLDYTS6rEJVIQSXjFey2dajvT7fEaQ",
+      "thumb": "https://i9.ytimg.com/vi/DKULK4F7FiE/mqdefault.jpg?sqp=CKSMx9kG&rs=AOn4CLDFx5LVcYBpE6azqmSeoKAjCMfvvg",
       "url": "https://youtube.com/shorts/DKULK4F7FiE",
       "published_at": "2026-12-27T08:25:43Z",
       "publish_at": "2026-12-28T06:30:00Z",
@@ -655,7 +668,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/9JpY8WWbetc/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLACWazg5sWRmajbka4mbz8pUUBSRw",
+      "thumb": "https://i9.ytimg.com/vi/9JpY8WWbetc/mqdefault.jpg?sqp=CKSMx9kG&rs=AOn4CLD4Z0hPIeJh6b2XtKX1cOiou4tOwg",
       "url": "https://youtube.com/shorts/9JpY8WWbetc",
       "published_at": "2026-12-27T08:23:50Z",
       "publish_at": "2026-12-28T08:30:00Z",
@@ -668,7 +681,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/A01ygsktvCY/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLAv2q5q3JaBNu58YrtXkK9_FjPmUg",
+      "thumb": "https://i9.ytimg.com/vi/A01ygsktvCY/mqdefault.jpg?sqp=CKSMx9kG&rs=AOn4CLA9oqi4HrlBq_JYFoWCVWW13w2U-Q",
       "url": "https://youtube.com/shorts/A01ygsktvCY",
       "published_at": "2026-12-27T08:00:39Z",
       "publish_at": "2026-12-28T04:30:00Z",
@@ -681,23 +694,10 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/QDxRDI_LTZM/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLAPVl5DzPFyRQ3ew9miZszBDvyMBg",
+      "thumb": "https://i9.ytimg.com/vi/QDxRDI_LTZM/mqdefault.jpg?sqp=CKSMx9kG&rs=AOn4CLAR8yNjSYQt9IupXQQtPpW0MRt3Fg",
       "url": "https://youtube.com/shorts/QDxRDI_LTZM",
       "published_at": "2026-12-27T08:00:17Z",
       "publish_at": "2026-12-28T02:30:00Z",
-      "is_today": false
-    },
-    {
-      "youtube_video_id": "8YkiK1FX4DU",
-      "title": "Trading Mein Loss Ka Darr Kaise Khatam Karein? #Shorts",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/8YkiK1FX4DU/mqdefault.jpg?sqp=CLDAxdkG&rs=AOn4CLD2OmhhrJU0keJXRsHA4opaxePYeQ",
-      "url": "https://youtube.com/shorts/8YkiK1FX4DU",
-      "published_at": "2026-12-27T07:59:58Z",
-      "publish_at": "2026-12-28T00:30:00Z",
       "is_today": false
     }
   ],
