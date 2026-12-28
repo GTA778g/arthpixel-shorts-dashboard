@@ -1,9 +1,7 @@
 {
-  "last_updated_utc": "2026-12-28T02:19:04.889903+00:00",
-  "schedule_date": "2026-12-28",
-  "cookie_health": "healthy",
-  "hybrid_mode": true,
-  "cloud_engine": "hybrid-queued (YouTube 24h cap reached; Drive backup saved)",
+  "last_updated_utc": "2026-12-28T06:30:52.882461+00:00",
+  "schedule_date": "2026-12-29",
+  "cookie_health": "expired",
   "channel": {
     "name": "ArthPixel Learn",
     "handle": "@arthpixellearn",
@@ -15,7 +13,7 @@
     "shorts_folder_name": "YouTube Shorts",
     "shorts_folder_url": "https://drive.google.com/drive/folders/1bsaCY1orIR88exSDEhB63Az0ZyLval6h"
   },
-  "drive_shorts_count": 23,
+  "drive_shorts_count": 22,
   "rules": {
     "daily_upload_limit": 5,
     "upload_times_ist": [
