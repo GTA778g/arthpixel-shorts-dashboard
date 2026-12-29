@@ -1,7 +1,9 @@
 {
-  "last_updated_utc": "2026-12-28T06:30:52.882461+00:00",
+  "last_updated_utc": "2026-12-29T04:23:16.281686+00:00",
   "schedule_date": "2026-12-29",
   "cookie_health": "expired",
+  "hybrid_mode": true,
+  "cloud_engine": "hybrid-active (gemini-2.5-flash+edge-tts+ffmpeg)",
   "channel": {
     "name": "ArthPixel Learn",
     "handle": "@arthpixellearn",
@@ -13,7 +15,7 @@
     "shorts_folder_name": "YouTube Shorts",
     "shorts_folder_url": "https://drive.google.com/drive/folders/1bsaCY1orIR88exSDEhB63Az0ZyLval6h"
   },
-  "drive_shorts_count": 22,
+  "drive_shorts_count": 26,
   "rules": {
     "daily_upload_limit": 5,
     "upload_times_ist": [
@@ -48,17 +50,17 @@
   },
   "analytics": {
     "subscribers": 6,
-    "channel_total_views": 1514,
-    "channel_video_count": 39,
-    "public_video_count": 40,
-    "sum_live_views": 1515,
+    "channel_total_views": 1526,
+    "channel_video_count": 45,
+    "public_video_count": 46,
+    "sum_live_views": 1538,
     "sum_live_likes": 42,
     "sum_live_comments": 0,
-    "today_live_count": 1,
-    "today_views": 0,
+    "today_live_count": 2,
+    "today_views": 1,
     "today_likes": 0,
-    "today_date_ist": "2026-12-28",
-    "fetched_at_utc": "2026-12-28T02:18:22.061742+00:00"
+    "today_date_ist": "2026-12-29",
+    "fetched_at_utc": "2026-12-29T04:23:16.119020+00:00"
   },
   "all_videos": [
     {
@@ -78,7 +80,7 @@
       "youtube_video_id": "0Z-Q2SBA1Sk",
       "title": "Consolidation Breakout 50SMA/15EMA",
       "privacy": "public",
-      "views": 202,
+      "views": 203,
       "likes": 6,
       "comments": 0,
       "thumb": "https://i.ytimg.com/vi/0Z-Q2SBA1Sk/mqdefault.jpg",
@@ -104,7 +106,7 @@
       "youtube_video_id": "7rZI90QoSHw",
       "title": "Simple Trend & Mean Reversion Setup | Kevin Davey Trading Strategy Hindi #Shorts",
       "privacy": "public",
-      "views": 75,
+      "views": 76,
       "likes": 4,
       "comments": 0,
       "thumb": "https://i.ytimg.com/vi/7rZI90QoSHw/mqdefault.jpg",
@@ -296,6 +298,19 @@
       "is_today": false
     },
     {
+      "youtube_video_id": "nc6-s9MGt10",
+      "title": "45-Degree Pivot Steps: Spot Clean Trend Momentum! #Shorts",
+      "privacy": "public",
+      "views": 19,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/nc6-s9MGt10/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/nc6-s9MGt10",
+      "published_at": "2026-12-20T10:32:07Z",
+      "publish_at": null,
+      "is_today": false
+    },
+    {
       "youtube_video_id": "YwURzwcE4Jk",
       "title": "False Breakout में फंसने से कैसे बचें? 🚫 | Trap Trading Exposed",
       "privacy": "public",
@@ -387,19 +402,6 @@
       "is_today": false
     },
     {
-      "youtube_video_id": "nc6-s9MGt10",
-      "title": "45-Degree Pivot Steps: Spot Clean Trend Momentum! #Shorts",
-      "privacy": "public",
-      "views": 14,
-      "likes": 0,
-      "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/nc6-s9MGt10/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/nc6-s9MGt10",
-      "published_at": "2026-12-20T10:32:07Z",
-      "publish_at": null,
-      "is_today": false
-    },
-    {
       "youtube_video_id": "057jkDob11M",
       "title": "Confirmed Support & Defined Trend in Eminis | Matt Brown #Shorts",
       "privacy": "public",
@@ -461,6 +463,32 @@
       "thumb": "https://i.ytimg.com/vi/Fz-N3o23PKA/mqdefault.jpg",
       "url": "https://youtube.com/shorts/Fz-N3o23PKA",
       "published_at": "2026-10-22T14:12:57Z",
+      "publish_at": null,
+      "is_today": false
+    },
+    {
+      "youtube_video_id": "QDxRDI_LTZM",
+      "title": "Trailing Stop-Loss Se Laalach Ko Kaise Control Karein! #Shorts",
+      "privacy": "public",
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/QDxRDI_LTZM/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/QDxRDI_LTZM",
+      "published_at": "2026-12-28T02:30:39Z",
+      "publish_at": null,
+      "is_today": false
+    },
+    {
+      "youtube_video_id": "8YkiK1FX4DU",
+      "title": "Trading Mein Loss Ka Darr Kaise Khatam Karein? #Shorts",
+      "privacy": "public",
+      "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/8YkiK1FX4DU/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/8YkiK1FX4DU",
+      "published_at": "2026-12-28T00:30:39Z",
       "publish_at": null,
       "is_today": false
     },
@@ -530,6 +558,19 @@
       "is_today": false
     },
     {
+      "youtube_video_id": "A01ygsktvCY",
+      "title": "Drawdown Mein Strategy Badalna: Sabse Badi Galti! #Shorts",
+      "privacy": "public",
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/A01ygsktvCY/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/A01ygsktvCY",
+      "published_at": "2026-12-28T04:30:11Z",
+      "publish_at": null,
+      "is_today": false
+    },
+    {
       "youtube_video_id": "y3nyMH9C_60",
       "title": "System se zyada Trader Important",
       "privacy": "public",
@@ -556,17 +597,56 @@
       "is_today": false
     },
     {
-      "youtube_video_id": "8YkiK1FX4DU",
-      "title": "Trading Mein Loss Ka Darr Kaise Khatam Karein? #Shorts",
+      "youtube_video_id": "1dU9sxcaY-M",
+      "title": "Overtrading Se Broker Amir Hota Hai, Aap Nahi! #Shorts",
+      "privacy": "public",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/1dU9sxcaY-M/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/1dU9sxcaY-M",
+      "published_at": "2026-12-29T00:30:20Z",
+      "publish_at": null,
+      "is_today": true
+    },
+    {
+      "youtube_video_id": "9JpY8WWbetc",
+      "title": "Bina Trading Plan Ke Trade = Sabse Badi Galti! #Shorts",
+      "privacy": "public",
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/9JpY8WWbetc/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/9JpY8WWbetc",
+      "published_at": "2026-12-28T08:30:13Z",
+      "publish_at": null,
+      "is_today": false
+    },
+    {
+      "youtube_video_id": "db80ORqOziA",
+      "title": "1 Trade Mein Kitna Paisa Lagayein? Position Sizing #Shorts",
       "privacy": "public",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/8YkiK1FX4DU/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/8YkiK1FX4DU",
-      "published_at": "2026-12-28T00:30:39Z",
+      "thumb": "https://i.ytimg.com/vi/db80ORqOziA/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/db80ORqOziA",
+      "published_at": "2026-12-29T02:30:35Z",
       "publish_at": null,
       "is_today": true
+    },
+    {
+      "youtube_video_id": "DKULK4F7FiE",
+      "title": "Chhote Profits Ko Ignore Mat Karo! Confidence Rule #Shorts",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/DKULK4F7FiE/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/DKULK4F7FiE",
+      "published_at": "2026-12-28T06:30:28Z",
+      "publish_at": null,
+      "is_today": false
     },
     {
       "youtube_video_id": "nyRf3rc6Pvo",
@@ -582,13 +662,39 @@
       "is_today": false
     },
     {
+      "youtube_video_id": "NOObeI1rUf0",
+      "title": "Stop-Loss Kyun Nahi Lagate? Risk-Reward Formula #Shorts",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i9.ytimg.com/vi/NOObeI1rUf0/mqdefault.jpg?sqp=CPDpzNkG&rs=AOn4CLBxR5ZpPGKTJAjxlhODaGo0la_AaA",
+      "url": "https://youtube.com/shorts/NOObeI1rUf0",
+      "published_at": "2026-12-29T04:22:08Z",
+      "publish_at": "2026-12-30T02:30:00Z",
+      "is_today": false
+    },
+    {
+      "youtube_video_id": "Dtq5a1MaqDo",
+      "title": "Bina Stop-Loss Trading Mat Karo! Risk Reward Ratio Secret #Shorts",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i9.ytimg.com/vi/Dtq5a1MaqDo/mqdefault.jpg?sqp=CPDpzNkG&rs=AOn4CLAFRZuVtO2G6YuzJGjLpk2c2bnwLw",
+      "url": "https://youtube.com/shorts/Dtq5a1MaqDo",
+      "published_at": "2026-12-28T17:08:45Z",
+      "publish_at": "2026-12-30T00:30:00Z",
+      "is_today": false
+    },
+    {
       "youtube_video_id": "NmYJEgSVObw",
       "title": "Revenge Trading = Account Khatam! Kaise Bachein #Shorts",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/NmYJEgSVObw/mqdefault.jpg?sqp=CKSMx9kG&rs=AOn4CLAS9VhpGy429ICRgpnC9S8YQe_9ow",
+      "thumb": "https://i9.ytimg.com/vi/NmYJEgSVObw/mqdefault.jpg?sqp=CPDpzNkG&rs=AOn4CLB3FQHJ8vqkLlyX9E0mqNTHGL2Jgg",
       "url": "https://youtube.com/shorts/NmYJEgSVObw",
       "published_at": "2026-12-27T09:30:51Z",
       "publish_at": "2026-12-29T08:30:00Z",
@@ -601,7 +707,7 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/9mkoUPlRmvk/mqdefault.jpg?sqp=CKSMx9kG&rs=AOn4CLACRhq6B7-4wss2rFSh_yMlc-12qQ",
+      "thumb": "https://i9.ytimg.com/vi/9mkoUPlRmvk/mqdefault.jpg?sqp=CPDpzNkG&rs=AOn4CLDTrswBO1jYft_WAE4hE_80RRpkIg",
       "url": "https://youtube.com/shorts/9mkoUPlRmvk",
       "published_at": "2026-12-27T09:30:15Z",
       "publish_at": "2026-12-29T06:30:00Z",
@@ -614,88 +720,10 @@
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/sVrgTuT4hRc/mqdefault.jpg?sqp=CKSMx9kG&rs=AOn4CLDBlIqVtArUjeD4rjKNp6r4hAGP3Q",
+      "thumb": "https://i9.ytimg.com/vi/sVrgTuT4hRc/mqdefault.jpg?sqp=CPDpzNkG&rs=AOn4CLDOnSwnTqgrzFK6jtj2q6TrKuIeiw",
       "url": "https://youtube.com/shorts/sVrgTuT4hRc",
       "published_at": "2026-12-27T08:39:49Z",
       "publish_at": "2026-12-29T04:30:00Z",
-      "is_today": false
-    },
-    {
-      "youtube_video_id": "db80ORqOziA",
-      "title": "1 Trade Mein Kitna Paisa Lagayein? Position Sizing #Shorts",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/db80ORqOziA/mqdefault.jpg?sqp=CKSMx9kG&rs=AOn4CLCrVKRPMskhH1PFBgQyfDtt_uU6LQ",
-      "url": "https://youtube.com/shorts/db80ORqOziA",
-      "published_at": "2026-12-27T08:39:30Z",
-      "publish_at": "2026-12-29T02:30:00Z",
-      "is_today": false
-    },
-    {
-      "youtube_video_id": "1dU9sxcaY-M",
-      "title": "Overtrading Se Broker Amir Hota Hai, Aap Nahi! #Shorts",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/1dU9sxcaY-M/mqdefault.jpg?sqp=CKSMx9kG&rs=AOn4CLCcY5KVfm1OVYnNBoBVv5w1nQ0GDw",
-      "url": "https://youtube.com/shorts/1dU9sxcaY-M",
-      "published_at": "2026-12-27T08:39:00Z",
-      "publish_at": "2026-12-29T00:30:00Z",
-      "is_today": false
-    },
-    {
-      "youtube_video_id": "DKULK4F7FiE",
-      "title": "Chhote Profits Ko Ignore Mat Karo! Confidence Rule #Shorts",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/DKULK4F7FiE/mqdefault.jpg?sqp=CKSMx9kG&rs=AOn4CLDFx5LVcYBpE6azqmSeoKAjCMfvvg",
-      "url": "https://youtube.com/shorts/DKULK4F7FiE",
-      "published_at": "2026-12-27T08:25:43Z",
-      "publish_at": "2026-12-28T06:30:00Z",
-      "is_today": false
-    },
-    {
-      "youtube_video_id": "9JpY8WWbetc",
-      "title": "Bina Trading Plan Ke Trade = Sabse Badi Galti! #Shorts",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/9JpY8WWbetc/mqdefault.jpg?sqp=CKSMx9kG&rs=AOn4CLD4Z0hPIeJh6b2XtKX1cOiou4tOwg",
-      "url": "https://youtube.com/shorts/9JpY8WWbetc",
-      "published_at": "2026-12-27T08:23:50Z",
-      "publish_at": "2026-12-28T08:30:00Z",
-      "is_today": false
-    },
-    {
-      "youtube_video_id": "A01ygsktvCY",
-      "title": "Drawdown Mein Strategy Badalna: Sabse Badi Galti! #Shorts",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/A01ygsktvCY/mqdefault.jpg?sqp=CKSMx9kG&rs=AOn4CLA9oqi4HrlBq_JYFoWCVWW13w2U-Q",
-      "url": "https://youtube.com/shorts/A01ygsktvCY",
-      "published_at": "2026-12-27T08:00:39Z",
-      "publish_at": "2026-12-28T04:30:00Z",
-      "is_today": false
-    },
-    {
-      "youtube_video_id": "QDxRDI_LTZM",
-      "title": "Trailing Stop-Loss Se Laalach Ko Kaise Control Karein! #Shorts",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/QDxRDI_LTZM/mqdefault.jpg?sqp=CKSMx9kG&rs=AOn4CLAR8yNjSYQt9IupXQQtPpW0MRt3Fg",
-      "url": "https://youtube.com/shorts/QDxRDI_LTZM",
-      "published_at": "2026-12-27T08:00:17Z",
-      "publish_at": "2026-12-28T02:30:00Z",
       "is_today": false
     }
   ],
@@ -849,6 +877,26 @@
       "privacy_actual": "private",
       "publish_at": "2026-12-29T08:30:00Z",
       "uploaded_at_utc": "2026-12-27T09:31:01.024563+00:00"
+    },
+    {
+      "youtube_video_id": "NOObeI1rUf0",
+      "youtube_url": "https://youtube.com/shorts/NOObeI1rUf0",
+      "filename": "cloud-b01-17-stop-loss-and-risk-reward.mp4",
+      "source_name": "Hybrid Cloud (gemini-2.5-flash) - Book #1",
+      "title": "Stop-Loss Kyun Nahi Lagate? Risk-Reward Formula #Shorts",
+      "privacy_actual": "private",
+      "publish_at": "2026-12-30T02:30:00Z",
+      "uploaded_at_utc": "2026-12-29T04:22:10.285922+00:00"
+    },
+    {
+      "youtube_video_id": "cw9En1WEFJ8",
+      "youtube_url": "https://youtube.com/shorts/cw9En1WEFJ8",
+      "filename": "cloud-b01-18-fixed-trading-schedule.mp4",
+      "source_name": "Hybrid Cloud (gemini-2.5-flash) - Book #1",
+      "title": "Stop Watching Charts All Day! Pro Trading Schedule #Shorts",
+      "privacy_actual": "private",
+      "publish_at": "2026-12-30T04:30:00Z",
+      "uploaded_at_utc": "2026-12-29T04:23:15.435843+00:00"
     }
   ],
   "generated_queue": [
@@ -986,7 +1034,7 @@
       "topic_slug": "stop-loss-and-risk-reward",
       "title_hi": "Entry से पहले Stop-Loss और Risk-Reward ऐसे Set करें!",
       "keywords": "risk reward ratio, stop loss placement, risk management, trading setup, stock market tips",
-      "status": "pending"
+      "status": "scheduled"
     },
     {
       "num": 18,
@@ -994,7 +1042,7 @@
       "topic_slug": "fixed-trading-schedule",
       "title_hi": "हर वक़्त Chart मत देखो! Pro Trader का Trading Schedule",
       "keywords": "trading schedule, market hours, market liquidity, trading routine, disciplined trader",
-      "status": "pending"
+      "status": "scheduled"
     },
     {
       "num": 19,
