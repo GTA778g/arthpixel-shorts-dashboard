@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-30T02:57:48.381717+00:00",
-  "schedule_date": "2026-12-30",
+  "last_updated_utc": "2026-12-31T14:51:14.731007+00:00",
+  "schedule_date": "2027-01-01",
   "cookie_health": "expired",
   "hybrid_mode": true,
   "cloud_engine": "hybrid-active (gemini-2.5-flash+edge-tts+ffmpeg)",
@@ -45,29 +45,42 @@
     "scheduling_mode": "youtube_native_publishAt"
   },
   "active_book": {
-    "book_num": 1,
-    "filename": "25 Trading Rules English - Hindi_.pdf"
+    "book_num": 2,
+    "filename": "nifty_bank_nifty_option_trading_strategies_candlesticks_patterns.pdf"
   },
   "analytics": {
     "subscribers": 6,
-    "channel_total_views": 1556,
-    "channel_video_count": 53,
-    "public_video_count": 54,
-    "sum_live_views": 1581,
-    "sum_live_likes": 42,
-    "sum_live_comments": 0,
-    "today_live_count": 2,
-    "today_views": 0,
+    "channel_total_views": 2630,
+    "channel_video_count": 61,
+    "public_video_count": 62,
+    "sum_live_views": 2645,
+    "sum_live_likes": 45,
+    "sum_live_comments": 7,
+    "today_live_count": 5,
+    "today_views": 38,
     "today_likes": 0,
-    "today_date_ist": "2026-12-30",
-    "fetched_at_utc": "2026-12-30T02:57:48.194021+00:00"
+    "today_date_ist": "2026-12-31",
+    "fetched_at_utc": "2026-12-31T14:51:14.567107+00:00"
   },
   "all_videos": [
+    {
+      "youtube_video_id": "wHGdaM2hQ20",
+      "title": "Chandelier Exit: Trailing SL Se Big Profits Ride Karo! #Shorts",
+      "privacy": "public",
+      "views": 964,
+      "likes": 1,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/wHGdaM2hQ20/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/wHGdaM2hQ20",
+      "published_at": "2026-12-30T09:45:13Z",
+      "publish_at": null,
+      "is_today": false
+    },
     {
       "youtube_video_id": "5GUVZC6qw2U",
       "title": "ABCD Pattern + Fibonacci Setup for Options Trading #Shorts",
       "privacy": "public",
-      "views": 369,
+      "views": 374,
       "likes": 5,
       "comments": 0,
       "thumb": "https://i.ytimg.com/vi/5GUVZC6qw2U/mqdefault.jpg",
@@ -171,7 +184,7 @@
       "youtube_video_id": "npSFKgJkS5s",
       "title": "10-Year Note Ebbs Trading Setup | Jack Broz Hindi #Shorts",
       "privacy": "public",
-      "views": 46,
+      "views": 47,
       "likes": 1,
       "comments": 0,
       "thumb": "https://i.ytimg.com/vi/npSFKgJkS5s/mqdefault.jpg",
@@ -270,6 +283,19 @@
       "published_at": "2026-10-22T14:10:45Z",
       "publish_at": null,
       "is_today": false
+    },
+    {
+      "youtube_video_id": "YXIxVGvuzYc",
+      "title": "Bank Nifty Straddle Strategy: Sideways Market का Profit Secret! #Shorts",
+      "privacy": "public",
+      "views": 24,
+      "likes": 0,
+      "comments": 4,
+      "thumb": "https://i.ytimg.com/vi/YXIxVGvuzYc/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/YXIxVGvuzYc",
+      "published_at": "2026-12-30T21:12:23Z",
+      "publish_at": null,
+      "is_today": true
     },
     {
       "youtube_video_id": "gml9EFCVakw",
@@ -376,6 +402,19 @@
       "is_today": false
     },
     {
+      "youtube_video_id": "Dtq5a1MaqDo",
+      "title": "Bina Stop-Loss Trading Mat Karo! Risk Reward Ratio Secret #Shorts",
+      "privacy": "public",
+      "views": 17,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/Dtq5a1MaqDo/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/Dtq5a1MaqDo",
+      "published_at": "2026-12-30T00:30:08Z",
+      "publish_at": null,
+      "is_today": false
+    },
+    {
       "youtube_video_id": "8gXQYqxYqnA",
       "title": "W-Bottom Without Prior Support = Weak Reversal | Greg Capra #Shorts",
       "privacy": "public",
@@ -418,12 +457,38 @@
       "youtube_video_id": "7JNDLuoqiDs",
       "title": "Backtest Over-Optimization se Bachho | Trading Mistake Hindi #Shorts",
       "privacy": "public",
-      "views": 12,
+      "views": 13,
       "likes": 1,
       "comments": 0,
       "thumb": "https://i.ytimg.com/vi/7JNDLuoqiDs/mqdefault.jpg",
       "url": "https://youtube.com/shorts/7JNDLuoqiDs",
       "published_at": "2026-12-18T08:33:15Z",
+      "publish_at": null,
+      "is_today": false
+    },
+    {
+      "youtube_video_id": "niEV7vTtpos",
+      "title": "Bullish Engulfing Pattern: BankNifty Options Long Strategy 🚀 #Shorts",
+      "privacy": "public",
+      "views": 12,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/niEV7vTtpos/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/niEV7vTtpos",
+      "published_at": "2026-12-30T05:38:27Z",
+      "publish_at": null,
+      "is_today": false
+    },
+    {
+      "youtube_video_id": "NOObeI1rUf0",
+      "title": "Stop-Loss Kyun Nahi Lagate? Risk-Reward Formula #Shorts",
+      "privacy": "public",
+      "views": 12,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/NOObeI1rUf0/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/NOObeI1rUf0",
+      "published_at": "2026-12-30T02:30:32Z",
       "publish_at": null,
       "is_today": false
     },
@@ -483,8 +548,8 @@
       "youtube_video_id": "Py4OK3WfBH4",
       "title": "BankNifty Breakout Retest Strategy: Fake Breakout Se Bacho #Shorts",
       "privacy": "public",
-      "views": 6,
-      "likes": 0,
+      "views": 8,
+      "likes": 1,
       "comments": 0,
       "thumb": "https://i.ytimg.com/vi/Py4OK3WfBH4/mqdefault.jpg",
       "url": "https://youtube.com/shorts/Py4OK3WfBH4",
@@ -496,12 +561,38 @@
       "youtube_video_id": "db80ORqOziA",
       "title": "1 Trade Mein Kitna Paisa Lagayein? Position Sizing #Shorts",
       "privacy": "public",
-      "views": 5,
+      "views": 8,
       "likes": 0,
       "comments": 0,
       "thumb": "https://i.ytimg.com/vi/db80ORqOziA/mqdefault.jpg",
       "url": "https://youtube.com/shorts/db80ORqOziA",
       "published_at": "2026-12-29T02:30:35Z",
+      "publish_at": null,
+      "is_today": false
+    },
+    {
+      "youtube_video_id": "zJywjxfJpdo",
+      "title": "Bank Nifty Range Expansion Strategy: Stop missing big moves! #Shorts",
+      "privacy": "public",
+      "views": 6,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/zJywjxfJpdo/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/zJywjxfJpdo",
+      "published_at": "2026-12-31T05:20:15Z",
+      "publish_at": null,
+      "is_today": true
+    },
+    {
+      "youtube_video_id": "2qaFJ4B6jBI",
+      "title": "BankNifty Breakout Retest Strategy: Fake Breakout Se Bacho #Shorts",
+      "privacy": "public",
+      "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/2qaFJ4B6jBI/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/2qaFJ4B6jBI",
+      "published_at": "2026-12-29T09:25:48Z",
       "publish_at": null,
       "is_today": false
     },
@@ -558,15 +649,41 @@
       "is_today": false
     },
     {
-      "youtube_video_id": "2qaFJ4B6jBI",
-      "title": "BankNifty Breakout Retest Strategy: Fake Breakout Se Bacho #Shorts",
+      "youtube_video_id": "ThG5rNLeNQw",
+      "title": "Bank Nifty Range Expansion Strategy: Zero to Hero Setup #Shorts",
+      "privacy": "public",
+      "views": 4,
+      "likes": 1,
+      "comments": 3,
+      "thumb": "https://i.ytimg.com/vi/ThG5rNLeNQw/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/ThG5rNLeNQw",
+      "published_at": "2026-12-30T13:20:57Z",
+      "publish_at": null,
+      "is_today": false
+    },
+    {
+      "youtube_video_id": "O5B3XsLNcq0",
+      "title": "Morning Star Pattern: Downtrend Mein Reversal Pehchano! #Shorts",
       "privacy": "public",
       "views": 4,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/2qaFJ4B6jBI/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/2qaFJ4B6jBI",
-      "published_at": "2026-12-29T09:25:48Z",
+      "thumb": "https://i.ytimg.com/vi/O5B3XsLNcq0/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/O5B3XsLNcq0",
+      "published_at": "2026-12-31T12:54:34Z",
+      "publish_at": null,
+      "is_today": true
+    },
+    {
+      "youtube_video_id": "cw9En1WEFJ8",
+      "title": "Stop Watching Charts All Day! Pro Trading Schedule #Shorts",
+      "privacy": "public",
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/cw9En1WEFJ8/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/cw9En1WEFJ8",
+      "published_at": "2026-12-30T04:30:13Z",
       "publish_at": null,
       "is_today": false
     },
@@ -584,6 +701,19 @@
       "is_today": false
     },
     {
+      "youtube_video_id": "DKULK4F7FiE",
+      "title": "Chhote Profits Ko Ignore Mat Karo! Confidence Rule #Shorts",
+      "privacy": "public",
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/DKULK4F7FiE/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/DKULK4F7FiE",
+      "published_at": "2026-12-28T06:30:28Z",
+      "publish_at": null,
+      "is_today": false
+    },
+    {
       "youtube_video_id": "ipn9303IW3Q",
       "title": "Big Range Bar ke baad Momentum Trading | Kevin Davey Hindi #Shorts",
       "privacy": "public",
@@ -597,6 +727,19 @@
       "is_today": false
     },
     {
+      "youtube_video_id": "9zg-6-y6I3Y",
+      "title": "Shooting Star Pattern: Bank Nifty Bearish Reversal Secret #Shorts",
+      "privacy": "public",
+      "views": 3,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/9zg-6-y6I3Y/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/9zg-6-y6I3Y",
+      "published_at": "2026-12-31T06:49:45Z",
+      "publish_at": null,
+      "is_today": true
+    },
+    {
       "youtube_video_id": "sVrgTuT4hRc",
       "title": "Trend Ke Khilaf Trade Karna Band Karo! #Shorts",
       "privacy": "public",
@@ -606,19 +749,6 @@
       "thumb": "https://i.ytimg.com/vi/sVrgTuT4hRc/mqdefault.jpg",
       "url": "https://youtube.com/shorts/sVrgTuT4hRc",
       "published_at": "2026-12-29T04:30:03Z",
-      "publish_at": null,
-      "is_today": false
-    },
-    {
-      "youtube_video_id": "DKULK4F7FiE",
-      "title": "Chhote Profits Ko Ignore Mat Karo! Confidence Rule #Shorts",
-      "privacy": "public",
-      "views": 3,
-      "likes": 0,
-      "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/DKULK4F7FiE/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/DKULK4F7FiE",
-      "published_at": "2026-12-28T06:30:28Z",
       "publish_at": null,
       "is_today": false
     },
@@ -688,17 +818,17 @@
       "is_today": false
     },
     {
-      "youtube_video_id": "Ng8ecjuKl-w",
-      "title": "BankNifty Breakout Retest Strategy: Fake Breakout Se Bacho #Shorts",
+      "youtube_video_id": "A_SftICr3w8",
+      "title": "VWAP Strategy for Intraday: 90% Traders Lose Money Here! #Shorts",
       "privacy": "public",
       "views": 1,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/Ng8ecjuKl-w/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/Ng8ecjuKl-w",
-      "published_at": "2026-12-29T16:41:24Z",
+      "thumb": "https://i.ytimg.com/vi/A_SftICr3w8/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/A_SftICr3w8",
+      "published_at": "2026-12-31T12:49:34Z",
       "publish_at": null,
-      "is_today": false
+      "is_today": true
     },
     {
       "youtube_video_id": "1dU9sxcaY-M",
@@ -712,32 +842,6 @@
       "published_at": "2026-12-29T00:30:20Z",
       "publish_at": null,
       "is_today": false
-    },
-    {
-      "youtube_video_id": "NOObeI1rUf0",
-      "title": "Stop-Loss Kyun Nahi Lagate? Risk-Reward Formula #Shorts",
-      "privacy": "public",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/NOObeI1rUf0/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/NOObeI1rUf0",
-      "published_at": "2026-12-30T02:30:32Z",
-      "publish_at": null,
-      "is_today": true
-    },
-    {
-      "youtube_video_id": "Dtq5a1MaqDo",
-      "title": "Bina Stop-Loss Trading Mat Karo! Risk Reward Ratio Secret #Shorts",
-      "privacy": "public",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/Dtq5a1MaqDo/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/Dtq5a1MaqDo",
-      "published_at": "2026-12-30T00:30:08Z",
-      "publish_at": null,
-      "is_today": true
     },
     {
       "youtube_video_id": "9JpY8WWbetc",
@@ -766,29 +870,16 @@
       "is_today": false
     },
     {
-      "youtube_video_id": "efzDi1hkPuk",
-      "title": "Market Close ke Baad Bhi Tension? Stop Trading Stress #Shorts",
+      "youtube_video_id": "63JEcHzxkI0",
+      "title": "Nifty Aur Bank Nifty Options Trading Kya Hai? #Shorts",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/efzDi1hkPuk/mqdefault.jpg?sqp=CITl0dkG&rs=AOn4CLDkJNjH1KcJJW7iJ8He4ppMSblwxQ",
-      "url": "https://youtube.com/shorts/efzDi1hkPuk",
-      "published_at": "2026-12-30T02:56:26Z",
-      "publish_at": "2026-12-30T06:30:00Z",
-      "is_today": false
-    },
-    {
-      "youtube_video_id": "cw9En1WEFJ8",
-      "title": "Stop Watching Charts All Day! Pro Trading Schedule #Shorts",
-      "privacy": "private",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/cw9En1WEFJ8/mqdefault.jpg?sqp=CITl0dkG&rs=AOn4CLAXpflA4cxfXcnsMOagNCFQAiEleg",
-      "url": "https://youtube.com/shorts/cw9En1WEFJ8",
-      "published_at": "2026-12-29T04:23:14Z",
-      "publish_at": "2026-12-30T04:30:00Z",
+      "thumb": "https://i9.ytimg.com/vi/63JEcHzxkI0/mqdefault.jpg?sqp=CJjX2dkG&rs=AOn4CLBfmPX4Gl9Xdp5b3x_FthUKZJCzng",
+      "url": "https://youtube.com/shorts/63JEcHzxkI0",
+      "published_at": "2026-12-31T14:50:39Z",
+      "publish_at": "2027-01-01T00:30:00Z",
       "is_today": false
     }
   ],
@@ -982,168 +1073,188 @@
       "privacy_actual": "private",
       "publish_at": "2026-12-30T08:30:00Z",
       "uploaded_at_utc": "2026-12-30T02:57:47.581485+00:00"
+    },
+    {
+      "youtube_video_id": "63JEcHzxkI0",
+      "youtube_url": "https://youtube.com/shorts/63JEcHzxkI0",
+      "filename": "cloud-b02-01-nifty-bank-nifty-options-intro.mp4",
+      "source_name": "Hybrid Cloud (gemini-2.5-flash) - Book #2",
+      "title": "Nifty Aur Bank Nifty Options Trading Kya Hai? #Shorts",
+      "privacy_actual": "private",
+      "publish_at": "2027-01-01T00:30:00Z",
+      "uploaded_at_utc": "2026-12-31T14:50:41.846727+00:00"
+    },
+    {
+      "youtube_video_id": "b4_gqUFs73s",
+      "youtube_url": "https://youtube.com/shorts/b4_gqUFs73s",
+      "filename": "cloud-b02-02-importance-of-candlestick-patterns.mp4",
+      "source_name": "Hybrid Cloud (gemini-2.5-flash) - Book #2",
+      "title": "Candlestick Patterns Se Market Trend Kaise Pehchane? #Shorts",
+      "privacy_actual": "private",
+      "publish_at": "2027-01-01T02:30:00Z",
+      "uploaded_at_utc": "2026-12-31T14:51:13.902176+00:00"
     }
   ],
   "generated_queue": [
     {
       "num": 1,
-      "book_num": 1,
-      "topic_slug": "trading-discipline-and-plan",
-      "title_hi": "90% Traders ये 1 Discipline Rule तोड़कर Loss करते हैं!",
-      "keywords": "trading discipline, trading plan, stock market hindi, trading psychology, impulsive trading",
+      "book_num": 2,
+      "topic_slug": "nifty-bank-nifty-options-intro",
+      "title_hi": "Nifty Aur Bank Nifty Options Trading Kya Hai?",
+      "keywords": "Nifty options, Bank Nifty, options trading basics, ArthPixel Learn",
       "status": "scheduled"
     },
     {
       "num": 2,
-      "book_num": 1,
-      "topic_slug": "patience-wait-for-setup",
-      "title_hi": "जल्दबाज़ी में Trade लेना बंद करो! Patience का असली Rule",
-      "keywords": "trading patience, trading setup, entry point, stock market tips, trading psychology hindi",
+      "book_num": 2,
+      "topic_slug": "importance-of-candlestick-patterns",
+      "title_hi": "Candlestick Patterns Se Market Trend Ko Kaise Pehchane?",
+      "keywords": "candlestick patterns, stock market trading, technical analysis, price action",
       "status": "scheduled"
     },
     {
       "num": 3,
-      "book_num": 1,
-      "topic_slug": "capital-preservation-risk-management",
-      "title_hi": "Capital बचाओ, Profit अपने आप आएगा! Risk Management Rule",
-      "keywords": "risk management, capital preservation, stop loss, trading rules hindi, stock market loss",
-      "status": "scheduled"
+      "book_num": 2,
+      "topic_slug": "mastering-scalping-in-options",
+      "title_hi": "Quick Profits Ke Liye Option Scalping Kaise Kare?",
+      "keywords": "option scalping, quick profits, intraday trading, Nifty scalping",
+      "status": "pending"
     },
     {
       "num": 4,
-      "book_num": 1,
-      "topic_slug": "market-adaptability",
-      "title_hi": "Market बदलता है, क्या आपकी Strategy बदलती है? #Trading",
-      "keywords": "market adaptability, trading strategy, stock market news, trading mindset, share market hindi",
-      "status": "scheduled"
+      "book_num": 2,
+      "topic_slug": "intraday-trading-strategies-overview",
+      "title_hi": "Best Intraday Trading Strategies for Beginners",
+      "keywords": "intraday strategies, Bank Nifty trading, beginner guide, stock market",
+      "status": "pending"
     },
     {
       "num": 5,
-      "book_num": 1,
-      "topic_slug": "continuous-learning-trade-analysis",
-      "title_hi": "Pro Traders रोज़ ये 1 काम करते हैं | Continuous Learning",
-      "keywords": "continuous learning, trade analysis, technical indicators, chart study, trading habits",
-      "status": "scheduled"
+      "book_num": 2,
+      "topic_slug": "understanding-trading-risks",
+      "title_hi": "Option Trading Me Risk Management Kyun Zaroori Hai?",
+      "keywords": "risk management, trading loss, capital protection, option trading safety",
+      "status": "pending"
     },
     {
       "num": 6,
-      "book_num": 1,
-      "topic_slug": "emotional-control-trading",
-      "title_hi": "Emotions हैं Trader के सबसे बड़े दुश्मन! ऐसे Control करें",
-      "keywords": "emotional control, trading psychology, fear and greed, market volatility, trader mindset",
-      "status": "scheduled"
+      "book_num": 2,
+      "topic_slug": "avoiding-financial-losses-in-trading",
+      "title_hi": "Trading Me Losses Se Kaise Bache?",
+      "keywords": "avoid trading losses, stock market mistakes, trading psychology, risk control",
+      "status": "pending"
     },
     {
       "num": 7,
-      "book_num": 1,
-      "topic_slug": "overcoming-fear-of-loss",
-      "title_hi": "Loss के डर से सही Trade छूट जाता है? Fear Management Rule",
-      "keywords": "fear in trading, stop loss order, realistic expectations, trading psychology hindi, beginner trader",
-      "status": "scheduled"
+      "book_num": 2,
+      "topic_slug": "importance-of-historical-data",
+      "title_hi": "Historical Data Ka Use Karke Strategy Test Kaise Kare?",
+      "keywords": "historical data, backtesting, trading strategies, market analysis",
+      "status": "pending"
     },
     {
       "num": 8,
-      "book_num": 1,
-      "topic_slug": "controlling-greed-profit-booking",
-      "title_hi": "लालच में Profit भी Loss में बदल जाता है! Greed Control",
-      "keywords": "greed in trading, trailing stop loss, profit target, systematic trading, stock market hindi",
-      "status": "scheduled"
+      "book_num": 2,
+      "topic_slug": "conducting-thorough-market-research",
+      "title_hi": "Trade Lene Se Pehle Proper Research Kaise Kare?",
+      "keywords": "market research, trade setup, financial planning, due diligence",
+      "status": "pending"
     },
     {
       "num": 9,
-      "book_num": 1,
-      "topic_slug": "consistency-during-drawdowns",
-      "title_hi": "लगातार Loss हो रहा है? ये Consistency Rule बचाएगा!",
-      "keywords": "trading consistency, losing streak, trading methodology, long term trading, trading psychology",
-      "status": "scheduled"
+      "book_num": 2,
+      "topic_slug": "setting-investment-objectives",
+      "title_hi": "Apne Trading Goals Aur Risk Tolerance Ko Kaise Jane?",
+      "keywords": "investment objectives, risk tolerance, trading goals, financial planning",
+      "status": "pending"
     },
     {
       "num": 10,
-      "book_num": 1,
-      "topic_slug": "celebrate-small-trading-wins",
-      "title_hi": "छोटे Profit को Ignore मत करो! Confidence बढ़ाने का Rule",
-      "keywords": "trading confidence, small wins, trader motivation, trading mindset hindi, positive reinforcement",
-      "status": "scheduled"
+      "book_num": 2,
+      "topic_slug": "dealing-with-market-volatility",
+      "title_hi": "Market Volatility Me Nifty Trade Kaise Kare?",
+      "keywords": "market volatility, Nifty price swings, option trading risks, index trading",
+      "status": "pending"
     },
     {
       "num": 11,
-      "book_num": 1,
-      "topic_slug": "never-trade-without-plan",
-      "title_hi": "बिना Trading Plan के Trade करना = बर्बादी का रास्ता!",
-      "keywords": "trading plan, trading mistakes, day trading, swing trading, entry exit rules",
-      "status": "scheduled"
+      "book_num": 2,
+      "topic_slug": "seeking-professional-financial-guidance",
+      "title_hi": "Kya Aapko Financial Advisor Ki Zaroorat Hai?",
+      "keywords": "financial advisor, professional guidance, stock market advice, trading help",
+      "status": "pending"
     },
     {
       "num": 12,
-      "book_num": 1,
-      "topic_slug": "avoid-overtrading-quality-first",
-      "title_hi": "Overtrading से Broker अमीर होता है, आप नहीं! #Shorts",
-      "keywords": "overtrading, FOMO trading, quality over quantity, brokerage charges, trading mistakes",
-      "status": "scheduled"
+      "book_num": 2,
+      "topic_slug": "taking-full-responsibility-for-trades",
+      "title_hi": "Apne Trading Decisions Ki Zimmedari Khud Lena",
+      "keywords": "trading accountability, self-reliance, trader mindset, stock market success",
+      "status": "pending"
     },
     {
       "num": 13,
-      "book_num": 1,
-      "topic_slug": "position-sizing-small-risk",
-      "title_hi": "1 Trade में कितना पैसा लगाएं? Position Sizing का सही Rule",
-      "keywords": "position sizing, risk per trade, capital protection, money management, stock market hindi",
-      "status": "scheduled"
+      "book_num": 2,
+      "topic_slug": "introduction-to-nifty-bank-nifty",
+      "title_hi": "Nifty 50 Aur Bank Nifty Me Kya Fark Hai?",
+      "keywords": "Nifty 50, Bank Nifty, index comparison, stock market indices",
+      "status": "pending"
     },
     {
       "num": 14,
-      "book_num": 1,
-      "topic_slug": "follow-market-trend",
-      "title_hi": "Market Reverse होगा ये सोचना बंद करो! Trend Rule समझो",
-      "keywords": "trend following, market reversal, technical analysis, trading mistakes, price action hindi",
-      "status": "scheduled"
+      "book_num": 2,
+      "topic_slug": "reading-price-action-correctly",
+      "title_hi": "Price Action Reading Ke Basic Rules",
+      "keywords": "price action, reading charts, technical indicators, trading strategies",
+      "status": "pending"
     },
     {
       "num": 15,
-      "book_num": 1,
-      "topic_slug": "analyze-losses-root-cause",
-      "title_hi": "Loss के बाद रोना बंद करो, ये 3 चीज़ें Check करो! #Trading",
-      "keywords": "trading loss recovery, trade review, trading journal, trading mistakes hindi, drawdown",
-      "status": "scheduled"
+      "book_num": 2,
+      "topic_slug": "building-a-daily-trading-plan",
+      "title_hi": "Ek Perfect Intraday Trading Plan Kaise Banaye?",
+      "keywords": "trading plan, intraday routine, stock market strategy, discipline",
+      "status": "pending"
     },
     {
       "num": 16,
-      "book_num": 1,
-      "topic_slug": "avoid-revenge-trading",
-      "title_hi": "Loss Recover करने की जल्दबाज़ी? Revenge Trading से बचो!",
-      "keywords": "revenge trading, drawdown recovery, emotional trading, trading psychology hindi, loss recovery",
-      "status": "scheduled"
+      "book_num": 2,
+      "topic_slug": "managing-greed-and-fear-in-trading",
+      "title_hi": "Trading Me Greed Aur Fear Par Control Kaise Kare?",
+      "keywords": "trading psychology, greed and fear, emotional control, trader discipline",
+      "status": "pending"
     },
     {
       "num": 17,
-      "book_num": 1,
-      "topic_slug": "stop-loss-and-risk-reward",
-      "title_hi": "Entry से पहले Stop-Loss और Risk-Reward ऐसे Set करें!",
-      "keywords": "risk reward ratio, stop loss placement, risk management, trading setup, stock market tips",
-      "status": "scheduled"
+      "book_num": 2,
+      "topic_slug": "identifying-high-probability-setups",
+      "title_hi": "High-Probability Option Setups Ko Kaise Dhunde?",
+      "keywords": "probability trading, trade setups, option buying selling, market edge",
+      "status": "pending"
     },
     {
       "num": 18,
-      "book_num": 1,
-      "topic_slug": "fixed-trading-schedule",
-      "title_hi": "हर वक़्त Chart मत देखो! Pro Trader का Trading Schedule",
-      "keywords": "trading schedule, market hours, market liquidity, trading routine, disciplined trader",
-      "status": "scheduled"
+      "book_num": 2,
+      "topic_slug": "protecting-capital-during-drawdowns",
+      "title_hi": "Drawdown Ke Waqt Apne Capital Ko Kaise Bachaye?",
+      "keywords": "capital protection, trading drawdown, risk management, surviving losses",
+      "status": "pending"
     },
     {
       "num": 19,
-      "book_num": 1,
-      "topic_slug": "trading-work-life-balance",
-      "title_hi": "Market बंद होने के बाद भी Tension? Work-Life Balance Rule",
-      "keywords": "trading work life balance, trader self care, trading stress, mental energy, trading mindset",
-      "status": "scheduled"
+      "book_num": 2,
+      "topic_slug": "continuous-learning-for-traders",
+      "title_hi": "Ek Successful Trader Banne Ke Liye Continuous Learning",
+      "keywords": "continuous learning, trader education, stock market books, skill building",
+      "status": "pending"
     },
     {
       "num": 20,
-      "book_num": 1,
-      "topic_slug": "trading-marathon-and-community",
-      "title_hi": "Trading से रातों-रात अमीर नहीं बनते! Marathon Rule जानो",
-      "keywords": "trading marathon, trading community, trading mentor, long term success, stock market reality",
-      "status": "scheduled"
+      "book_num": 2,
+      "topic_slug": "starting-nifty-options-journey",
+      "title_hi": "Beginner Se Professional Trader Tak Ka Safar",
+      "keywords": "beginner trader, professional journey, option trading tips, ArthPixel Learn",
+      "status": "pending"
     }
   ],
   "books": [
@@ -1151,13 +1262,13 @@
       "book_num": 1,
       "filename": "25 Trading Rules English - Hindi_.pdf",
       "size": 4093308,
-      "status": "in_progress"
+      "status": "completed"
     },
     {
       "book_num": 2,
       "filename": "nifty_bank_nifty_option_trading_strategies_candlesticks_patterns.pdf",
       "size": 178795,
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "book_num": 3,
