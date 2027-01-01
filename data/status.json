@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-31T14:51:14.731007+00:00",
-  "schedule_date": "2027-01-01",
+  "last_updated_utc": "2027-01-01T15:17:46.519416+00:00",
+  "schedule_date": "2027-01-02",
   "cookie_health": "expired",
   "hybrid_mode": true,
   "cloud_engine": "hybrid-active (gemini-2.5-flash+edge-tts+ffmpeg)",
@@ -15,7 +15,7 @@
     "shorts_folder_name": "YouTube Shorts",
     "shorts_folder_url": "https://drive.google.com/drive/folders/1bsaCY1orIR88exSDEhB63Az0ZyLval6h"
   },
-  "drive_shorts_count": 5,
+  "drive_shorts_count": 8,
   "rules": {
     "daily_upload_limit": 5,
     "upload_times_ist": [
@@ -50,24 +50,24 @@
   },
   "analytics": {
     "subscribers": 6,
-    "channel_total_views": 2630,
-    "channel_video_count": 61,
-    "public_video_count": 62,
-    "sum_live_views": 2645,
-    "sum_live_likes": 45,
+    "channel_total_views": 2659,
+    "channel_video_count": 64,
+    "public_video_count": 65,
+    "sum_live_views": 2748,
+    "sum_live_likes": 46,
     "sum_live_comments": 7,
-    "today_live_count": 5,
-    "today_views": 38,
-    "today_likes": 0,
-    "today_date_ist": "2026-12-31",
-    "fetched_at_utc": "2026-12-31T14:51:14.567107+00:00"
+    "today_live_count": 2,
+    "today_views": 25,
+    "today_likes": 1,
+    "today_date_ist": "2027-01-01",
+    "fetched_at_utc": "2027-01-01T15:17:46.220848+00:00"
   },
   "all_videos": [
     {
       "youtube_video_id": "wHGdaM2hQ20",
       "title": "Chandelier Exit: Trailing SL Se Big Profits Ride Karo! #Shorts",
       "privacy": "public",
-      "views": 964,
+      "views": 1002,
       "likes": 1,
       "comments": 0,
       "thumb": "https://i.ytimg.com/vi/wHGdaM2hQ20/mqdefault.jpg",
@@ -93,7 +93,7 @@
       "youtube_video_id": "0Z-Q2SBA1Sk",
       "title": "Consolidation Breakout 50SMA/15EMA",
       "privacy": "public",
-      "views": 204,
+      "views": 207,
       "likes": 6,
       "comments": 0,
       "thumb": "https://i.ytimg.com/vi/0Z-Q2SBA1Sk/mqdefault.jpg",
@@ -223,12 +223,25 @@
       "youtube_video_id": "_3l181tWBFo",
       "title": "Resting Orders Scaling",
       "privacy": "public",
-      "views": 39,
+      "views": 40,
       "likes": 2,
       "comments": 0,
       "thumb": "https://i.ytimg.com/vi/_3l181tWBFo/mqdefault.jpg",
       "url": "https://youtube.com/shorts/_3l181tWBFo",
       "published_at": "2026-12-19T10:58:12Z",
+      "publish_at": null,
+      "is_today": false
+    },
+    {
+      "youtube_video_id": "YXIxVGvuzYc",
+      "title": "Bank Nifty Straddle Strategy: Sideways Market का Profit Secret! #Shorts",
+      "privacy": "public",
+      "views": 37,
+      "likes": 0,
+      "comments": 4,
+      "thumb": "https://i.ytimg.com/vi/YXIxVGvuzYc/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/YXIxVGvuzYc",
+      "published_at": "2026-12-30T21:12:23Z",
       "publish_at": null,
       "is_today": false
     },
@@ -285,15 +298,15 @@
       "is_today": false
     },
     {
-      "youtube_video_id": "YXIxVGvuzYc",
-      "title": "Bank Nifty Straddle Strategy: Sideways Market का Profit Secret! #Shorts",
+      "youtube_video_id": "U8pRIsHomCA",
+      "title": "Call vs Put Writing: Option Chain Se Support & Resistance Levels #Shorts",
       "privacy": "public",
-      "views": 24,
-      "likes": 0,
-      "comments": 4,
-      "thumb": "https://i.ytimg.com/vi/YXIxVGvuzYc/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/YXIxVGvuzYc",
-      "published_at": "2026-12-30T21:12:23Z",
+      "views": 21,
+      "likes": 1,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/U8pRIsHomCA/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/U8pRIsHomCA",
+      "published_at": "2026-12-31T21:22:06Z",
       "publish_at": null,
       "is_today": true
     },
@@ -441,6 +454,19 @@
       "is_today": false
     },
     {
+      "youtube_video_id": "niEV7vTtpos",
+      "title": "Bullish Engulfing Pattern: BankNifty Options Long Strategy 🚀 #Shorts",
+      "privacy": "public",
+      "views": 14,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/niEV7vTtpos/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/niEV7vTtpos",
+      "published_at": "2026-12-30T05:38:27Z",
+      "publish_at": null,
+      "is_today": false
+    },
+    {
       "youtube_video_id": "057jkDob11M",
       "title": "Confirmed Support & Defined Trend in Eminis | Matt Brown #Shorts",
       "privacy": "public",
@@ -467,15 +493,15 @@
       "is_today": false
     },
     {
-      "youtube_video_id": "niEV7vTtpos",
-      "title": "Bullish Engulfing Pattern: BankNifty Options Long Strategy 🚀 #Shorts",
+      "youtube_video_id": "db80ORqOziA",
+      "title": "1 Trade Mein Kitna Paisa Lagayein? Position Sizing #Shorts",
       "privacy": "public",
-      "views": 12,
+      "views": 13,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/niEV7vTtpos/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/niEV7vTtpos",
-      "published_at": "2026-12-30T05:38:27Z",
+      "thumb": "https://i.ytimg.com/vi/db80ORqOziA/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/db80ORqOziA",
+      "published_at": "2026-12-29T02:30:35Z",
       "publish_at": null,
       "is_today": false
     },
@@ -522,7 +548,7 @@
       "youtube_video_id": "QDxRDI_LTZM",
       "title": "Trailing Stop-Loss Se Laalach Ko Kaise Control Karein! #Shorts",
       "privacy": "public",
-      "views": 10,
+      "views": 11,
       "likes": 0,
       "comments": 0,
       "thumb": "https://i.ytimg.com/vi/QDxRDI_LTZM/mqdefault.jpg",
@@ -545,6 +571,19 @@
       "is_today": false
     },
     {
+      "youtube_video_id": "A_SftICr3w8",
+      "title": "VWAP Strategy for Intraday: 90% Traders Lose Money Here! #Shorts",
+      "privacy": "public",
+      "views": 9,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/A_SftICr3w8/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/A_SftICr3w8",
+      "published_at": "2026-12-31T12:49:34Z",
+      "publish_at": null,
+      "is_today": false
+    },
+    {
       "youtube_video_id": "Py4OK3WfBH4",
       "title": "BankNifty Breakout Retest Strategy: Fake Breakout Se Bacho #Shorts",
       "privacy": "public",
@@ -558,15 +597,15 @@
       "is_today": false
     },
     {
-      "youtube_video_id": "db80ORqOziA",
-      "title": "1 Trade Mein Kitna Paisa Lagayein? Position Sizing #Shorts",
+      "youtube_video_id": "8YkiK1FX4DU",
+      "title": "Trading Mein Loss Ka Darr Kaise Khatam Karein? #Shorts",
       "privacy": "public",
-      "views": 8,
+      "views": 7,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/db80ORqOziA/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/db80ORqOziA",
-      "published_at": "2026-12-29T02:30:35Z",
+      "thumb": "https://i.ytimg.com/vi/8YkiK1FX4DU/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/8YkiK1FX4DU",
+      "published_at": "2026-12-28T00:30:39Z",
       "publish_at": null,
       "is_today": false
     },
@@ -581,7 +620,20 @@
       "url": "https://youtube.com/shorts/zJywjxfJpdo",
       "published_at": "2026-12-31T05:20:15Z",
       "publish_at": null,
-      "is_today": true
+      "is_today": false
+    },
+    {
+      "youtube_video_id": "O5B3XsLNcq0",
+      "title": "Morning Star Pattern: Downtrend Mein Reversal Pehchano! #Shorts",
+      "privacy": "public",
+      "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/O5B3XsLNcq0/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/O5B3XsLNcq0",
+      "published_at": "2026-12-31T12:54:34Z",
+      "publish_at": null,
+      "is_today": false
     },
     {
       "youtube_video_id": "2qaFJ4B6jBI",
@@ -597,15 +649,15 @@
       "is_today": false
     },
     {
-      "youtube_video_id": "8YkiK1FX4DU",
-      "title": "Trading Mein Loss Ka Darr Kaise Khatam Karein? #Shorts",
+      "youtube_video_id": "9mkoUPlRmvk",
+      "title": "Loss Ke Baad Ye 3 Cheezein Check Karo! #Shorts",
       "privacy": "public",
       "views": 5,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/8YkiK1FX4DU/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/8YkiK1FX4DU",
-      "published_at": "2026-12-28T00:30:39Z",
+      "thumb": "https://i.ytimg.com/vi/9mkoUPlRmvk/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/9mkoUPlRmvk",
+      "published_at": "2026-12-29T06:30:17Z",
       "publish_at": null,
       "is_today": false
     },
@@ -662,15 +714,15 @@
       "is_today": false
     },
     {
-      "youtube_video_id": "O5B3XsLNcq0",
-      "title": "Morning Star Pattern: Downtrend Mein Reversal Pehchano! #Shorts",
+      "youtube_video_id": "EC_-8k6csZ0",
+      "title": "Short Build-up vs Short Covering: Trend Reversal Pehchano! #Shorts",
       "privacy": "public",
       "views": 4,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/O5B3XsLNcq0/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/O5B3XsLNcq0",
-      "published_at": "2026-12-31T12:54:34Z",
+      "thumb": "https://i.ytimg.com/vi/EC_-8k6csZ0/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/EC_-8k6csZ0",
+      "published_at": "2026-12-31T19:39:55Z",
       "publish_at": null,
       "is_today": true
     },
@@ -684,19 +736,6 @@
       "thumb": "https://i.ytimg.com/vi/cw9En1WEFJ8/mqdefault.jpg",
       "url": "https://youtube.com/shorts/cw9En1WEFJ8",
       "published_at": "2026-12-30T04:30:13Z",
-      "publish_at": null,
-      "is_today": false
-    },
-    {
-      "youtube_video_id": "9mkoUPlRmvk",
-      "title": "Loss Ke Baad Ye 3 Cheezein Check Karo! #Shorts",
-      "privacy": "public",
-      "views": 4,
-      "likes": 0,
-      "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/9mkoUPlRmvk/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/9mkoUPlRmvk",
-      "published_at": "2026-12-29T06:30:17Z",
       "publish_at": null,
       "is_today": false
     },
@@ -737,7 +776,7 @@
       "url": "https://youtube.com/shorts/9zg-6-y6I3Y",
       "published_at": "2026-12-31T06:49:45Z",
       "publish_at": null,
-      "is_today": true
+      "is_today": false
     },
     {
       "youtube_video_id": "sVrgTuT4hRc",
@@ -749,6 +788,19 @@
       "thumb": "https://i.ytimg.com/vi/sVrgTuT4hRc/mqdefault.jpg",
       "url": "https://youtube.com/shorts/sVrgTuT4hRc",
       "published_at": "2026-12-29T04:30:03Z",
+      "publish_at": null,
+      "is_today": false
+    },
+    {
+      "youtube_video_id": "A01ygsktvCY",
+      "title": "Drawdown Mein Strategy Badalna: Sabse Badi Galti! #Shorts",
+      "privacy": "public",
+      "views": 3,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/A01ygsktvCY/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/A01ygsktvCY",
+      "published_at": "2026-12-28T04:30:11Z",
       "publish_at": null,
       "is_today": false
     },
@@ -766,6 +818,19 @@
       "is_today": false
     },
     {
+      "youtube_video_id": "wgVu-iTDN0g",
+      "title": "Long-Put Calendar Spread: 6.9% Strike Rule से Theta Profit #Shorts",
+      "privacy": "public",
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "thumb": "https://i.ytimg.com/vi/wgVu-iTDN0g/mqdefault.jpg",
+      "url": "https://youtube.com/shorts/wgVu-iTDN0g",
+      "published_at": "2026-12-31T15:11:38Z",
+      "publish_at": null,
+      "is_today": false
+    },
+    {
       "youtube_video_id": "NmYJEgSVObw",
       "title": "Revenge Trading = Account Khatam! Kaise Bachein #Shorts",
       "privacy": "public",
@@ -775,19 +840,6 @@
       "thumb": "https://i.ytimg.com/vi/NmYJEgSVObw/mqdefault.jpg",
       "url": "https://youtube.com/shorts/NmYJEgSVObw",
       "published_at": "2026-12-29T08:30:30Z",
-      "publish_at": null,
-      "is_today": false
-    },
-    {
-      "youtube_video_id": "A01ygsktvCY",
-      "title": "Drawdown Mein Strategy Badalna: Sabse Badi Galti! #Shorts",
-      "privacy": "public",
-      "views": 2,
-      "likes": 0,
-      "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/A01ygsktvCY/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/A01ygsktvCY",
-      "published_at": "2026-12-28T04:30:11Z",
       "publish_at": null,
       "is_today": false
     },
@@ -816,19 +868,6 @@
       "published_at": "2026-10-23T08:54:24Z",
       "publish_at": null,
       "is_today": false
-    },
-    {
-      "youtube_video_id": "A_SftICr3w8",
-      "title": "VWAP Strategy for Intraday: 90% Traders Lose Money Here! #Shorts",
-      "privacy": "public",
-      "views": 1,
-      "likes": 0,
-      "comments": 0,
-      "thumb": "https://i.ytimg.com/vi/A_SftICr3w8/mqdefault.jpg",
-      "url": "https://youtube.com/shorts/A_SftICr3w8",
-      "published_at": "2026-12-31T12:49:34Z",
-      "publish_at": null,
-      "is_today": true
     },
     {
       "youtube_video_id": "1dU9sxcaY-M",
@@ -870,16 +909,16 @@
       "is_today": false
     },
     {
-      "youtube_video_id": "63JEcHzxkI0",
-      "title": "Nifty Aur Bank Nifty Options Trading Kya Hai? #Shorts",
+      "youtube_video_id": "3Ba4Q7jokxc",
+      "title": "Quick Profits Ke Liye Option Scalping Kaise Kare? #Shorts",
       "privacy": "private",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "thumb": "https://i9.ytimg.com/vi/63JEcHzxkI0/mqdefault.jpg?sqp=CJjX2dkG&rs=AOn4CLBfmPX4Gl9Xdp5b3x_FthUKZJCzng",
-      "url": "https://youtube.com/shorts/63JEcHzxkI0",
-      "published_at": "2026-12-31T14:50:39Z",
-      "publish_at": "2027-01-01T00:30:00Z",
+      "thumb": "https://i9.ytimg.com/vi/3Ba4Q7jokxc/mqdefault.jpg?sqp=CPSF39kG&rs=AOn4CLBOcpchVfP6GmYhHpYIj-zK3SZ73w",
+      "url": "https://youtube.com/shorts/3Ba4Q7jokxc",
+      "published_at": "2027-01-01T15:17:02Z",
+      "publish_at": "2027-01-02T00:30:00Z",
       "is_today": false
     }
   ],
@@ -1093,6 +1132,26 @@
       "privacy_actual": "private",
       "publish_at": "2027-01-01T02:30:00Z",
       "uploaded_at_utc": "2026-12-31T14:51:13.902176+00:00"
+    },
+    {
+      "youtube_video_id": "3Ba4Q7jokxc",
+      "youtube_url": "https://youtube.com/shorts/3Ba4Q7jokxc",
+      "filename": "cloud-b02-03-mastering-scalping-in-options.mp4",
+      "source_name": "Hybrid Cloud (gemini-2.5-flash) - Book #2",
+      "title": "Quick Profits Ke Liye Option Scalping Kaise Kare? #Shorts",
+      "privacy_actual": "private",
+      "publish_at": "2027-01-02T00:30:00Z",
+      "uploaded_at_utc": "2027-01-01T15:17:04.439030+00:00"
+    },
+    {
+      "youtube_video_id": "GTqvWw5xwLg",
+      "youtube_url": "https://youtube.com/shorts/GTqvWw5xwLg",
+      "filename": "cloud-b02-04-intraday-trading-strategies-overview.mp4",
+      "source_name": "Hybrid Cloud (gemini-2.5-flash) - Book #2",
+      "title": "Bank Nifty Intraday Trading Strategy for Beginners #Shorts",
+      "privacy_actual": "private",
+      "publish_at": "2027-01-02T02:30:00Z",
+      "uploaded_at_utc": "2027-01-01T15:17:45.640637+00:00"
     }
   ],
   "generated_queue": [
@@ -1118,7 +1177,7 @@
       "topic_slug": "mastering-scalping-in-options",
       "title_hi": "Quick Profits Ke Liye Option Scalping Kaise Kare?",
       "keywords": "option scalping, quick profits, intraday trading, Nifty scalping",
-      "status": "pending"
+      "status": "scheduled"
     },
     {
       "num": 4,
@@ -1126,7 +1185,7 @@
       "topic_slug": "intraday-trading-strategies-overview",
       "title_hi": "Best Intraday Trading Strategies for Beginners",
       "keywords": "intraday strategies, Bank Nifty trading, beginner guide, stock market",
-      "status": "pending"
+      "status": "scheduled"
     },
     {
       "num": 5,
